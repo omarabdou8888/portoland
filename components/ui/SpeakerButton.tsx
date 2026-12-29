@@ -28,6 +28,8 @@ export function SpeakerButton({ text, size = "md", label, tone = "soft", classNa
       className={cx(styles.speaker, styles[size], styles[tone], playing && styles.playing, className)}
       onClick={(event) => {
         event.stopPropagation();
+        // Return focus to the page so Enter moves the lesson forward after listening.
+        event.currentTarget.blur();
         togglePhrase(text);
       }}
       disabled={!available}

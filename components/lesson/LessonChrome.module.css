@@ -124,6 +124,20 @@
   line-height: 1.4;
 }
 
+.footerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex: none;
+}
+
+.footerBack {
+  padding-inline: 1.1rem;
+  color: var(--green-deep);
+  background: var(--surface);
+  box-shadow: 0 4px 0 rgba(10, 59, 37, 0.14);
+}
+
 .footerButton {
   flex: none;
   min-width: 150px;
@@ -147,15 +161,26 @@
   }
 
   .footerInner {
-    gap: 0.6rem;
+    gap: 0.5rem;
   }
 
   .footerHint {
-    font-size: 0.78rem;
+    display: none;
+  }
+
+  .footerActions {
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .footerBack {
+    flex: none;
+    padding-inline: 0.9rem;
   }
 
   .footerButton {
-    min-width: 132px;
-    padding-inline: 1rem;
+    flex: 1;
+    min-width: 0;
+    padding-inline: 0.9rem;
   }
 }

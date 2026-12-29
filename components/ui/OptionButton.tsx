@@ -30,7 +30,12 @@ export function OptionButton({
       className={cx(styles.option, selected && styles.selected, className)}
       data-state={state}
       disabled={disabled}
-      onClick={onClick}
+      onClick={(event) => {
+        // Selecting an option hands focus back to the page so the next Enter
+        // triggers the lesson's primary action (Check / Continue).
+        event.currentTarget.blur();
+        onClick?.();
+      }}
       aria-pressed={selected}
     >
       <span className={styles.badge} aria-hidden="true">

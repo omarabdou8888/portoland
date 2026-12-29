@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { registry } from "@/lib/lessons";
 import { findLessonMeta } from "@/lib/levels";
+import { stopSpeech } from "@/lib/speech";
 import { isExerciseStep, type Step } from "@/lib/types";
 import { useProgress } from "@/lib/useProgress";
 import { useAuth } from "@/lib/auth";
@@ -57,11 +58,12 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
   const { user } = useAuth();
 
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [draft, setDraft] = useState<StepResponse | null>(null);
-  const [checkedResponse, setCheckedResponse] = useState<StepResponse | null>(null);
-  const [results, setResults] = useState<boolean[]>([]);
+  const [maxVisited, setMaxVisited] = useState(0);
+  const [drafts, setDrafts] = useState<Record<number, StepResponse | null>>({});
+  const [checkedResponses, setCheckedResponses] = useState<Record<number, StepResponse | null>>({});
   const [finished, setFinished] = useState(false);
-  const feedbackRef = useRef<HTMLDivElement>(null);
+  const feedbackRefs = useRef<Record<number, HTMLDivElement | null>>({});
+  const primaryRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     if (findLessonMeta(lessonId) && registry.some((entry) => entry.lessons.some((lesson) => lesson.id === lessonId))) {
@@ -71,14 +73,50 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lessonId, setLastOpened]);
 
+  useEffect(() => {
+    function handleEnter(event: KeyboardEvent) {
+      if (event.key !== "Enter" || event.defaultPrevented || event.isComposing) return;
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+      const target = event.target;
+      if (!(target instanceof HTMLElement)) return;
+
+      // Footer buttons already do the right thing natively (primary action or Back).
+      if (target.closest("footer") || target.closest("a")) return;
+
+      const isTextEntry =
+        target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable;
+
+      // Keyboard-focused controls inside a step (for example an option button reached
+      // with Tab) keep their native Enter behavior. Mouse clicks blur those controls,
+      // so the next Enter reaches the primary lesson action below.
+      const active = document.activeElement;
+      if (!isTextEntry && active instanceof HTMLElement && active.tagName === "BUTTON") return;
+
+      event.preventDefault();
+      primaryRef.current();
+    }
+
+    window.addEventListener("keydown", handleEnter);
+    return () => window.removeEventListener("keydown", handleEnter);
+  }, []);
+
   const exerciseTotal = useMemo(
     () => (content ? content.steps.filter((step) => isExerciseStep(step)).length : 0),
     [content],
   );
 
-  const handleDraft = useCallback((next: StepResponse | null) => {
-    setDraft(next);
-  }, []);
+  // One stable draft callback per step keeps the exercise views from re-firing effects
+  // when the player navigates back and forth.
+  const draftHandlers = useMemo(
+    () =>
+      content
+        ? content.steps.map((_, index) => (next: StepResponse | null) => {
+            setDrafts((previous) => ({ ...previous, [index]: next }));
+          })
+        : [],
+    [content],
+  );
 
   if (!found || !content) {
     return (
@@ -99,18 +137,33 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
   const total = content.steps.length;
   const step = content.steps[currentIndex];
   const exercise = isExerciseStep(step);
+  const draft = drafts[currentIndex] ?? null;
+  const checkedResponse = checkedResponses[currentIndex] ?? null;
   const checked = exercise && checkedResponse !== null;
   const isLast = currentIndex >= total - 1;
-  const correctCount = results.filter(Boolean).length;
+  const correctCount = Object.values(checkedResponses).filter(
+    (response): response is StepResponse => response !== null && response.correct,
+  ).length;
 
-  function moveNext() {
-    setCurrentIndex((index) => Math.min(total - 1, index + 1));
-    setDraft(null);
-    setCheckedResponse(null);
+  function moveTo(index: number, allowNewStep: boolean) {
+    stopSpeech();
+    setCurrentIndex(index);
+    if (allowNewStep) {
+      setMaxVisited((previous) => Math.max(previous, index));
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function moveNext() {
+    moveTo(Math.min(total - 1, currentIndex + 1), true);
+  }
+
+  function moveBack() {
+    if (currentIndex > 0) moveTo(currentIndex - 1, false);
+  }
+
   function finishLesson() {
+    stopSpeech();
     markComplete(lesson.id);
     setFinished(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -125,10 +178,9 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
 
     if (!checked) {
       if (!draft) return;
-      setCheckedResponse(draft);
-      setResults((previous) => [...previous, draft.correct]);
+      setCheckedResponses((previous) => ({ ...previous, [currentIndex]: draft }));
       window.setTimeout(() => {
-        feedbackRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+        feedbackRefs.current[currentIndex]?.scrollIntoView({ behavior: "smooth", block: "center" });
       }, 90);
       return;
     }
@@ -137,12 +189,15 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
     else moveNext();
   }
 
+  primaryRef.current = handlePrimary;
+
   function restart() {
     setCurrentIndex(0);
-    setDraft(null);
-    setCheckedResponse(null);
-    setResults([]);
+    setMaxVisited(0);
+    setDrafts({});
+    setCheckedResponses({});
     setFinished(false);
+    feedbackRefs.current = {};
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -174,7 +229,7 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
 
   const actionDisabled = exercise && !checked && draft === null;
   const hint = hintFor(step, checked, checkedResponse, isLast);
-  const singleAnswer = step.type === "choice" || step.type === "fill" || step.type === "listen" || step.type === "wordbank" || step.type === "type";
+  const visitedSteps = content.steps.slice(0, maxVisited + 1);
 
   return (
     <div className={styles.shell}>
@@ -196,32 +251,52 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
           ))}
         </div>
 
-        <article className={styles.stepCard} key={currentIndex}>
-          <StepRenderer
-            step={step}
-            checked={checked}
-            response={checkedResponse}
-            onDraft={handleDraft}
-          />
+        {visitedSteps.map((item, index) => {
+          const active = index === currentIndex;
+          const itemExercise = isExerciseStep(item);
+          const itemResponse = checkedResponses[index] ?? null;
+          const itemChecked = itemExercise && itemResponse !== null;
+          const singleAnswer =
+            item.type === "choice" ||
+            item.type === "fill" ||
+            item.type === "listen" ||
+            item.type === "wordbank" ||
+            item.type === "type";
 
-          {checkedResponse ? (
-            <div ref={feedbackRef} className={styles.feedbackWrap}>
-              <FeedbackBanner
-                status={checkedResponse.correct ? "correct" : "incorrect"}
-                answer={singleAnswer && !checkedResponse.correct ? step.answer : undefined}
-                message={
-                  step.type === "match"
-                    ? checkedResponse.note ?? "All pairs are connected."
-                    : checkedResponse.correct
-                      ? undefined
-                      : step.type === "wordbank"
-                        ? undefined
-                        : checkedResponse.note
-                }
+          return (
+            <article key={index} className={styles.stepCard} hidden={!active}>
+              <StepRenderer
+                step={item}
+                checked={itemChecked}
+                response={itemResponse}
+                onDraft={draftHandlers[index]}
               />
-            </div>
-          ) : null}
-        </article>
+
+              {itemChecked && itemResponse ? (
+                <div
+                  ref={(node) => {
+                    feedbackRefs.current[index] = node;
+                  }}
+                  className={styles.feedbackWrap}
+                >
+                  <FeedbackBanner
+                    status={itemResponse.correct ? "correct" : "incorrect"}
+                    answer={singleAnswer && !itemResponse.correct ? item.answer : undefined}
+                    message={
+                      item.type === "match"
+                        ? itemResponse.note ?? "All pairs are connected."
+                        : itemResponse.correct
+                          ? undefined
+                          : item.type === "wordbank"
+                            ? undefined
+                            : itemResponse.note
+                    }
+                  />
+                </div>
+              ) : null}
+            </article>
+          );
+        })}
 
         <p className={styles.signinNote}>
           {user ? "Progress syncs to your account." : "Playing as guest — progress is saved on this device."}
@@ -234,6 +309,8 @@ export function LessonPlayer({ lessonId }: LessonPlayerProps) {
         actionDisabled={actionDisabled}
         onAction={handlePrimary}
         icon={actionLabel === "Finish lesson" ? <CheckIcon size={19} /> : undefined}
+        onBack={moveBack}
+        backDisabled={currentIndex === 0}
       />
     </div>
   );

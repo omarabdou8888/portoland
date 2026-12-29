@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Button } from "@/components/ui/Button";
-import { ArrowRightIcon, CheckIcon } from "@/components/ui/icons";
+import { ArrowLeftIcon, ArrowRightIcon } from "@/components/ui/icons";
 import styles from "./LessonChrome.module.css";
 
 interface LessonFooterProps {
@@ -9,7 +9,8 @@ interface LessonFooterProps {
   actionDisabled?: boolean;
   onAction: () => void;
   icon?: ReactNode;
-  tone?: "primary" | "blue";
+  onBack: () => void;
+  backDisabled?: boolean;
 }
 
 export function LessonFooter({
@@ -18,36 +19,39 @@ export function LessonFooter({
   actionDisabled = false,
   onAction,
   icon,
-  tone = "primary",
+  onBack,
+  backDisabled = false,
 }: LessonFooterProps) {
   return (
     <footer className={styles.footer}>
       <div className={styles.footerInner}>
         <p className={styles.footerHint}>{hint}</p>
-        <Button
-          size="lg"
-          variant={tone === "blue" ? "blue" : "primary"}
-          onClick={onAction}
-          disabled={actionDisabled}
-          className={styles.footerButton}
-        >
-          {actionLabel}
-          {icon ?? <ArrowRightIcon size={20} />}
-        </Button>
+        <div className={styles.footerActions}>
+          <Button
+            variant="secondary"
+            size="lg"
+            onClick={(event) => {
+              // Moving focus off Back lets the next Enter trigger the primary action.
+              event.currentTarget.blur();
+              onBack();
+            }}
+            disabled={backDisabled}
+            className={styles.footerBack}
+          >
+            <ArrowLeftIcon size={18} />
+            Back
+          </Button>
+          <Button
+            size="lg"
+            onClick={onAction}
+            disabled={actionDisabled}
+            className={styles.footerButton}
+          >
+            {actionLabel}
+            {icon ?? <ArrowRightIcon size={20} />}
+          </Button>
+        </div>
       </div>
     </footer>
   );
-}
-
-export function FeedbackBannerSlot({ children }: { children?: ReactNode }) {
-  if (!children) return null;
-  return (
-    <div className={styles.feedbackSlot} aria-live="polite">
-      {children}
-    </div>
-  );
-}
-
-export function LessonCheckIcon() {
-  return <CheckIcon size={20} />;
 }

@@ -36,7 +36,7 @@ npm run audio:force # regenerate every MP3
 - **Home** — continue card, review status, and the A1–B2 course map
 - **Level pages** — units, outcomes, and progress for A1, A2, B1, B2
 - **Unit pages** — lesson list with live/completed/coming-soon states
-- **Lesson player** — progress bar, 8 data-driven step types, audio playback, answer feedback, and an end screen with confetti and stats
+- **Lesson player** — progress bar, back/forward step navigation with answers preserved, Enter-key check/continue shortcuts, 8 data-driven step types, audio playback, answer feedback, and an end screen with confetti and stats
 - **Smart review** — account-gated spaced-repetition dashboard, flashcards, grading, and session summary
 - **Accounts** — sign in, sign up, forgot/reset password, account status
 - **Welcome / first-visit gate** — guest or account choice on first visit
