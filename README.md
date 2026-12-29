@@ -66,7 +66,7 @@ export const lesson: Lesson = {
 - Portuguese fields use `pt` / `en` (adapted from the reference structure).
 - Spoken content is limited to `vocab.pt`, `vocab.example`, `grammar.examples[].speak`, and `listen.audio`.
 - A grammar example always has `speak === pt`.
-- `lib/vocab.ts` builds the vocabulary catalog from `vocab` steps, deduped globally by normalized Portuguese spelling.
+- `lib/vocab.ts` builds the vocabulary catalog from `vocab` steps, deduped globally by Portuguese spelling (accents kept, so `a` and `à` stay separate cards).
 
 ### Course roadmap
 

@@ -28,7 +28,11 @@ export function EndScreen({
   onRestart,
 }: EndScreenProps) {
   const accuracy = exerciseCount > 0 ? Math.round((correctCount / exerciseCount) * 100) : 100;
-  const nextLesson = unit.lessons.find((item) => item.number > lesson.number && item.status === "locked");
+  const nextLesson = unit.lessons.find((item) => item.number > lesson.number);
+  const nextAvailable = nextLesson?.status === "available";
+  const nextLabel = nextLesson ? (nextLesson.kind === "review" ? "Review" : `Lesson ${nextLesson.number}`) : null;
+  const canDo = lesson.canDo.charAt(0).toLowerCase() + lesson.canDo.slice(1);
+  const lessonLabel = lesson.kind === "review" ? "Review" : `Lesson ${lesson.number}`;
   const unitHref = `/${level.id}/${unit.id}`;
 
   return (
@@ -40,7 +44,7 @@ export function EndScreen({
             <SparklesIcon size={14} /> Lesson complete
           </Chip>
           <span className={styles.unitTag}>
-            {level.code} · Unit {unit.number} · Lesson {lesson.number}
+            {level.code} · Unit {unit.number} · {lessonLabel}
           </span>
         </div>
 
@@ -54,10 +58,7 @@ export function EndScreen({
         <h1 id="end-title" className={styles.title}>
           You finished {lesson.title}
         </h1>
-        <p className={styles.lead}>
-          You can now greet someone at any time of day, introduce yourself, and choose the right subject
-          pronoun for a first conversation in Brazilian Portuguese.
-        </p>
+        <p className={styles.lead}>You can now {canDo}</p>
 
         <div className={styles.stats}>
           <div className={styles.stat}>
@@ -89,16 +90,22 @@ export function EndScreen({
         {nextLesson ? (
           <div className={styles.nextCard}>
             <span className={styles.nextIcon} aria-hidden="true">
-              <LockIcon size={18} />
+              {nextAvailable ? <ArrowRightIcon size={18} /> : <LockIcon size={18} />}
             </span>
             <div className={styles.nextCopy}>
               <p className={styles.nextKicker}>Next stop</p>
               <p className={styles.nextTitle}>
-                Lesson {nextLesson.number} · {nextLesson.title}
+                {nextLabel} · {nextLesson.title}
               </p>
               <p className={styles.nextSub}>{nextLesson.subtitle}</p>
             </div>
-            <span className={styles.nextBadge}>Em breve</span>
+            {nextAvailable ? (
+              <Link href={`/lesson/${nextLesson.id}`} className={styles.nextBadge}>
+                Next lesson <ArrowRightIcon size={14} />
+              </Link>
+            ) : (
+              <span className={styles.nextBadge}>Em breve</span>
+            )}
           </div>
         ) : null}
 

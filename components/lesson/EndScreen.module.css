@@ -194,8 +194,11 @@
 }
 
 .nextBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
   flex: none;
-  padding: 0.3rem 0.55rem;
+  padding: 0.42rem 0.65rem;
   border-radius: 99px;
   background: var(--yellow-soft);
   border: 1px solid var(--yellow-line);
@@ -204,6 +207,18 @@
   font-weight: 900;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+a.nextBadge {
+  background: var(--green-strong);
+  border-color: var(--green-strong);
+  color: #fff;
+  box-shadow: 0 2px 0 #055229;
+  transition: transform 140ms ease;
+}
+
+a.nextBadge:hover {
+  transform: translateY(-1px);
 }
 
 .actions {
