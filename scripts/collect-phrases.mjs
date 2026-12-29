@@ -77,7 +77,7 @@ async function main() {
       .update(`${voice}|${text}`)
       .digest("hex")
       .slice(0, 16);
-    const file = `${hash}.wav`;
+    const file = `${hash}.mp3`;
     manifest[text] = `/audio/${file}`;
     entries.push({ text, voice, file });
   }

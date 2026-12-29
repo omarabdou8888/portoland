@@ -16,9 +16,8 @@ next-env.d.ts
 .env*.local
 .env
 
-# python tools and voice models
+# local python tool environments
 /tools/
-/models/
 __pycache__/
 *.pyc
 

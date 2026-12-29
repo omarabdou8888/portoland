@@ -6,7 +6,7 @@ This first build contains the full app shell and roadmap, plus **Lesson 1 of A1 
 
 - **A1 · Unit 1 · Primeiro contato · Lesson 1: “Oi! Prazer.”**
 - 20 steps: 10 vocabulary chunks, a grammar spotlight on subject pronouns, 3 multiple-choice questions, matching, 2 fill-ins, listening, word bank, and typed translation
-- 25 pre-generated Brazilian Portuguese WAV clips
+- 25 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
 - Guest progress saved locally, with account sync and spaced review ready to connect through Supabase
 
 The rest of the A1–B2 route (17 units, 70 core lessons + 17 review lessons) is mapped in the app and clearly marked as coming soon.
@@ -25,10 +25,10 @@ Other commands:
 ```bash
 npm run typecheck   # TypeScript
 npm run lint        # ESLint (next/core-web-vitals)
-npm run validate    # lesson data + audio manifest/WAV validation
+npm run validate    # lesson data + audio manifest/MP3 validation
 npm run build       # production build
-npm run audio       # collect spoken phrases + synthesize changed WAVs
-npm run audio:force # regenerate every WAV
+npm run audio       # collect spoken phrases + synthesize changed MP3s
+npm run audio:force # regenerate every MP3
 ```
 
 ## What is in the app
@@ -80,34 +80,34 @@ The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md
 
 ## Audio pipeline
 
-Audio is pre-generated; the app never uses browser/OS speech synthesis.
+Audio is pre-generated with **Microsoft Edge neural TTS** via the `edge-tts` package — the same natural Brazilian Portuguese voices used by Edge's Read Aloud feature. The browser does not need to provide speech synthesis at runtime, and playback works identically in Chrome, Edge, and on Vercel.
 
 1. `scripts/collect-phrases.mjs` loads every `lesson-*.ts`, extracts spoken phrases, dedupes them, and writes:
    - `scripts/audio-phrases.json`
    - `lib/audio-manifest.json`
-2. `scripts/synthesize-audio.py` reads those phrases and calls local [Piper](https://github.com/OHF-Voice/piper1-gpl) with a Brazilian Portuguese voice.
-3. Output WAV files are written to `public/audio/`.
+2. `scripts/synthesize-audio.py` reads those phrases and calls `edge-tts` with the configured Edge neural voice.
+3. Output MP3 files are written to `public/audio/`.
 
-Local tools are intentionally ignored by Git:
-
-- Python venv: `tools/piper-venv/`
-- Piper models: `models/piper/`
-
-To regenerate from scratch:
+Local tools are intentionally ignored by Git. To regenerate from scratch:
 
 ```bash
 # one-time setup
-python -m venv tools/piper-venv
-tools/piper-venv/Scripts/python -m pip install piper-tts
-
-# download a pt_BR voice into models/piper/
-# https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/faber/medium
-# place pt_BR-faber-medium.onnx and pt_BR-faber-medium.onnx.json in models/piper/
+python -m venv tools/edge-tts-venv
+tools/edge-tts-venv/Scripts/python -m pip install edge-tts
 
 npm run audio
 ```
 
-Voice configuration lives in `scripts/audio-voices.json`; the single-voice assignment is in `scripts/voice-assignment.mjs`. Generated WAVs are committed under `public/audio/`, so end users do not need Piper to run the app.
+Audio generation needs an internet connection; playback of the committed files does not.
+
+Voice configuration lives in `scripts/audio-voices.json` and the selection rules in `scripts/voice-assignment.mjs`:
+
+- Default voice: **Francisca** (`pt-BR-FranciscaNeural`)
+- Named examples with Lucas/Pedro/João etc. use **Antônio** (`pt-BR-AntonioNeural`)
+- Named examples with Ana/Maria/Clara etc. stay with Francisca
+- To use only one voice, set `default` and remove the extra entry from `voices` (or clear the name lists), then run `npm run audio:force`
+
+Generated MP3s are committed under `public/audio/`; end users and Vercel do not need `edge-tts` installed to play them.
 
 ## Optional Supabase setup
 
@@ -149,13 +149,13 @@ lib/
   srs.ts                 spaced-repetition scheduler
   reviews.ts             review store + Supabase queue/sync
   useProgress.ts / useReviews.ts / auth.tsx / speech.ts / onboarding.ts
-  audio-manifest.json    spoken text -> WAV URL
+  audio-manifest.json    spoken text -> MP3 URL
 scripts/
   collect-phrases.mjs / generate-audio.mjs / synthesize-audio.py
   validate-content.mjs   content + audio consistency checks
   audio-voices.json / audio-phrases.json / audio-voice-state.json
 public/
-  audio/                 generated WAV files
+  audio/                 generated Edge-neural MP3 files
   logo.png, logo-large.png, mascot/guide.png
 assets/                  original supplied logo art
 supabase/schema.sql      optional account/progress/review schema

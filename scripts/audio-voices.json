@@ -1,10 +1,13 @@
 {
-  "default": "faber",
+  "default": "francisca",
   "voices": {
-    "faber": "pt_BR-faber-medium.onnx"
+    "francisca": "pt-BR-FranciscaNeural",
+    "antonio": "pt-BR-AntonioNeural"
   },
-  "femaleNames": [],
-  "maleNames": [],
+  "femaleVoice": "francisca",
+  "maleVoice": "antonio",
+  "femaleNames": ["Ana", "Maria", "Francisca", "Clara", "Juliana", "Beatriz", "Carla"],
+  "maleNames": ["Lucas", "Pedro", "João", "Antônio", "Rafael", "Gabriel"],
   "femaleWords": [],
   "maleWords": [],
   "femalePhrases": [],

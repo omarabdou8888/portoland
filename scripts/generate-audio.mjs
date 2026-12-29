@@ -11,6 +11,9 @@ function run(command, args) {
 
 run(process.execPath, [path.join(root, "scripts", "collect-phrases.mjs")]);
 
-const venvPython = path.join(root, "tools", "piper-venv", "Scripts", "python.exe");
+const venvPython =
+  process.platform === "win32"
+    ? path.join(root, "tools", "edge-tts-venv", "Scripts", "python.exe")
+    : path.join(root, "tools", "edge-tts-venv", "bin", "python");
 const python = fs.existsSync(venvPython) ? venvPython : "python";
 run(python, [path.join(root, "scripts", "synthesize-audio.py"), ...process.argv.slice(2)]);

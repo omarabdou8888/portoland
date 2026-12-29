@@ -1,102 +1,152 @@
 {
-  "70022f73f7bc5ece.wav": {
+  "c40d1615e61f9a1d.mp3": {
     "text": "oi",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "b785565813c36fbc.wav": {
+  "0006bc9a5052c87e.mp3": {
     "text": "Oi, tudo bem?",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "3ba8efce6c2b5b24.wav": {
+  "c66a007753bef93e.mp3": {
     "text": "bom dia",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "c25b4c04fbfabf0f.wav": {
+  "090e482a21cfbfe5.mp3": {
     "text": "Bom dia, Ana!",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "f23bc5e6531c99dc.wav": {
+  "89838fda5f882c05.mp3": {
     "text": "boa tarde",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "d8a1481532637b29.wav": {
+  "0003d5a1ff927cd6.mp3": {
     "text": "Boa tarde, Ana!",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "470e569502dbdebf.wav": {
+  "76d595715bb5a413.mp3": {
     "text": "boa noite",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "8e503034fcc17d24.wav": {
+  "953d3bc877d7f4c3.mp3": {
     "text": "Boa noite, Ana!",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "7b2604e9e403fa3c.wav": {
+  "ca63c2706da94e70.mp3": {
     "text": "tudo bem?",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "adabba2ad332ba69.wav": {
+  "0846e4b16fe576e1.mp3": {
     "text": "Tudo bem? Eu sou o Lucas.",
-    "voice": "faber"
+    "voice": "antonio",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-AntonioNeural"
   },
-  "15baa64168a94b43.wav": {
+  "d9110e7f198495d9.mp3": {
     "text": "prazer",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "8c1724119c1a09db.wav": {
+  "4020631496a26dc1.mp3": {
     "text": "Prazer, eu sou a Ana.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "be6ea38ba43b2369.wav": {
+  "1862836534870962.mp3": {
     "text": "eu",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "fd400c017297304e.wav": {
+  "c6f3e1c801b7a0a9.mp3": {
     "text": "Eu sou a Ana.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "6649905a8b4d652b.wav": {
+  "79acc8fc241ead8d.mp3": {
     "text": "você",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "277ad918bd682efa.wav": {
+  "f3d68295dc6ad308.mp3": {
     "text": "Você é o Lucas?",
-    "voice": "faber"
+    "voice": "antonio",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-AntonioNeural"
   },
-  "3bec8acdee20c66a.wav": {
+  "c83bb020522d0216.mp3": {
     "text": "a gente",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "5d3464dc27d43982.wav": {
+  "cf9f826c9f3c32e5.mp3": {
     "text": "A gente fala português.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "0c853e1682934617.wav": {
+  "b2fda45a32fd7ead.mp3": {
     "text": "tchau",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "7840773e9366c436.wav": {
+  "effe8e06cddddeed.mp3": {
     "text": "Tchau, Ana! Até logo!",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "296dba7361e5f790.wav": {
+  "9d4184e4c95f69d9.mp3": {
     "text": "Falo português.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "bdbdfc3edf9b7d71.wav": {
+  "2b55414753c2e704.mp3": {
     "text": "Você fala inglês?",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "0a2a13a9cd5f2521.wav": {
+  "cbe2dfa9cd81ad4b.mp3": {
     "text": "A gente mora aqui.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "2fa4983fb4154e10.wav": {
+  "d63e261ed60df854.mp3": {
     "text": "Eles são do Brasil.",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   },
-  "715636e39e60ae42.wav": {
+  "6cb13a08fff51c93.mp3": {
     "text": "Boa tarde! Tudo bem?",
-    "voice": "faber"
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   }
 }
