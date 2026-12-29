@@ -1,0 +1,73 @@
+.splash {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: popIn 420ms ease both;
+}
+
+.logo {
+  width: clamp(150px, 24vw, 220px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 22px rgba(10, 59, 37, 0.18));
+}
+
+.wordmark {
+  margin-top: 0.8rem;
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.tagline {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.loader {
+  display: inline-flex;
+  gap: 0.4rem;
+  margin-top: 1.4rem;
+}
+
+.loader i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green-strong);
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.loader i:nth-child(2) {
+  background: var(--yellow-deep);
+  animation-delay: 0.15s;
+}
+
+.loader i:nth-child(3) {
+  background: var(--blue-bright);
+  animation-delay: 0.3s;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-6px);
+    opacity: 1;
+  }
+}

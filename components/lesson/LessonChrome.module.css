@@ -1,0 +1,161 @@
+.topBar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid rgba(200, 189, 163, 0.7);
+  background: rgba(248, 243, 229, 0.92);
+  backdrop-filter: blur(16px);
+}
+
+.topBarInner {
+  width: min(100% - 32px, 900px);
+  margin-inline: auto;
+  padding: 0.75rem 0 0.65rem;
+}
+
+.topBarRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: none;
+  min-height: 40px;
+  padding: 0.4rem 0.65rem;
+  margin-left: -0.4rem;
+  border-radius: var(--radius-pill);
+  color: var(--green-deep);
+  font-size: 0.84rem;
+  font-weight: 900;
+}
+
+.backButton:hover {
+  background: rgba(10, 59, 37, 0.08);
+}
+
+.topBarTitle {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.topBarKicker {
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.topBarLesson {
+  margin-top: 0.1rem;
+  overflow: hidden;
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stepCounter {
+  flex: none;
+  min-width: 3.2rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-align: right;
+}
+
+.stepCounter strong {
+  color: var(--green-deep);
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.progressTrack {
+  height: 10px;
+  margin-top: 0.6rem;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(10, 59, 37, 0.1);
+}
+
+.progressTrack span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--green-strong), #18a159);
+  transition: width 380ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Footer */
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 35;
+  border-top: 1px solid rgba(200, 189, 163, 0.72);
+  background: rgba(255, 253, 248, 0.93);
+  backdrop-filter: blur(16px);
+}
+
+.footerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(100% - 32px, 900px);
+  margin-inline: auto;
+  padding: 0.85rem 0;
+}
+
+.footerHint {
+  max-width: 30rem;
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.footerButton {
+  flex: none;
+  min-width: 150px;
+}
+
+.feedbackSlot {
+  width: min(100% - 32px, 820px);
+  margin-inline: auto;
+  padding-bottom: 1rem;
+}
+
+@media (max-width: 600px) {
+  .topBarInner,
+  .footerInner,
+  .feedbackSlot {
+    width: min(100% - 24px, 900px);
+  }
+
+  .backLabel {
+    display: none;
+  }
+
+  .footerInner {
+    gap: 0.6rem;
+  }
+
+  .footerHint {
+    font-size: 0.78rem;
+  }
+
+  .footerButton {
+    min-width: 132px;
+    padding-inline: 1rem;
+  }
+}

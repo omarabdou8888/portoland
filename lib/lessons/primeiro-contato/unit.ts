@@ -1,0 +1,68 @@
+import type { Unit } from "@/lib/types";
+
+export const unit: Unit = {
+  id: "unit-01-primeiro-contato",
+  number: 1,
+  title: "Primeiro contato",
+  description:
+    "Say olá, introduce yourself, and learn the pronouns that keep a first conversation moving.",
+  status: "available",
+  lessons: [
+    {
+      id: "primeiro-contato-1-1",
+      unitId: "unit-01-primeiro-contato",
+      number: 1,
+      title: "Oi! Prazer.",
+      subtitle: "Greet someone, ask how they are, and introduce yourself.",
+      canDo:
+        "Greet people at different times of day, introduce yourself, and choose the right subject pronoun for a first conversation.",
+      estimatedMinutes: 8,
+      status: "available",
+      kind: "core",
+    },
+    {
+      id: "primeiro-contato-1-2",
+      unitId: "unit-01-primeiro-contato",
+      number: 2,
+      title: "Quem é você?",
+      subtitle: "Use ser and estar for identity, origin, and how you feel.",
+      canDo: "Talk about who people are, where they are from, and how they are feeling.",
+      estimatedMinutes: 9,
+      status: "locked",
+      kind: "core",
+    },
+    {
+      id: "primeiro-contato-1-3",
+      unitId: "unit-01-primeiro-contato",
+      number: 3,
+      title: "Uma pessoa, duas pessoas",
+      subtitle: "Make nouns plural and match words to masculine and feminine forms.",
+      canDo: "Describe people and things with the right gender and number.",
+      estimatedMinutes: 9,
+      status: "locked",
+      kind: "core",
+    },
+    {
+      id: "primeiro-contato-1-4",
+      unitId: "unit-01-primeiro-contato",
+      number: 4,
+      title: "O, a, um, uma",
+      subtitle: "Use articles naturally when you talk about people and things.",
+      canDo: "Choose between o, a, os, as and um, uma, uns, umas in everyday sentences.",
+      estimatedMinutes: 9,
+      status: "locked",
+      kind: "core",
+    },
+    {
+      id: "primeiro-contato-1-5",
+      unitId: "unit-01-primeiro-contato",
+      number: 5,
+      title: "Revisão em conversa",
+      subtitle: "Recycle greetings, introductions, ser/estar, and articles.",
+      canDo: "Handle a complete first meeting from olá to tchau.",
+      estimatedMinutes: 10,
+      status: "locked",
+      kind: "review",
+    },
+  ],
+};

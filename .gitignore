@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# production
+/build
+
+# local env files
+.env*.local
+.env
+
+# python tools and voice models
+/tools/
+/models/
+__pycache__/
+*.pyc
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+
+# raw vocabulary source deck (kept locally, not needed for the app)
+*.apkg

@@ -1,0 +1,133 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  font-weight: 800;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    transform 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
+}
+
+.button svg {
+  flex: none;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--blue-bright);
+  outline-offset: 3px;
+}
+
+.button:disabled {
+  opacity: 0.48;
+  box-shadow: none;
+  transform: none;
+}
+
+.primary {
+  color: #fff;
+  background: var(--green-strong);
+  box-shadow: 0 4px 0 #055229;
+}
+
+.primary:hover:not(:disabled) {
+  background: #076d34;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #055229;
+}
+
+.primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #055229;
+}
+
+.secondary {
+  color: var(--green-deep);
+  background: var(--surface);
+  border-color: var(--line-strong);
+  box-shadow: 0 3px 0 rgba(10, 59, 37, 0.12);
+}
+
+.secondary:hover:not(:disabled) {
+  border-color: var(--green-strong);
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.secondary:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 rgba(10, 59, 37, 0.12);
+}
+
+.blue {
+  color: #fff;
+  background: var(--blue-bright);
+  box-shadow: 0 4px 0 #12358b;
+}
+
+.blue:hover:not(:disabled) {
+  background: #1a45ad;
+  transform: translateY(-1px);
+}
+
+.blue:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #12358b;
+}
+
+.yellow {
+  color: var(--green-deep);
+  background: var(--yellow);
+  border-color: #e3c200;
+  box-shadow: 0 4px 0 #b89400;
+}
+
+.yellow:hover:not(:disabled) {
+  background: #ffe533;
+  transform: translateY(-1px);
+}
+
+.yellow:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #b89400;
+}
+
+.ghost {
+  color: var(--green-deep);
+  background: transparent;
+}
+
+.ghost:hover:not(:disabled) {
+  background: rgba(10, 59, 37, 0.07);
+}
+
+.sm {
+  min-height: 40px;
+  padding: 0.6rem 0.95rem;
+  font-size: 0.88rem;
+}
+
+.md {
+  min-height: 48px;
+  padding: 0.75rem 1.25rem;
+}
+
+.lg {
+  min-height: 56px;
+  padding: 0.95rem 1.65rem;
+  font-size: 1.04rem;
+}
+
+.fullWidth {
+  width: 100%;
+}

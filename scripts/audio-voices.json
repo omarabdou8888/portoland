@@ -1,0 +1,12 @@
+{
+  "default": "faber",
+  "voices": {
+    "faber": "pt_BR-faber-medium.onnx"
+  },
+  "femaleNames": [],
+  "maleNames": [],
+  "femaleWords": [],
+  "maleWords": [],
+  "femalePhrases": [],
+  "malePhrases": []
+}

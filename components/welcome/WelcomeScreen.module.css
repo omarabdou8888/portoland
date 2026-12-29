@@ -1,0 +1,422 @@
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: min(100% - 40px, 1180px);
+  margin-inline: auto;
+  padding: 1.3rem 0 2rem;
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.miniLogo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.wordmark {
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+.betaChip {
+  margin-left: 0.4rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  flex: 1;
+  padding: clamp(2.5rem, 6vh, 5rem) 0 clamp(2rem, 5vh, 4rem);
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+  animation: popIn 520ms ease both;
+}
+
+.kicker {
+  color: var(--green-strong);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 0.85rem;
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6.5vw, 5.6rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 0.95;
+}
+
+.title span {
+  position: relative;
+  display: inline-block;
+  color: var(--green-deep);
+  z-index: 0;
+}
+
+.title span::after {
+  content: "";
+  position: absolute;
+  left: -2%;
+  right: -4%;
+  bottom: 0.06em;
+  height: 0.3em;
+  border-radius: 6px;
+  background: var(--yellow);
+  z-index: -1;
+  transform: rotate(-1.4deg);
+}
+
+.lead {
+  max-width: 33rem;
+  margin-top: 1.4rem;
+  color: #34473b;
+  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
+  line-height: 1.65;
+}
+
+.lead strong {
+  color: var(--green-deep);
+  font-weight: 900;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.9rem;
+}
+
+.note {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.art {
+  position: relative;
+  min-height: 470px;
+  animation: popIn 620ms 80ms ease both;
+}
+
+.sun {
+  position: absolute;
+  top: 2%;
+  right: 7%;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  background: var(--yellow);
+  box-shadow: 0 0 0 22px rgba(255, 223, 0, 0.2);
+}
+
+.blueArc {
+  position: absolute;
+  right: -20%;
+  bottom: -8%;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  border: 44px solid var(--blue);
+  opacity: 0.92;
+}
+
+.greenArc {
+  position: absolute;
+  left: -12%;
+  top: 12%;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  border: 34px solid var(--green);
+  opacity: 0.9;
+}
+
+.birdCard {
+  position: absolute;
+  top: 50%;
+  left: 48%;
+  display: grid;
+  place-items: center;
+  width: clamp(250px, 31vw, 370px);
+  aspect-ratio: 1;
+  padding: 1.2rem;
+  border-radius: 42px;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  box-shadow: var(--shadow-lg), 10px 10px 0 rgba(255, 223, 0, 0.95);
+  transform: translate(-50%, -52%) rotate(-3deg);
+  animation: floaty 5.5s ease-in-out infinite;
+  --float-rotate: -3deg;
+}
+
+.bird {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.stamp {
+  position: absolute;
+  top: 2%;
+  left: 4%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  border: 2.5px dashed var(--green-strong);
+  background: var(--green-soft);
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-weight: 800;
+  transform: rotate(-11deg);
+  box-shadow: 0 5px 0 rgba(10, 59, 37, 0.1);
+}
+
+.stamp span {
+  font-size: 1.45rem;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.stamp small {
+  margin-top: 0.2rem;
+  font-family: var(--font-sans);
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.noteCard {
+  position: absolute;
+  right: 0;
+  bottom: 3%;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  padding: 0.95rem 1.1rem 1rem;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  box-shadow: 0 6px 0 rgba(10, 59, 37, 0.12);
+  transform: rotate(3.5deg);
+}
+
+.noteLabel {
+  color: var(--green-strong);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.noteCard strong {
+  margin-top: 0.2rem;
+  color: var(--green-deep);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.noteSub {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.routeLine {
+  position: absolute;
+  left: 16%;
+  bottom: 18%;
+  width: 34%;
+  border-top: 2.5px dashed var(--green-deep);
+  opacity: 0.35;
+  transform: rotate(16deg);
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.highlight {
+  padding: 1.15rem 1.2rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(200, 189, 163, 0.8);
+  background: rgba(255, 253, 248, 0.76);
+}
+
+.highlightIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 0.65rem;
+  border-radius: 12px;
+  background: var(--green-soft);
+  color: var(--green-strong);
+  border: 1px solid var(--green-line);
+}
+
+.highlight:nth-child(2) .highlightIcon {
+  background: var(--yellow-soft);
+  border-color: var(--yellow-line);
+  color: #7c5c00;
+}
+
+.highlight:nth-child(3) .highlightIcon {
+  background: var(--blue-soft);
+  border-color: var(--blue-line);
+  color: var(--blue);
+}
+
+.highlight h2 {
+  color: var(--green-deep);
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: -0.015em;
+}
+
+.highlight p {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.credit {
+  margin-top: 1.7rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 2.8rem;
+  }
+
+  .copy {
+    text-align: center;
+  }
+
+  .lead {
+    margin-inline: auto;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .art {
+    width: min(100%, 520px);
+    min-height: 420px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .page {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .art {
+    min-height: 370px;
+  }
+
+  .sun {
+    width: 150px;
+    height: 150px;
+  }
+
+  .greenArc {
+    width: 220px;
+    height: 220px;
+    border-width: 26px;
+  }
+
+  .blueArc {
+    width: 360px;
+    height: 360px;
+    border-width: 34px;
+  }
+
+  .birdCard {
+    width: 240px;
+    border-radius: 32px;
+  }
+
+  .stamp {
+    width: 84px;
+    height: 84px;
+  }
+
+  .stamp span {
+    font-size: 1.15rem;
+  }
+
+  .noteCard {
+    min-width: 185px;
+    padding: 0.75rem 0.9rem;
+  }
+
+  .noteCard strong {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions > * {
+    width: 100%;
+  }
+
+  .art {
+    min-height: 340px;
+  }
+
+  .birdCard {
+    width: 215px;
+  }
+
+  .noteCard {
+    right: -2%;
+  }
+}
