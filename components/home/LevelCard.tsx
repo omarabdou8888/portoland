@@ -49,17 +49,19 @@ export function LevelCard({ level, completedCount, playableCount }: LevelCardPro
         )}
       </div>
 
-      {active ? (
-        <div className={styles.levelProgress} aria-label={`${percent}% of live lessons complete`}>
-          <span style={{ width: `${percent}%` }} />
-        </div>
-      ) : (
-        <div className={styles.levelProgressPlanned} aria-hidden="true" />
-      )}
+      <div className={styles.levelCardFooter}>
+        {active ? (
+          <div className={styles.levelProgress} aria-label={`${percent}% of live lessons complete`}>
+            <span style={{ width: `${percent}%` }} />
+          </div>
+        ) : (
+          <div className={styles.levelProgressPlanned} aria-hidden="true" />
+        )}
 
-      <span className={styles.levelArrow} aria-hidden="true">
-        <ArrowRightIcon size={18} />
-      </span>
+        <span className={styles.levelArrow} aria-hidden="true">
+          <ArrowRightIcon size={18} />
+        </span>
+      </div>
     </Link>
   );
 }

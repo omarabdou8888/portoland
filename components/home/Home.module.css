@@ -4,15 +4,16 @@
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
   align-items: center;
-  gap: clamp(1.8rem, 4.5vw, 4.2rem);
+  gap: clamp(1.8rem, 3vw, 3.2rem);
   width: min(100% - 40px, var(--page-max));
   margin-inline: auto;
   padding-bottom: clamp(2.2rem, 5vw, 4rem);
 }
 
 .heroCopy {
+  min-width: 0;
   animation: popIn 480ms ease both;
 }
 
@@ -20,10 +21,10 @@
   margin-top: 1rem;
   color: var(--green-deep);
   font-family: var(--font-display);
-  font-size: clamp(2.7rem, 5.6vw, 4.8rem);
+  font-size: clamp(2.35rem, 4.6vw, 3.9rem);
   font-weight: 800;
-  letter-spacing: -0.065em;
-  line-height: 0.96;
+  letter-spacing: -0.055em;
+  line-height: 1.02;
 }
 
 .heroTitle span {
@@ -151,7 +152,7 @@
 }
 
 .continueBody {
-  max-width: 80%;
+  max-width: calc(100% - 116px);
   margin-top: 1.1rem;
 }
 
@@ -203,16 +204,21 @@
   justify-content: space-between;
   gap: 0.8rem;
   margin-top: 1.3rem;
+  padding-right: 116px;
 }
 
 .continueDots {
   display: flex;
-  gap: 0.35rem;
+  flex: 1 1 0;
+  gap: 0.25rem;
+  min-width: 0;
 }
 
 .continueDots span {
-  width: 28px;
-  height: 8px;
+  flex: 1 1 0;
+  min-width: 2px;
+  max-width: 26px;
+  height: 7px;
   border-radius: 99px;
   background: var(--paper-deep);
   border: 1px solid var(--line);
@@ -225,12 +231,12 @@
 
 .continueBird {
   position: absolute;
-  right: -18px;
-  bottom: 64px;
-  width: 142px;
-  height: 142px;
+  right: 14px;
+  bottom: 22px;
+  width: 104px;
+  height: 104px;
   opacity: 0.95;
-  transform: rotate(7deg);
+  transform: rotate(5deg);
   z-index: 1;
   pointer-events: none;
 }
@@ -526,10 +532,18 @@
   color: rgba(255, 255, 255, 0.78);
 }
 
+.levelCardFooter {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+
 .levelProgress,
 .levelProgressPlanned {
+  flex: 1 1 auto;
+  min-width: 0;
   height: 8px;
-  margin-top: 0.65rem;
   overflow: hidden;
   border-radius: 99px;
   background: var(--paper-deep);
@@ -567,9 +581,7 @@
 }
 
 .levelArrow {
-  position: absolute;
-  right: 1rem;
-  bottom: 1rem;
+  flex: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -614,12 +626,24 @@
     width: min(100% - 28px, var(--page-max));
   }
 
+  .hero {
+    gap: 1.4rem;
+  }
+
+  .heroTitle {
+    font-size: clamp(2.05rem, 9.4vw, 2.75rem);
+  }
+
   .continueCard {
     box-shadow: 6px 6px 0 var(--yellow), var(--shadow-md);
   }
 
   .continueBody {
     max-width: 100%;
+  }
+
+  .continueFooter {
+    padding-right: 0;
   }
 
   .continueBird {
