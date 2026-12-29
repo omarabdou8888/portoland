@@ -91,7 +91,7 @@ export function ReviewDashboard() {
             {dueCount > 0
               ? `${dueCount} card${dueCount === 1 ? "" : "s"} ready when you are.`
               : totalCards === 0
-                ? "Your first review cards are waiting in A1."
+                ? "Your first review cards are waiting in A1 and A2."
                 : "You're all caught up."}
           </h2>
           <p>

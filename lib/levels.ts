@@ -3,6 +3,10 @@ import { unit as primeiroContato } from "@/lib/lessons/primeiro-contato/unit";
 import { unit as pessoasRotina } from "@/lib/lessons/pessoas-rotina/unit";
 import { unit as necessidadesPerguntas } from "@/lib/lessons/necessidades-perguntas/unit";
 import { unit as ondeQuando } from "@/lib/lessons/onde-quando/unit";
+import { unit as diaADiaPlanos } from "@/lib/lessons/dia-a-dia-planos/unit";
+import { unit as historiasPlanos } from "@/lib/lessons/historias-planos/unit";
+import { unit as naRuaCompras } from "@/lib/lessons/na-rua-compras/unit";
+import { unit as necessidadesOpinioes } from "@/lib/lessons/necessidades-opinioes/unit";
 
 function plannedUnit(
   id: string,
@@ -26,36 +30,7 @@ function plannedUnit(
 
 export const a1Units: Unit[] = [primeiroContato, pessoasRotina, necessidadesPerguntas, ondeQuando];
 
-export const a2Units: Unit[] = [
-  plannedUnit(
-    "unit-05-dia-a-dia-planos",
-    1,
-    "Dia a dia e planos",
-    "Describe what is happening now, make plans, and ask for help.",
-    5,
-  ),
-  plannedUnit(
-    "unit-06-historias-planos",
-    2,
-    "Histórias e planos",
-    "Tell past stories, compare habits, and talk about the future.",
-    5,
-  ),
-  plannedUnit(
-    "unit-07-na-rua-compras",
-    3,
-    "Na rua e nas compras",
-    "Order, shop, compare, and make polite requests.",
-    4,
-  ),
-  plannedUnit(
-    "unit-08-necessidades-opinioes",
-    4,
-    "Necessidades e opiniões",
-    "Talk about obligations, quantities, and what you think.",
-    4,
-  ),
-];
+export const a2Units: Unit[] = [diaADiaPlanos, historiasPlanos, naRuaCompras, necessidadesOpinioes];
 
 export const b1Units: Unit[] = [
   plannedUnit(
@@ -148,7 +123,7 @@ export const levels: Level[] = [
       "Move through daily routines, plans, past experiences, shopping, food, travel, and social interactions.",
     outcome:
       "Tell stories, make plans, order and shop, compare things, and explain preferences and obligations.",
-    status: "planned",
+    status: "available",
     units: a2Units,
   },
   {

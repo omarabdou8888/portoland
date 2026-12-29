@@ -1,5 +1,1665 @@
 [
   {
+    "text": "agora",
+    "voice": "francisca",
+    "file": "44e37de425346be7.mp3"
+  },
+  {
+    "text": "Estou estudando agora.",
+    "voice": "francisca",
+    "file": "43cae75a991eacfc.mp3"
+  },
+  {
+    "text": "estou fazendo",
+    "voice": "francisca",
+    "file": "ce09ba9c03262b83.mp3"
+  },
+  {
+    "text": "Estou fazendo o jantar.",
+    "voice": "francisca",
+    "file": "8398581e5cbf9406.mp3"
+  },
+  {
+    "text": "está falando",
+    "voice": "francisca",
+    "file": "b6bb9824323b3cb4.mp3"
+  },
+  {
+    "text": "A Ana está falando com o Lucas.",
+    "voice": "francisca",
+    "file": "193707d8209d1271.mp3"
+  },
+  {
+    "text": "estou trabalhando",
+    "voice": "francisca",
+    "file": "d4a5dc478f97ec89.mp3"
+  },
+  {
+    "text": "Hoje estou trabalhando em casa.",
+    "voice": "francisca",
+    "file": "4021405ca01044ea.mp3"
+  },
+  {
+    "text": "estamos esperando",
+    "voice": "francisca",
+    "file": "08c82febdfb38cb5.mp3"
+  },
+  {
+    "text": "Estamos esperando o ônibus.",
+    "voice": "francisca",
+    "file": "6476d6512a3e3ead.mp3"
+  },
+  {
+    "text": "está chovendo",
+    "voice": "francisca",
+    "file": "b47f43981c8ac8b2.mp3"
+  },
+  {
+    "text": "Está chovendo lá fora.",
+    "voice": "francisca",
+    "file": "1417722c9c734866.mp3"
+  },
+  {
+    "text": "estou aprendendo",
+    "voice": "francisca",
+    "file": "988262c2da9640ff.mp3"
+  },
+  {
+    "text": "Estou aprendendo português.",
+    "voice": "francisca",
+    "file": "f2013d52ea60af3d.mp3"
+  },
+  {
+    "text": "estou indo",
+    "voice": "francisca",
+    "file": "7f94325b2c6b21c5.mp3"
+  },
+  {
+    "text": "Estou indo para o trabalho.",
+    "voice": "francisca",
+    "file": "aefb0d7424cc1c2c.mp3"
+  },
+  {
+    "text": "A gente está falando com a Ana.",
+    "voice": "francisca",
+    "file": "e601f46708aff0d7.mp3"
+  },
+  {
+    "text": "Eles estão esperando o ônibus.",
+    "voice": "francisca",
+    "file": "86c1625bbb1844eb.mp3"
+  },
+  {
+    "text": "Está chovendo hoje.",
+    "voice": "francisca",
+    "file": "6f29d375d4030af6.mp3"
+  },
+  {
+    "text": "O que você está fazendo?",
+    "voice": "francisca",
+    "file": "006b7e12128de3fa.mp3"
+  },
+  {
+    "text": "Estou esperando o ônibus agora.",
+    "voice": "francisca",
+    "file": "b78cbc26a90e24b5.mp3"
+  },
+  {
+    "text": "vou viajar",
+    "voice": "francisca",
+    "file": "12315d56146397ca.mp3"
+  },
+  {
+    "text": "Vou viajar no fim de semana.",
+    "voice": "francisca",
+    "file": "20a0feb42d42548d.mp3"
+  },
+  {
+    "text": "vou te ligar",
+    "voice": "francisca",
+    "file": "79ad938598486e05.mp3"
+  },
+  {
+    "text": "Vou te ligar mais tarde.",
+    "voice": "francisca",
+    "file": "28ce97cc95a9dfb5.mp3"
+  },
+  {
+    "text": "vai começar",
+    "voice": "francisca",
+    "file": "04d57d7becf42257.mp3"
+  },
+  {
+    "text": "A aula vai começar agora.",
+    "voice": "francisca",
+    "file": "d78c370c08b494fb.mp3"
+  },
+  {
+    "text": "vamos almoçar",
+    "voice": "francisca",
+    "file": "a6db9bb2815bf1e0.mp3"
+  },
+  {
+    "text": "Vamos almoçar juntos?",
+    "voice": "francisca",
+    "file": "1b355ec1d3b537c5.mp3"
+  },
+  {
+    "text": "depois",
+    "voice": "francisca",
+    "file": "48ae48dec375a68d.mp3"
+  },
+  {
+    "text": "Depois eu falo com você.",
+    "voice": "francisca",
+    "file": "52e5e637e099fc04.mp3"
+  },
+  {
+    "text": "esta noite",
+    "voice": "francisca",
+    "file": "5179c51bf66133f8.mp3"
+  },
+  {
+    "text": "Esta noite vou ficar em casa.",
+    "voice": "francisca",
+    "file": "211ad6208467ec6b.mp3"
+  },
+  {
+    "text": "no fim de semana",
+    "voice": "francisca",
+    "file": "1f9e27bfb2bd7e19.mp3"
+  },
+  {
+    "text": "No fim de semana, a gente vai descansar.",
+    "voice": "francisca",
+    "file": "afab99d22852771f.mp3"
+  },
+  {
+    "text": "vou tentar",
+    "voice": "francisca",
+    "file": "aefd80ac77b2793d.mp3"
+  },
+  {
+    "text": "Vou tentar chegar cedo.",
+    "voice": "francisca",
+    "file": "010cf83e46393042.mp3"
+  },
+  {
+    "text": "Vou viajar amanhã.",
+    "voice": "francisca",
+    "file": "4c71f8f5285b607e.mp3"
+  },
+  {
+    "text": "A gente vai sair esta noite.",
+    "voice": "francisca",
+    "file": "3f555379b74b073b.mp3"
+  },
+  {
+    "text": "Você vai estudar depois?",
+    "voice": "francisca",
+    "file": "dcc2d86057e6f76c.mp3"
+  },
+  {
+    "text": "Eles vão chegar às oito.",
+    "voice": "francisca",
+    "file": "22db8a6eaa705fbc.mp3"
+  },
+  {
+    "text": "Vou te ligar no fim de semana.",
+    "voice": "francisca",
+    "file": "735d6dae50ccdf48.mp3"
+  },
+  {
+    "text": "me levanto",
+    "voice": "francisca",
+    "file": "e8d3974e8816062f.mp3"
+  },
+  {
+    "text": "Eu me levanto às sete.",
+    "voice": "francisca",
+    "file": "dd7ab4de9e031df9.mp3"
+  },
+  {
+    "text": "me chamo",
+    "voice": "francisca",
+    "file": "27e896a99fe66d4c.mp3"
+  },
+  {
+    "text": "Me chamo Ana.",
+    "voice": "francisca",
+    "file": "f2926e538f8ec539.mp3"
+  },
+  {
+    "text": "me lembro de",
+    "voice": "francisca",
+    "file": "b1a19e549805cc90.mp3"
+  },
+  {
+    "text": "Me lembro do seu nome.",
+    "voice": "francisca",
+    "file": "fed873fb2b168fc9.mp3"
+  },
+  {
+    "text": "se sente",
+    "voice": "francisca",
+    "file": "20b11740d9cc00eb.mp3"
+  },
+  {
+    "text": "Ela se sente feliz hoje.",
+    "voice": "francisca",
+    "file": "1f47ed21b44b332f.mp3"
+  },
+  {
+    "text": "se veste",
+    "voice": "francisca",
+    "file": "ef7a4b4316b7cf55.mp3"
+  },
+  {
+    "text": "Ele se veste rápido.",
+    "voice": "francisca",
+    "file": "f5bf1864872b2c7d.mp3"
+  },
+  {
+    "text": "se deita",
+    "voice": "francisca",
+    "file": "a39fc216c6308eba.mp3"
+  },
+  {
+    "text": "A gente se deita tarde.",
+    "voice": "francisca",
+    "file": "edeba580f3af94f4.mp3"
+  },
+  {
+    "text": "me acordo",
+    "voice": "francisca",
+    "file": "becf12d95455cacc.mp3"
+  },
+  {
+    "text": "Me acordo cedo todo dia.",
+    "voice": "francisca",
+    "file": "7ceb26c9211d9e78.mp3"
+  },
+  {
+    "text": "se preocupa",
+    "voice": "francisca",
+    "file": "75fc5a79f93a49b4.mp3"
+  },
+  {
+    "text": "Minha mãe se preocupa muito.",
+    "voice": "francisca",
+    "file": "f5097ce341a19753.mp3"
+  },
+  {
+    "text": "Você se lembra do meu nome?",
+    "voice": "francisca",
+    "file": "c0098507c86d4248.mp3"
+  },
+  {
+    "text": "A gente se deita cedo.",
+    "voice": "francisca",
+    "file": "a99678718f01d32d.mp3"
+  },
+  {
+    "text": "Ele se sente cansado hoje.",
+    "voice": "francisca",
+    "file": "9c481d755b2fe3d8.mp3"
+  },
+  {
+    "text": "Me chamo Ana. E você?",
+    "voice": "francisca",
+    "file": "fe4e0d8861b9d63c.mp3"
+  },
+  {
+    "text": "me ajuda",
+    "voice": "francisca",
+    "file": "c450a12a723a1904.mp3"
+  },
+  {
+    "text": "Me ajuda com esta caixa?",
+    "voice": "francisca",
+    "file": "4d5d62eec8f7198f.mp3"
+  },
+  {
+    "text": "não se preocupe",
+    "voice": "francisca",
+    "file": "b37ce413a69920a6.mp3"
+  },
+  {
+    "text": "Não se preocupe, eu vou chegar.",
+    "voice": "francisca",
+    "file": "8a992293149f453a.mp3"
+  },
+  {
+    "text": "te ligo",
+    "voice": "francisca",
+    "file": "5989d3607d155740.mp3"
+  },
+  {
+    "text": "Te ligo quando eu chegar.",
+    "voice": "francisca",
+    "file": "673b2f59739253e9.mp3"
+  },
+  {
+    "text": "ele me disse",
+    "voice": "francisca",
+    "file": "701faaede49b1efe.mp3"
+  },
+  {
+    "text": "Ele me disse que vai vir.",
+    "voice": "francisca",
+    "file": "fc0eebc31aed3c4c.mp3"
+  },
+  {
+    "text": "me avisa",
+    "voice": "francisca",
+    "file": "236b92aeca2a7a45.mp3"
+  },
+  {
+    "text": "Me avisa se você for sair.",
+    "voice": "francisca",
+    "file": "a1d09ecdbc4830d3.mp3"
+  },
+  {
+    "text": "não me importo",
+    "voice": "francisca",
+    "file": "4f7a54e4b1c58128.mp3"
+  },
+  {
+    "text": "Não me importo de esperar.",
+    "voice": "francisca",
+    "file": "c70337beaf2cce6a.mp3"
+  },
+  {
+    "text": "pode me ajudar",
+    "voice": "francisca",
+    "file": "34618054abeabf44.mp3"
+  },
+  {
+    "text": "Pode me ajudar com isso?",
+    "voice": "francisca",
+    "file": "322d363cebe845bb.mp3"
+  },
+  {
+    "text": "se lembra",
+    "voice": "francisca",
+    "file": "f2612c7b459de9b8.mp3"
+  },
+  {
+    "text": "Você se lembra da festa?",
+    "voice": "francisca",
+    "file": "c586af6528888d0e.mp3"
+  },
+  {
+    "text": "Me ajuda, por favor.",
+    "voice": "francisca",
+    "file": "9419594211529310.mp3"
+  },
+  {
+    "text": "Não se preocupe com isso.",
+    "voice": "francisca",
+    "file": "88520ee65d69908e.mp3"
+  },
+  {
+    "text": "Te ligo quando chegar.",
+    "voice": "francisca",
+    "file": "432484bda204714a.mp3"
+  },
+  {
+    "text": "Ele me disse a verdade.",
+    "voice": "francisca",
+    "file": "5b800d6e46ab8fd0.mp3"
+  },
+  {
+    "text": "Pode me ajudar com a mala?",
+    "voice": "francisca",
+    "file": "3ddf4093880f1bbb.mp3"
+  },
+  {
+    "text": "Não se preocupe, eu te ligo.",
+    "voice": "francisca",
+    "file": "81aae3a47c8c6ed3.mp3"
+  },
+  {
+    "text": "espera",
+    "voice": "francisca",
+    "file": "c32cdfe56b77d487.mp3"
+  },
+  {
+    "text": "Espera um minuto!",
+    "voice": "francisca",
+    "file": "0c9d477754e6d68a.mp3"
+  },
+  {
+    "text": "olha",
+    "voice": "francisca",
+    "file": "da3b2990dfc5c3d1.mp3"
+  },
+  {
+    "text": "Olha este café!",
+    "voice": "francisca",
+    "file": "4e2b5d1374bbe407.mp3"
+  },
+  {
+    "text": "me traz",
+    "voice": "francisca",
+    "file": "80ae269fee7de6f6.mp3"
+  },
+  {
+    "text": "Me traz um copo de água, por favor.",
+    "voice": "francisca",
+    "file": "2b3e1c502d171c38.mp3"
+  },
+  {
+    "text": "faz isso",
+    "voice": "francisca",
+    "file": "10c6ba98f8fde413.mp3"
+  },
+  {
+    "text": "Faz isso por mim?",
+    "voice": "francisca",
+    "file": "9ff99570d73b5c05.mp3"
+  },
+  {
+    "text": "vem aqui",
+    "voice": "francisca",
+    "file": "6a3b804e44fa82b9.mp3"
+  },
+  {
+    "text": "Vem aqui, por favor.",
+    "voice": "francisca",
+    "file": "ead71721d231d80f.mp3"
+  },
+  {
+    "text": "fala",
+    "voice": "francisca",
+    "file": "8cccab55fc3282d0.mp3"
+  },
+  {
+    "text": "Fala mais devagar, por favor.",
+    "voice": "francisca",
+    "file": "177e4899207f06c1.mp3"
+  },
+  {
+    "text": "não faz isso",
+    "voice": "francisca",
+    "file": "9baec26e5780d8ef.mp3"
+  },
+  {
+    "text": "Não faz isso, tá?",
+    "voice": "francisca",
+    "file": "2aecfa1d0c217afb.mp3"
+  },
+  {
+    "text": "senta aqui",
+    "voice": "francisca",
+    "file": "3c337f620159ae2b.mp3"
+  },
+  {
+    "text": "Senta aqui com a gente.",
+    "voice": "francisca",
+    "file": "65ab29a2b8426173.mp3"
+  },
+  {
+    "text": "Espera um minuto, por favor.",
+    "voice": "francisca",
+    "file": "8376ed6cc05e193c.mp3"
+  },
+  {
+    "text": "Me traz a conta, por favor.",
+    "voice": "francisca",
+    "file": "cf34622baf985e19.mp3"
+  },
+  {
+    "text": "Vem aqui, senta com a gente.",
+    "voice": "francisca",
+    "file": "e5c79da4a39219ee.mp3"
+  },
+  {
+    "text": "ontem à noite",
+    "voice": "francisca",
+    "file": "0825bb18d93d695c.mp3"
+  },
+  {
+    "text": "Ontem à noite eu vi um filme.",
+    "voice": "francisca",
+    "file": "4fcb848d4cc69bd3.mp3"
+  },
+  {
+    "text": "semana passada",
+    "voice": "francisca",
+    "file": "715e80c5347097c2.mp3"
+  },
+  {
+    "text": "Semana passada a gente viajou.",
+    "voice": "francisca",
+    "file": "ed4be92f78d3c409.mp3"
+  },
+  {
+    "text": "fui",
+    "voice": "francisca",
+    "file": "0534c517270918e0.mp3"
+  },
+  {
+    "text": "Fui ao mercado ontem.",
+    "voice": "francisca",
+    "file": "c61e316f50678e5c.mp3"
+  },
+  {
+    "text": "fiz",
+    "voice": "francisca",
+    "file": "3016ea014558f9fa.mp3"
+  },
+  {
+    "text": "Fiz o jantar para a minha família.",
+    "voice": "francisca",
+    "file": "86ca88971e5758ef.mp3"
+  },
+  {
+    "text": "falei",
+    "voice": "francisca",
+    "file": "71ed16282a0f6ccc.mp3"
+  },
+  {
+    "text": "Falei com a Ana por telefone.",
+    "voice": "francisca",
+    "file": "ceb041f00f80e9ab.mp3"
+  },
+  {
+    "text": "comi",
+    "voice": "francisca",
+    "file": "405976b9adba038c.mp3"
+  },
+  {
+    "text": "Comi uma pizza deliciosa.",
+    "voice": "francisca",
+    "file": "2df6f10f55d9526f.mp3"
+  },
+  {
+    "text": "vi",
+    "voice": "francisca",
+    "file": "ad55c7e6ab8ea18f.mp3"
+  },
+  {
+    "text": "Vi um filme muito bom.",
+    "voice": "francisca",
+    "file": "0c3abf8b5e3d6a36.mp3"
+  },
+  {
+    "text": "cheguei",
+    "voice": "francisca",
+    "file": "9b5ec6d1f9e97815.mp3"
+  },
+  {
+    "text": "Cheguei em casa tarde.",
+    "voice": "francisca",
+    "file": "f42eedde9747fc7c.mp3"
+  },
+  {
+    "text": "Ontem eu fui ao trabalho.",
+    "voice": "francisca",
+    "file": "118c652c3fff16d3.mp3"
+  },
+  {
+    "text": "A gente comeu bem.",
+    "voice": "francisca",
+    "file": "5c34f2c58bf39cdb.mp3"
+  },
+  {
+    "text": "Você falou com o Lucas?",
+    "voice": "antonio",
+    "file": "02b538d4f5adbfa4.mp3"
+  },
+  {
+    "text": "Eles chegaram tarde.",
+    "voice": "francisca",
+    "file": "8d591a5b8e336276.mp3"
+  },
+  {
+    "text": "Eu vi a Ana semana passada.",
+    "voice": "francisca",
+    "file": "fa296f1c2df40889.mp3"
+  },
+  {
+    "text": "antes",
+    "voice": "francisca",
+    "file": "c87db78935ab340c.mp3"
+  },
+  {
+    "text": "Antes eu morava no interior.",
+    "voice": "francisca",
+    "file": "f0ed5f243ec57d79.mp3"
+  },
+  {
+    "text": "quando eu era criança",
+    "voice": "francisca",
+    "file": "51224e37393f0a8e.mp3"
+  },
+  {
+    "text": "Quando eu era criança, brincava na rua.",
+    "voice": "francisca",
+    "file": "5555ac015bcd2baf.mp3"
+  },
+  {
+    "text": "morava",
+    "voice": "francisca",
+    "file": "e6710f3ef607109c.mp3"
+  },
+  {
+    "text": "Morava perto da praia.",
+    "voice": "francisca",
+    "file": "ed2b20ec7bcb5a1c.mp3"
+  },
+  {
+    "text": "brincava",
+    "voice": "francisca",
+    "file": "55635e6125344e0a.mp3"
+  },
+  {
+    "text": "A gente brincava todo dia.",
+    "voice": "francisca",
+    "file": "4e402633f317568b.mp3"
+  },
+  {
+    "text": "gostava de",
+    "voice": "francisca",
+    "file": "a72896f773e1811e.mp3"
+  },
+  {
+    "text": "Eu gostava de desenhar.",
+    "voice": "francisca",
+    "file": "54c73d47b33a23e6.mp3"
+  },
+  {
+    "text": "tinha",
+    "voice": "francisca",
+    "file": "8e29ccedd1db0e70.mp3"
+  },
+  {
+    "text": "Ela tinha um cachorro.",
+    "voice": "francisca",
+    "file": "c1cbb07adc56da55.mp3"
+  },
+  {
+    "text": "era",
+    "voice": "francisca",
+    "file": "fc90f813130b8674.mp3"
+  },
+  {
+    "text": "Ele era muito tímido.",
+    "voice": "francisca",
+    "file": "61ad9179b36898b0.mp3"
+  },
+  {
+    "text": "ficava",
+    "voice": "francisca",
+    "file": "715c3ee9bd62f7bb.mp3"
+  },
+  {
+    "text": "A gente ficava em casa à tarde.",
+    "voice": "francisca",
+    "file": "515018c0ebaa6f79.mp3"
+  },
+  {
+    "text": "A gente morava perto da praia.",
+    "voice": "francisca",
+    "file": "0bafea4216420926.mp3"
+  },
+  {
+    "text": "Antes eu ficava em casa à tarde.",
+    "voice": "francisca",
+    "file": "3d027b70a49ded56.mp3"
+  },
+  {
+    "text": "Quando eu era criança, eu brincava na rua.",
+    "voice": "francisca",
+    "file": "89cb20b02109025a.mp3"
+  },
+  {
+    "text": "de repente",
+    "voice": "francisca",
+    "file": "85fd1cd9b06880b4.mp3"
+  },
+  {
+    "text": "De repente, começou a chover.",
+    "voice": "francisca",
+    "file": "c6f7115a1fddb9a8.mp3"
+  },
+  {
+    "text": "enquanto",
+    "voice": "francisca",
+    "file": "3f783fd0567eed91.mp3"
+  },
+  {
+    "text": "Enquanto eu estudava, a Ana cozinhava.",
+    "voice": "francisca",
+    "file": "47439c4dc9cc74f6.mp3"
+  },
+  {
+    "text": "naquele dia",
+    "voice": "francisca",
+    "file": "9e8f683a3bd090fa.mp3"
+  },
+  {
+    "text": "Naquele dia, a gente acordou cedo.",
+    "voice": "francisca",
+    "file": "e11d7f80e0c66beb.mp3"
+  },
+  {
+    "text": "no fim",
+    "voice": "francisca",
+    "file": "a46832888bdbd065.mp3"
+  },
+  {
+    "text": "No fim, deu tudo certo.",
+    "voice": "francisca",
+    "file": "8690395070cdabce.mp3"
+  },
+  {
+    "text": "então",
+    "voice": "francisca",
+    "file": "61d555336bee880b.mp3"
+  },
+  {
+    "text": "Então eu peguei o ônibus.",
+    "voice": "francisca",
+    "file": "2feb322b937ff31a.mp3"
+  },
+  {
+    "text": "ao mesmo tempo",
+    "voice": "francisca",
+    "file": "315bef2093f5a66c.mp3"
+  },
+  {
+    "text": "Ela fazia duas coisas ao mesmo tempo.",
+    "voice": "francisca",
+    "file": "329fe0f60e158893.mp3"
+  },
+  {
+    "text": "aconteceu",
+    "voice": "francisca",
+    "file": "d80042c3dda350de.mp3"
+  },
+  {
+    "text": "O que aconteceu ontem?",
+    "voice": "francisca",
+    "file": "f32cec059af7c8c0.mp3"
+  },
+  {
+    "text": "estava",
+    "voice": "francisca",
+    "file": "465a7ed9c7f16f7c.mp3"
+  },
+  {
+    "text": "Eu estava em casa quando você ligou.",
+    "voice": "francisca",
+    "file": "5748ed5b57062792.mp3"
+  },
+  {
+    "text": "Enquanto a gente conversava, ela chegou.",
+    "voice": "francisca",
+    "file": "b9b0ac8ae6d41d07.mp3"
+  },
+  {
+    "text": "Naquele dia, eu acordei cedo e fui trabalhar.",
+    "voice": "francisca",
+    "file": "45a4fff59d51ce11.mp3"
+  },
+  {
+    "text": "mais tarde",
+    "voice": "francisca",
+    "file": "37016095f4d065cf.mp3"
+  },
+  {
+    "text": "Mais tarde a gente conversa.",
+    "voice": "francisca",
+    "file": "32bea5502d4cd568.mp3"
+  },
+  {
+    "text": "semana que vem",
+    "voice": "francisca",
+    "file": "0b7405f098274535.mp3"
+  },
+  {
+    "text": "Semana que vem eu começo o curso.",
+    "voice": "francisca",
+    "file": "6f824ccb0024a579.mp3"
+  },
+  {
+    "text": "no futuro",
+    "voice": "francisca",
+    "file": "ad73d8fb67db6b03.mp3"
+  },
+  {
+    "text": "No futuro, quero morar perto do mar.",
+    "voice": "francisca",
+    "file": "accca8e249c856bf.mp3"
+  },
+  {
+    "text": "provavelmente",
+    "voice": "francisca",
+    "file": "72f6cb03c5194682.mp3"
+  },
+  {
+    "text": "Provavelmente eu vou chegar atrasado.",
+    "voice": "francisca",
+    "file": "6dae722bc1c0b7b7.mp3"
+  },
+  {
+    "text": "com certeza",
+    "voice": "francisca",
+    "file": "7196b614a23f4b95.mp3"
+  },
+  {
+    "text": "Com certeza ela vai gostar do presente.",
+    "voice": "francisca",
+    "file": "d9cb93955233f43f.mp3"
+  },
+  {
+    "text": "talvez",
+    "voice": "francisca",
+    "file": "a94c441a2b409f10.mp3"
+  },
+  {
+    "text": "Talvez a gente saia amanhã.",
+    "voice": "francisca",
+    "file": "a7ba4fc7984b4ef9.mp3"
+  },
+  {
+    "text": "farei",
+    "voice": "francisca",
+    "file": "03bfdfadaa6b8433.mp3"
+  },
+  {
+    "text": "Farei isso mais tarde.",
+    "voice": "francisca",
+    "file": "11fc875a68533250.mp3"
+  },
+  {
+    "text": "será",
+    "voice": "francisca",
+    "file": "16108334ecf94438.mp3"
+  },
+  {
+    "text": "Amanhã será um dia importante.",
+    "voice": "francisca",
+    "file": "f8b99d31e1ab6d40.mp3"
+  },
+  {
+    "text": "Vou fazer isso mais tarde.",
+    "voice": "francisca",
+    "file": "f38c526617f88d74.mp3"
+  },
+  {
+    "text": "A gente vai viajar nas férias.",
+    "voice": "francisca",
+    "file": "4f6a02d2f74f05a4.mp3"
+  },
+  {
+    "text": "Farei o possível para ajudar.",
+    "voice": "francisca",
+    "file": "7f399a708d8b8810.mp3"
+  },
+  {
+    "text": "Semana que vem a gente vai começar o curso.",
+    "voice": "francisca",
+    "file": "a11835b54c6569eb.mp3"
+  },
+  {
+    "text": "há",
+    "voice": "francisca",
+    "file": "01df97c0418eb179.mp3"
+  },
+  {
+    "text": "Cheguei aqui há dois anos.",
+    "voice": "francisca",
+    "file": "e106a330c53cc800.mp3"
+  },
+  {
+    "text": "faz",
+    "voice": "francisca",
+    "file": "b8debf057a50321a.mp3"
+  },
+  {
+    "text": "Faz três meses que estudo português.",
+    "voice": "francisca",
+    "file": "a90dcaad13e4dfbc.mp3"
+  },
+  {
+    "text": "durante",
+    "voice": "francisca",
+    "file": "52ccf90b00136846.mp3"
+  },
+  {
+    "text": "Fiquei em casa durante o fim de semana.",
+    "voice": "francisca",
+    "file": "076751961027d655.mp3"
+  },
+  {
+    "text": "desde",
+    "voice": "francisca",
+    "file": "2ed60cb691976850.mp3"
+  },
+  {
+    "text": "Moro aqui desde 2020.",
+    "voice": "francisca",
+    "file": "faac8a27000a24f9.mp3"
+  },
+  {
+    "text": "por duas horas",
+    "voice": "francisca",
+    "file": "b796baffdcafd94a.mp3"
+  },
+  {
+    "text": "Estudei por duas horas.",
+    "voice": "francisca",
+    "file": "0324769827f3dd1e.mp3"
+  },
+  {
+    "text": "todo dia",
+    "voice": "francisca",
+    "file": "9c7661b59b4efa89.mp3"
+  },
+  {
+    "text": "Eu pratico português todo dia.",
+    "voice": "francisca",
+    "file": "e2e020e53e126f1b.mp3"
+  },
+  {
+    "text": "uma vez por semana",
+    "voice": "francisca",
+    "file": "323623b8fdbd2e7b.mp3"
+  },
+  {
+    "text": "A gente se vê uma vez por semana.",
+    "voice": "francisca",
+    "file": "dde66cb2622c89d4.mp3"
+  },
+  {
+    "text": "de vez em quando",
+    "voice": "francisca",
+    "file": "da21a4b351594ad9.mp3"
+  },
+  {
+    "text": "De vez em quando eu cozinho.",
+    "voice": "francisca",
+    "file": "b7dd223eac40d4cb.mp3"
+  },
+  {
+    "text": "Cheguei ao Brasil há dois anos.",
+    "voice": "francisca",
+    "file": "e86f82115dc23364.mp3"
+  },
+  {
+    "text": "me",
+    "voice": "francisca",
+    "file": "84de9842a9b28dd6.mp3"
+  },
+  {
+    "text": "Ele me ajudou com as compras.",
+    "voice": "francisca",
+    "file": "7c4106aea68bdd96.mp3"
+  },
+  {
+    "text": "te",
+    "voice": "francisca",
+    "file": "3db2a7232f8f7637.mp3"
+  },
+  {
+    "text": "Eu te levo para casa.",
+    "voice": "francisca",
+    "file": "e866c166d367f8b5.mp3"
+  },
+  {
+    "text": "lhe",
+    "voice": "francisca",
+    "file": "c6ff4d42fcf94dfb.mp3"
+  },
+  {
+    "text": "Eu lhe dou o recibo.",
+    "voice": "francisca",
+    "file": "312b11fd6bf97cee.mp3"
+  },
+  {
+    "text": "o",
+    "voice": "francisca",
+    "file": "96d78f6199ff2052.mp3"
+  },
+  {
+    "text": "Eu o vi no mercado.",
+    "voice": "francisca",
+    "file": "e1ac579252259b3d.mp3"
+  },
+  {
+    "text": "eu a vi",
+    "voice": "francisca",
+    "file": "dd85f08f4ff197b5.mp3"
+  },
+  {
+    "text": "A Ana? Eu a vi ontem.",
+    "voice": "francisca",
+    "file": "99fc44ce1ef908ca.mp3"
+  },
+  {
+    "text": "nos",
+    "voice": "francisca",
+    "file": "149331cda2a384c8.mp3"
+  },
+  {
+    "text": "O garçom nos trouxe a conta.",
+    "voice": "francisca",
+    "file": "618568ad736e6467.mp3"
+  },
+  {
+    "text": "comigo",
+    "voice": "francisca",
+    "file": "415e80d6a824e6fd.mp3"
+  },
+  {
+    "text": "Você quer ir comigo?",
+    "voice": "francisca",
+    "file": "7f6bf83edcaa4715.mp3"
+  },
+  {
+    "text": "com você",
+    "voice": "francisca",
+    "file": "062000bf598201da.mp3"
+  },
+  {
+    "text": "Posso contar com você?",
+    "voice": "francisca",
+    "file": "8af85315e2484bb2.mp3"
+  },
+  {
+    "text": "Ele me ajudou com as sacolas.",
+    "voice": "francisca",
+    "file": "bdc25a58818b3f72.mp3"
+  },
+  {
+    "text": "mais barato",
+    "voice": "francisca",
+    "file": "e26ffcf152ded0d1.mp3"
+  },
+  {
+    "text": "Esta camisa é mais barata que aquela.",
+    "voice": "francisca",
+    "file": "0220fbc8fd470d91.mp3"
+  },
+  {
+    "text": "mais caro",
+    "voice": "francisca",
+    "file": "d944a054d9e8252c.mp3"
+  },
+  {
+    "text": "O vestido é mais caro, mas é bonito.",
+    "voice": "francisca",
+    "file": "8917c90a5f47b1e5.mp3"
+  },
+  {
+    "text": "melhor",
+    "voice": "francisca",
+    "file": "5b2c0b4ae945b7b9.mp3"
+  },
+  {
+    "text": "Este café é melhor que o outro.",
+    "voice": "francisca",
+    "file": "b2af5234c885a439.mp3"
+  },
+  {
+    "text": "pior",
+    "voice": "francisca",
+    "file": "ab7ff30980dc207f.mp3"
+  },
+  {
+    "text": "O trânsito hoje está pior.",
+    "voice": "francisca",
+    "file": "123c3cb3f1a24d6a.mp3"
+  },
+  {
+    "text": "tão bom quanto",
+    "voice": "francisca",
+    "file": "8be94c26ccc1dac0.mp3"
+  },
+  {
+    "text": "Este restaurante é tão bom quanto aquele.",
+    "voice": "francisca",
+    "file": "32a038903deb10df.mp3"
+  },
+  {
+    "text": "maior",
+    "voice": "francisca",
+    "file": "c65df48baec87c0e.mp3"
+  },
+  {
+    "text": "A loja nova é maior.",
+    "voice": "francisca",
+    "file": "8b5d6fe90a138916.mp3"
+  },
+  {
+    "text": "menor",
+    "voice": "francisca",
+    "file": "5a4ec2aa112d34d0.mp3"
+  },
+  {
+    "text": "O preço aqui é menor.",
+    "voice": "francisca",
+    "file": "e364ab2ea363f06c.mp3"
+  },
+  {
+    "text": "do que",
+    "voice": "francisca",
+    "file": "7ad3ff767cafde4b.mp3"
+  },
+  {
+    "text": "A gente compra mais frutas do que legumes.",
+    "voice": "francisca",
+    "file": "69a611f581ee5464.mp3"
+  },
+  {
+    "text": "O restaurante é tão bom quanto aquele.",
+    "voice": "francisca",
+    "file": "bed5fb9bf63aa43a.mp3"
+  },
+  {
+    "text": "o mais barato",
+    "voice": "francisca",
+    "file": "833de688816d4d66.mp3"
+  },
+  {
+    "text": "Qual é o mais barato da loja?",
+    "voice": "francisca",
+    "file": "9f46a7333574b24b.mp3"
+  },
+  {
+    "text": "o melhor",
+    "voice": "francisca",
+    "file": "e632d177ca44d4b6.mp3"
+  },
+  {
+    "text": "Este é o melhor café da cidade.",
+    "voice": "francisca",
+    "file": "a3099709d5331ac8.mp3"
+  },
+  {
+    "text": "o pior",
+    "voice": "francisca",
+    "file": "e3e8b8705ebc9c1c.mp3"
+  },
+  {
+    "text": "Foi o pior filme do ano.",
+    "voice": "francisca",
+    "file": "176d3abad1772541.mp3"
+  },
+  {
+    "text": "muito bonito",
+    "voice": "francisca",
+    "file": "5c7f1f0d364578e6.mp3"
+  },
+  {
+    "text": "Este vestido é muito bonito.",
+    "voice": "francisca",
+    "file": "296a0f5919bc1efd.mp3"
+  },
+  {
+    "text": "bastante caro",
+    "voice": "francisca",
+    "file": "3987a0de25e37ae8.mp3"
+  },
+  {
+    "text": "O restaurante é bastante caro.",
+    "voice": "francisca",
+    "file": "a79c62ffdf019e82.mp3"
+  },
+  {
+    "text": "bem legal",
+    "voice": "francisca",
+    "file": "0c471d0911b8c41b.mp3"
+  },
+  {
+    "text": "Esse lugar é bem legal.",
+    "voice": "francisca",
+    "file": "b6f9a50a89b9427b.mp3"
+  },
+  {
+    "text": "gostei demais",
+    "voice": "francisca",
+    "file": "6c92b309f038cc91.mp3"
+  },
+  {
+    "text": "Gostei demais do restaurante.",
+    "voice": "francisca",
+    "file": "0c576f2e02a8327f.mp3"
+  },
+  {
+    "text": "tão bom",
+    "voice": "francisca",
+    "file": "0c704df31f07f6d6.mp3"
+  },
+  {
+    "text": "O atendimento é tão bom!",
+    "voice": "francisca",
+    "file": "0107031e7bcf96fd.mp3"
+  },
+  {
+    "text": "O vestido é muito bonito.",
+    "voice": "francisca",
+    "file": "3e598475ff48d297.mp3"
+  },
+  {
+    "text": "obrigado por",
+    "voice": "francisca",
+    "file": "4851ad8a89dec95c.mp3"
+  },
+  {
+    "text": "Obrigado por tudo!",
+    "voice": "francisca",
+    "file": "7294cd53d3f7972d.mp3"
+  },
+  {
+    "text": "por causa de",
+    "voice": "francisca",
+    "file": "4f6bd1bd988b33e9.mp3"
+  },
+  {
+    "text": "Cheguei tarde por causa do trânsito.",
+    "voice": "francisca",
+    "file": "1ef8b302c6fd8d9d.mp3"
+  },
+  {
+    "text": "passar por",
+    "voice": "francisca",
+    "file": "0bdd82ad7013ec51.mp3"
+  },
+  {
+    "text": "A gente passa por aqui todo dia.",
+    "voice": "francisca",
+    "file": "92cb1559dcafa349.mp3"
+  },
+  {
+    "text": "para que",
+    "voice": "francisca",
+    "file": "baa52190f8222e9b.mp3"
+  },
+  {
+    "text": "Para que você quer isso?",
+    "voice": "francisca",
+    "file": "991756a8a9b4567c.mp3"
+  },
+  {
+    "text": "por enquanto",
+    "voice": "francisca",
+    "file": "1f332003f64e909c.mp3"
+  },
+  {
+    "text": "Por enquanto, estou só olhando.",
+    "voice": "francisca",
+    "file": "05f4945214792b50.mp3"
+  },
+  {
+    "text": "para sempre",
+    "voice": "francisca",
+    "file": "4e4d997f71a6314c.mp3"
+  },
+  {
+    "text": "Vou lembrar disso para sempre.",
+    "voice": "francisca",
+    "file": "cd303a88f75cd28d.mp3"
+  },
+  {
+    "text": "pelo",
+    "voice": "francisca",
+    "file": "8727276276f7ed43.mp3"
+  },
+  {
+    "text": "Paguei pelo café.",
+    "voice": "francisca",
+    "file": "743e1bd73a6864e6.mp3"
+  },
+  {
+    "text": "pela praia",
+    "voice": "francisca",
+    "file": "2a839a156e68e620.mp3"
+  },
+  {
+    "text": "A gente passou pela praia.",
+    "voice": "francisca",
+    "file": "4f57147ac83c7a15.mp3"
+  },
+  {
+    "text": "Este livro é para você.",
+    "voice": "francisca",
+    "file": "7add909c7eb4bf97.mp3"
+  },
+  {
+    "text": "posso",
+    "voice": "francisca",
+    "file": "f071132fb44bdad7.mp3"
+  },
+  {
+    "text": "Posso falar com você?",
+    "voice": "francisca",
+    "file": "29a0f9ea1bdc9873.mp3"
+  },
+  {
+    "text": "você pode",
+    "voice": "francisca",
+    "file": "7e784c429fd5d5c5.mp3"
+  },
+  {
+    "text": "Você pode me ajudar?",
+    "voice": "francisca",
+    "file": "21574ec723cc8594.mp3"
+  },
+  {
+    "text": "quero",
+    "voice": "francisca",
+    "file": "ae70f5b0aedca491.mp3"
+  },
+  {
+    "text": "Quero um café, por favor.",
+    "voice": "francisca",
+    "file": "21c2f2351d5290a2.mp3"
+  },
+  {
+    "text": "preciso",
+    "voice": "francisca",
+    "file": "ad39c48df5f2a080.mp3"
+  },
+  {
+    "text": "Preciso estudar mais.",
+    "voice": "francisca",
+    "file": "b7fdd2990abeab97.mp3"
+  },
+  {
+    "text": "tenho que",
+    "voice": "francisca",
+    "file": "fe542312cc9f346d.mp3"
+  },
+  {
+    "text": "Tenho que trabalhar amanhã.",
+    "voice": "francisca",
+    "file": "7dda31eb2e1d25be.mp3"
+  },
+  {
+    "text": "devo",
+    "voice": "francisca",
+    "file": "6dd0cd31e92faf82.mp3"
+  },
+  {
+    "text": "Devo estudar mais hoje.",
+    "voice": "francisca",
+    "file": "ffb1ad6922c99b17.mp3"
+  },
+  {
+    "text": "a gente pode",
+    "voice": "francisca",
+    "file": "5d36c178c72fb882.mp3"
+  },
+  {
+    "text": "A gente pode conversar depois.",
+    "voice": "francisca",
+    "file": "bfbc63034865fd67.mp3"
+  },
+  {
+    "text": "queria",
+    "voice": "francisca",
+    "file": "7c952b17a02c5cba.mp3"
+  },
+  {
+    "text": "Queria um café, por favor.",
+    "voice": "francisca",
+    "file": "77d92a9b8bdf173a.mp3"
+  },
+  {
+    "text": "alguém",
+    "voice": "francisca",
+    "file": "858701661267652a.mp3"
+  },
+  {
+    "text": "Alguém quer café?",
+    "voice": "francisca",
+    "file": "86259cb6a421bf41.mp3"
+  },
+  {
+    "text": "ninguém",
+    "voice": "francisca",
+    "file": "aedb033f8745481c.mp3"
+  },
+  {
+    "text": "Ninguém sabe a resposta.",
+    "voice": "francisca",
+    "file": "006ca7b838c0245f.mp3"
+  },
+  {
+    "text": "algo",
+    "voice": "francisca",
+    "file": "fea4b6a41eb0e0fa.mp3"
+  },
+  {
+    "text": "Quero algo doce.",
+    "voice": "francisca",
+    "file": "fa629e81f97b64df.mp3"
+  },
+  {
+    "text": "nada",
+    "voice": "francisca",
+    "file": "6137f5af771c584c.mp3"
+  },
+  {
+    "text": "Não quero nada, obrigado.",
+    "voice": "francisca",
+    "file": "ce943b535754403d.mp3"
+  },
+  {
+    "text": "tudo",
+    "voice": "francisca",
+    "file": "b73068a26620b671.mp3"
+  },
+  {
+    "text": "Tudo bem com você?",
+    "voice": "francisca",
+    "file": "32f128e059890c7a.mp3"
+  },
+  {
+    "text": "todo mundo",
+    "voice": "francisca",
+    "file": "f63cfb7a9ff8db3f.mp3"
+  },
+  {
+    "text": "Todo mundo gosta de praia.",
+    "voice": "francisca",
+    "file": "9a5c3f5ba5416993.mp3"
+  },
+  {
+    "text": "cada",
+    "voice": "francisca",
+    "file": "667f6eae9487614b.mp3"
+  },
+  {
+    "text": "Cada pessoa tem um jeito.",
+    "voice": "francisca",
+    "file": "1a5f562292ce58a9.mp3"
+  },
+  {
+    "text": "qualquer",
+    "voice": "francisca",
+    "file": "8f897bc5614b5514.mp3"
+  },
+  {
+    "text": "Qualquer café serve.",
+    "voice": "francisca",
+    "file": "de353f2cbdb3307e.mp3"
+  },
+  {
+    "text": "muito",
+    "voice": "francisca",
+    "file": "6cefabc688bfc9f4.mp3"
+  },
+  {
+    "text": "Gosto muito de café.",
+    "voice": "francisca",
+    "file": "9f68300c2aa8755c.mp3"
+  },
+  {
+    "text": "pouco",
+    "voice": "francisca",
+    "file": "8c829e8e8267deb0.mp3"
+  },
+  {
+    "text": "Estudei pouco hoje.",
+    "voice": "francisca",
+    "file": "f1a827cf2fec7653.mp3"
+  },
+  {
+    "text": "bastante",
+    "voice": "francisca",
+    "file": "f8ddb5ea972f65bb.mp3"
+  },
+  {
+    "text": "A gente caminhou bastante.",
+    "voice": "francisca",
+    "file": "189c14b29c215eb7.mp3"
+  },
+  {
+    "text": "alguns",
+    "voice": "francisca",
+    "file": "6499bbfe646663ca.mp3"
+  },
+  {
+    "text": "Comprei alguns livros.",
+    "voice": "francisca",
+    "file": "fd9edccb82c38d50.mp3"
+  },
+  {
+    "text": "vários",
+    "voice": "francisca",
+    "file": "d4ae1801aaed5d8f.mp3"
+  },
+  {
+    "text": "Vários amigos vieram.",
+    "voice": "francisca",
+    "file": "5a3fe1163104d5ee.mp3"
+  },
+  {
+    "text": "um pouco de",
+    "voice": "francisca",
+    "file": "8020ab7efb155322.mp3"
+  },
+  {
+    "text": "Quero um pouco de água.",
+    "voice": "francisca",
+    "file": "cf9ab78b10c4e784.mp3"
+  },
+  {
+    "text": "metade",
+    "voice": "francisca",
+    "file": "8b202756df594a6b.mp3"
+  },
+  {
+    "text": "Comi metade do bolo.",
+    "voice": "francisca",
+    "file": "7b3a116c8d8b35b3.mp3"
+  },
+  {
+    "text": "cheio de",
+    "voice": "francisca",
+    "file": "15c953d0029d3494.mp3"
+  },
+  {
+    "text": "A praça está cheia de gente.",
+    "voice": "francisca",
+    "file": "b9136a52d48d18ce.mp3"
+  },
+  {
+    "text": "Comprei alguns livros na feira.",
+    "voice": "francisca",
+    "file": "89df988dcec916bf.mp3"
+  },
+  {
+    "text": "pensar em",
+    "voice": "francisca",
+    "file": "dc6f3079c1708b00.mp3"
+  },
+  {
+    "text": "Estou pensando em viajar.",
+    "voice": "francisca",
+    "file": "97834067cefba229.mp3"
+  },
+  {
+    "text": "depende de",
+    "voice": "francisca",
+    "file": "8b16c546b5248b23.mp3"
+  },
+  {
+    "text": "Depende do preço.",
+    "voice": "francisca",
+    "file": "1bbbe6ddf36d3784.mp3"
+  },
+  {
+    "text": "acredito em",
+    "voice": "francisca",
+    "file": "379ea87ff348d957.mp3"
+  },
+  {
+    "text": "Acredito em você.",
+    "voice": "francisca",
+    "file": "265101b568e76e05.mp3"
+  },
+  {
+    "text": "contar com",
+    "voice": "francisca",
+    "file": "09a0223f1ee14963.mp3"
+  },
+  {
+    "text": "Pode contar comigo.",
+    "voice": "francisca",
+    "file": "fdd55c0d57afad1e.mp3"
+  },
+  {
+    "text": "sonhar com",
+    "voice": "francisca",
+    "file": "b222a16aca644aeb.mp3"
+  },
+  {
+    "text": "Sonho com uma casa na praia.",
+    "voice": "francisca",
+    "file": "1d8aeb10e62d5c2d.mp3"
+  },
+  {
+    "text": "esquecer de",
+    "voice": "francisca",
+    "file": "72411adf9db4da4f.mp3"
+  },
+  {
+    "text": "Esqueci de ligar para a Ana.",
+    "voice": "francisca",
+    "file": "5ad4528937dba195.mp3"
+  },
+  {
+    "text": "me interesso por",
+    "voice": "francisca",
+    "file": "2a28b815fe5809ce.mp3"
+  },
+  {
+    "text": "Me interesso por história.",
+    "voice": "francisca",
+    "file": "50729cf16c2b9ac2.mp3"
+  },
+  {
+    "text": "concordo com",
+    "voice": "francisca",
+    "file": "e60fe2e780daa865.mp3"
+  },
+  {
+    "text": "Concordo com você.",
+    "voice": "francisca",
+    "file": "26d18f90633f196a.mp3"
+  },
+  {
+    "text": "Estou pensando em viajar nas férias.",
+    "voice": "francisca",
+    "file": "6c4fc2349f9d622c.mp3"
+  },
+  {
     "text": "comer",
     "voice": "francisca",
     "file": "df0e92130ff8123d.mp3"
@@ -473,11 +2133,6 @@
     "text": "O livro está em cima da mesa.",
     "voice": "francisca",
     "file": "b7b04ec5dd5d7ba7.mp3"
-  },
-  {
-    "text": "Este livro é para você.",
-    "voice": "francisca",
-    "file": "7add909c7eb4bf97.mp3"
   },
   {
     "text": "Um café sem açúcar, por favor.",

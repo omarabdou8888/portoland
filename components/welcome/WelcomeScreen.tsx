@@ -49,7 +49,7 @@ export function WelcomeScreen() {
         <Image src="/logo.png" alt="Portoland bird logo" width={512} height={512} className={styles.miniLogo} priority />
         <span className={styles.wordmark}>portoland</span>
         <Chip tone="green" className={styles.betaChip}>
-          A1 complete · 19 lessons
+          A1 + A2 complete · 41 lessons
         </Chip>
       </div>
 

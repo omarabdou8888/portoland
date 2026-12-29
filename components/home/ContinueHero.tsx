@@ -46,7 +46,7 @@ export function ContinueHero({
         </h2>
         <p className={styles.continueSub}>
           {allDone
-            ? "Replay any A1 lesson to keep it fresh — or run this one again. A2 is on the way."
+            ? "Replay any A1 or A2 lesson to keep it fresh — or run this one again. B1 is on the way."
             : lesson.canDo}
         </p>
 
