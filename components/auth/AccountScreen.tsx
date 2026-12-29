@@ -48,8 +48,8 @@ export function AccountScreen() {
               </div>
             </div>
             <div className={styles.accountActions}>
-              <Button href="/lesson/primeiro-contato-1-1" size="lg">
-                Open Lesson 1 <ArrowRightIcon size={19} />
+              <Button href="/a1" size="lg">
+                Open A1 <ArrowRightIcon size={19} />
               </Button>
               <Button href="/" variant="secondary" size="lg">
                 Back home

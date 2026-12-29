@@ -111,8 +111,9 @@ export function UnitPage({ levelId, unitId }: UnitPageProps) {
                   </h2>
                 </div>
                 <p className={styles.sectionNote}>
-                  Lesson 1 is ready to play. The rest of the unit is outlined below and will unlock as it is
-                  written.
+                  {live.length < unit.lessons.length
+                    ? `${live.length} of ${unit.lessons.length} lessons are ready to play. The rest unlock as they are written.`
+                    : `All ${live.length} lessons are ready to play. Go in order or jump to the conversation review.`}
                 </p>
               </div>
 

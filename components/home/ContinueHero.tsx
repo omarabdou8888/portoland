@@ -46,7 +46,7 @@ export function ContinueHero({
         </h2>
         <p className={styles.continueSub}>
           {allDone
-            ? "Run through the lesson again to keep the greetings and pronouns fresh. More lessons are on the way."
+            ? "Replay any A1 lesson to keep it fresh — or run this one again. A2 is on the way."
             : lesson.canDo}
         </p>
 
@@ -68,7 +68,7 @@ export function ContinueHero({
           ))}
         </div>
         <Button href={`/lesson/${lesson.id}`} size="lg">
-          {allDone ? "Practice again" : "Start lesson 1"}
+          {allDone ? "Practice again" : completedCount > 0 ? "Continue lesson" : "Start lesson"}
           <ArrowRightIcon size={20} />
         </Button>
       </div>

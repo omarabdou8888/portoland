@@ -18,11 +18,12 @@ function buildVocab(): VocabCard[] {
     for (const lesson of entry.lessons) {
       for (const step of lesson.steps) {
         if (step.type !== "vocab") continue;
-        const key = normalizeAnswer(step.pt);
+        // Keep accents in the dedupe key so distinct words like "a" and "à" both get cards.
+        const key = step.pt.trim().toLowerCase();
         if (!key || seen.has(key)) continue;
         seen.add(key);
         cards.push({
-          id: `${lesson.id}:${key.replace(/\s+/g, "-")}`,
+          id: `${lesson.id}:${normalizeAnswer(step.pt).replace(/\s+/g, "-")}`,
           lessonId: lesson.id,
           pt: step.pt,
           en: step.en,

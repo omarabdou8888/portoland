@@ -1,5 +1,8 @@
 import type { Level, LevelId, LessonMeta, Unit } from "@/lib/types";
 import { unit as primeiroContato } from "@/lib/lessons/primeiro-contato/unit";
+import { unit as pessoasRotina } from "@/lib/lessons/pessoas-rotina/unit";
+import { unit as necessidadesPerguntas } from "@/lib/lessons/necessidades-perguntas/unit";
+import { unit as ondeQuando } from "@/lib/lessons/onde-quando/unit";
 
 function plannedUnit(
   id: string,
@@ -21,30 +24,7 @@ function plannedUnit(
   };
 }
 
-export const a1Units: Unit[] = [
-  primeiroContato,
-  plannedUnit(
-    "unit-02-pessoas-rotina",
-    2,
-    "Pessoas e rotina",
-    "Describe people, talk about what you own, and point things out.",
-    4,
-  ),
-  plannedUnit(
-    "unit-03-necessidades-perguntas",
-    3,
-    "Necessidades e perguntas",
-    "Talk about routines, everyday needs, and ask simple questions.",
-    4,
-  ),
-  plannedUnit(
-    "unit-04-onde-quando",
-    4,
-    "Onde e quando",
-    "Say where things are, use common contractions, and talk about time.",
-    3,
-  ),
-];
+export const a1Units: Unit[] = [primeiroContato, pessoasRotina, necessidadesPerguntas, ondeQuando];
 
 export const a2Units: Unit[] = [
   plannedUnit(

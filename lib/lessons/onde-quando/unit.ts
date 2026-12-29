@@ -1,0 +1,56 @@
+import type { Unit } from "@/lib/types";
+
+export const unit: Unit = {
+  id: "unit-04-onde-quando",
+  number: 4,
+  title: "Onde e quando",
+  description:
+    "Say where things are, where they come from, who they are with, and when they happen — then put all of A1 together.",
+  status: "available",
+  lessons: [
+    {
+      id: "onde-quando-4-1",
+      unitId: "unit-04-onde-quando",
+      number: 1,
+      title: "Em, de, para, com",
+      subtitle: "Say where things are, where they come from, and who they are with.",
+      canDo: "Use core prepositions to talk about place, origin, destination, and company.",
+      estimatedMinutes: 9,
+      status: "available",
+      kind: "core",
+    },
+    {
+      id: "onde-quando-4-2",
+      unitId: "unit-04-onde-quando",
+      number: 2,
+      title: "No, na, do, da",
+      subtitle: "Put prepositions and articles together naturally.",
+      canDo: "Use common contractions like do, da, no, na, ao, à, and dos in everyday sentences.",
+      estimatedMinutes: 9,
+      status: "available",
+      kind: "core",
+    },
+    {
+      id: "onde-quando-4-3",
+      unitId: "unit-04-onde-quando",
+      number: 3,
+      title: "Hoje, sempre, às vezes",
+      subtitle: "Talk about when things happen and how often.",
+      canDo: "Use time and frequency words like hoje, amanhã, sempre, nunca, já, and ainda.",
+      estimatedMinutes: 9,
+      status: "available",
+      kind: "core",
+    },
+    {
+      id: "onde-quando-4-4",
+      unitId: "unit-04-onde-quando",
+      number: 4,
+      title: "Revisão em conversa",
+      subtitle: "Recycle prepositions, contractions, time words, and everyday phrases.",
+      canDo: "Handle an A1 conversation about everyday places, plans, and routines.",
+      estimatedMinutes: 10,
+      status: "available",
+      kind: "review",
+    },
+  ],
+};

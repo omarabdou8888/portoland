@@ -14,7 +14,7 @@ export default function NotFound() {
         <p className={styles.kicker}>Ops! Caminho errado.</p>
         <h1 className={styles.title}>This page took a different route.</h1>
         <p className={styles.copy}>
-          We could not find that page. Head back to the course map or jump straight into the live A1 lesson.
+          We could not find that page. Head back to the course map or jump straight into A1.
         </p>
         <div className={styles.actions}>
           <Button href="/" size="lg">

@@ -78,7 +78,8 @@ function validateStep(step, label, vocabSeen) {
           fail(`${label}: vocab.${field} must be non-empty`);
         }
       }
-      const key = normalize(step.pt ?? "");
+      // Preserve accents here so "a" and "à" count as different vocabulary items.
+      const key = (step.pt ?? "").trim().toLowerCase();
       if (vocabSeen.has(key)) {
         warnings.push(`${label}: duplicate vocabulary "${step.pt}" (first seen in ${vocabSeen.get(key)})`);
       } else {

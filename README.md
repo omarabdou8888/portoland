@@ -2,14 +2,16 @@
 
 Brazilian Portuguese for real conversations — an A1–B2 course built around high-frequency vocabulary, one clear grammar idea at a time, and constant recycling.
 
-This first build contains the full app shell and roadmap, plus **Lesson 1 of A1 Unit 1** ready to play:
+This build contains the full app shell and roadmap, plus the **entire A1 level** ready to play:
 
-- **A1 · Unit 1 · Primeiro contato · Lesson 1: “Oi! Prazer.”**
-- 20 steps: 10 vocabulary chunks, a grammar spotlight on subject pronouns, 3 multiple-choice questions, matching, 2 fill-ins, listening, word bank, and typed translation
-- 25 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
+- **A1 · Unit 1 · Primeiro contato** — greetings, ser/estar, gender and number, articles, review
+- **A1 · Unit 2 · Pessoas e rotina** — adjective agreement, regular -ar verbs, possessives, demonstratives, review
+- **A1 · Unit 3 · Necessidades e perguntas** — regular -er/-ir verbs, essential irregular verbs, negation and yes/no questions, question words, review
+- **A1 · Unit 4 · Onde e quando** — core prepositions, contractions with articles, time and frequency words, review
+- 19 lessons (15 core + 4 conversation reviews), 352 steps, 284 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
 - Guest progress saved locally, with account sync and spaced review ready to connect through Supabase
 
-The rest of the A1–B2 route (17 units, 70 core lessons + 17 review lessons) is mapped in the app and clearly marked as coming soon.
+The rest of the A1–B2 route (13 units, 55 core lessons + 13 review lessons) is mapped in the app and clearly marked as coming soon.
 
 ## Run locally
 
@@ -76,7 +78,7 @@ export const lesson: Lesson = {
 | B2 | 4 | 17 | 4 | 21 |
 | **Total** | **17** | **70** | **17** | **87** |
 
-The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`. Only `primeiro-contato-1-1` has content in this build; locked lesson cards show what is planned next.
+The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`. All A1 lessons (units 1–4) have content in this build; A2–B2 unit and lesson cards show what is planned next.
 
 ## Audio pipeline
 
@@ -142,7 +144,7 @@ components/
 lib/
   types.ts               course/lesson/step types + helpers
   levels.ts              full A1–B2 roadmap and lookups
-  lessons/               lesson content registry (first lesson only)
+  lessons/               lesson content registry (full A1: 4 units, 19 lessons)
   unitTheme.ts           per-unit stamps and palettes
   vocab.ts               deduped vocabulary catalog
   progress.ts            localStorage progress + optional Supabase sync

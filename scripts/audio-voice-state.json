@@ -148,5 +148,1559 @@
     "voice": "francisca",
     "engine": "edge-tts",
     "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "df0e92130ff8123d.mp3": {
+    "text": "comer",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "da42faafb72befa6.mp3": {
+    "text": "Eu como bem.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d874e3926d14f1f5.mp3": {
+    "text": "beber",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6fca2ead8ca11eed.mp3": {
+    "text": "A gente bebe café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "016fdd42c9f58ec7.mp3": {
+    "text": "aprender",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1fcd06133e999c43.mp3": {
+    "text": "Eu aprendo português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "eaef7d4857e69757.mp3": {
+    "text": "entender",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "011b7ac96ebc3a97.mp3": {
+    "text": "Eu entendo inglês.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "247026961150d6ae.mp3": {
+    "text": "escrever",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2d77372e04a23599.mp3": {
+    "text": "Eu escrevo em português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c99fa63f63d13b9d.mp3": {
+    "text": "abrir",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "faa5deb66c6df766.mp3": {
+    "text": "A loja abre hoje.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "95588dc840ad1c4d.mp3": {
+    "text": "vender",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "abc1e03ddae0b03e.mp3": {
+    "text": "A loja vende café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "90502db513d61d9a.mp3": {
+    "text": "decidir",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2c05be473a54fec9.mp3": {
+    "text": "Eu decido hoje.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e4ecde45ab722c02.mp3": {
+    "text": "Ela vende café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "63ed49a0b6ba03ef.mp3": {
+    "text": "Nós aprendemos português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a1061e859a34ec4c.mp3": {
+    "text": "Eles abrem a loja.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2c52c740cd6e43a9.mp3": {
+    "text": "ter",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "cb7a818af6f1818e.mp3": {
+    "text": "Eu tenho um livro.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d6b9a06aa76d0cb9.mp3": {
+    "text": "ir",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "145e413b3e36c63a.mp3": {
+    "text": "Eu vou para casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a8bd64c850f95aea.mp3": {
+    "text": "fazer",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ef2dfa017ad9300e.mp3": {
+    "text": "Eu faço café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e223f6ac8403e5f0.mp3": {
+    "text": "poder",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "44704d28fef8035e.mp3": {
+    "text": "Eu posso ajudar.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a4d9cabb67ac47fe.mp3": {
+    "text": "querer",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "909cca4587115b11.mp3": {
+    "text": "Eu quero um café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "88ddafef3794d770.mp3": {
+    "text": "dizer",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1df148ccc17d9dfb.mp3": {
+    "text": "Eu digo “oi”.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4d9ad571342494e9.mp3": {
+    "text": "vir",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "903f5b93997580f0.mp3": {
+    "text": "Você vem hoje?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b6b9f44bbd9de017.mp3": {
+    "text": "ver",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e017551f2c3a1f55.mp3": {
+    "text": "A gente vê o filme.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "8e5be6b4cd3f7964.mp3": {
+    "text": "A gente vai para casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "02c4c31d3e0ec11f.mp3": {
+    "text": "Você pode ir?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "27fcf10a91ac1d82.mp3": {
+    "text": "Eu quero um café, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f2858712315ca57d.mp3": {
+    "text": "sim",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "fda866b3a480ee7a.mp3": {
+    "text": "Sim, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "225d997afed4db74.mp3": {
+    "text": "não",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3c617b1c0a747929.mp3": {
+    "text": "Não, obrigado.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "70cef4a60039bb7e.mp3": {
+    "text": "também",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "da83c4b4fccf3501.mp3": {
+    "text": "Eu também.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d8b74f97bfc3e5fa.mp3": {
+    "text": "não sei",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "81e9c0425c7156a4.mp3": {
+    "text": "Não sei.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "843d3e459e9afb36.mp3": {
+    "text": "não tem problema",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "367344e999afc347.mp3": {
+    "text": "Não tem problema.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "769aded2174cfde9.mp3": {
+    "text": "desculpa",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "aa56ad6fff9cb8c7.mp3": {
+    "text": "Desculpa!",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2e2365377678cee4.mp3": {
+    "text": "com licença",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6914e9ff796a8b79.mp3": {
+    "text": "Com licença.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9a39d314d59c3ff1.mp3": {
+    "text": "por favor",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7ec23a790a4181ea.mp3": {
+    "text": "Um café, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b089b988a8a7dd10.mp3": {
+    "text": "Eu não falo espanhol.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "53b7bb30f224b7ed.mp3": {
+    "text": "A gente não tem café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "30747e61e74ab5c7.mp3": {
+    "text": "Você fala português?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "16c68b464155730d.mp3": {
+    "text": "Você tem um livro?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "09cd738ad5005bfe.mp3": {
+    "text": "Sim, eu tenho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3c7560c1e4384fff.mp3": {
+    "text": "quem",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7d65f65ebea34fcd.mp3": {
+    "text": "Quem é ela?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e1bcd06dd20fc3ce.mp3": {
+    "text": "o que",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0c75b8b8f0ef2a94.mp3": {
+    "text": "O que é isso?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "96733b9a6ccd2308.mp3": {
+    "text": "onde",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a68916611cb29f83.mp3": {
+    "text": "Onde você mora?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b03aa0f7d9e572f5.mp3": {
+    "text": "quando",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d497c6049feb88bb.mp3": {
+    "text": "Quando você vem?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9fe648249dd2e11b.mp3": {
+    "text": "como",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "415c5a9f0d205571.mp3": {
+    "text": "Como você está?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "33631d5721874bcd.mp3": {
+    "text": "por que",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bd20c284a48c0670.mp3": {
+    "text": "Por que você estuda português?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ce51acf0d25cce8d.mp3": {
+    "text": "qual",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "251834a3dcff4091.mp3": {
+    "text": "Qual é o seu nome?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "caa9d96c3f15ab5a.mp3": {
+    "text": "quanto",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "085b3803fc9095e0.mp3": {
+    "text": "Quanto é o café?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "68322a53d53578b4.mp3": {
+    "text": "O que você quer?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "93a381fa43c52602.mp3": {
+    "text": "Quando a gente vai?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6bef0886546de64a.mp3": {
+    "text": "Quem é a Ana?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3d4393db6aa5e23c.mp3": {
+    "text": "Por que você quer aprender?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "8b152ad9baf102cf.mp3": {
+    "text": "em",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "889fe35b44e5d17c.mp3": {
+    "text": "Eu estou em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bf9e936775e20360.mp3": {
+    "text": "de",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bc3b11348ee6bd33.mp3": {
+    "text": "Eu sou de São Paulo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "59bcc0c669717c2b.mp3": {
+    "text": "a",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "8526823c6db31148.mp3": {
+    "text": "Eu vou a São Paulo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "69bb326ed5da6b74.mp3": {
+    "text": "para",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "86d5502289212898.mp3": {
+    "text": "Este café é para você.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3266ae036ea3790e.mp3": {
+    "text": "por",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "255e92e48540ca79.mp3": {
+    "text": "Eu faço isso por você.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a42f78f29204a4b6.mp3": {
+    "text": "com",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ebba8671cdd62833.mp3": {
+    "text": "Eu falo com a Ana.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b3228316bb5e82f2.mp3": {
+    "text": "sem",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "dc7c54b846bdbc34.mp3": {
+    "text": "Um café sem açúcar.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "eb54bdf122f61994.mp3": {
+    "text": "em cima de",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b7b04ec5dd5d7ba7.mp3": {
+    "text": "O livro está em cima da mesa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7add909c7eb4bf97.mp3": {
+    "text": "Este livro é para você.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bca526f222bf6989.mp3": {
+    "text": "Um café sem açúcar, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "43fbce7acfcdf86e.mp3": {
+    "text": "Um café com leite, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bcc669929a179b87.mp3": {
+    "text": "do",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b10a533b61a7682a.mp3": {
+    "text": "Eu sou do Brasil.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e6e94c1e454afd33.mp3": {
+    "text": "da",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "5704326bde31a52e.mp3": {
+    "text": "Eu sou da Bahia.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d85697139a505f65.mp3": {
+    "text": "no",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "de7694990265d380.mp3": {
+    "text": "Eu estou no trabalho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "fefa58e01d8a76fd.mp3": {
+    "text": "na",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "59def97034205dca.mp3": {
+    "text": "A gente está na cidade.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b9eaf1c5d40b6345.mp3": {
+    "text": "ao",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "21c524d15a63329f.mp3": {
+    "text": "Eu vou ao trabalho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "922dc1c1ce49d519.mp3": {
+    "text": "à",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3f958a57f5339ba7.mp3": {
+    "text": "Eu vou à loja.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3a0995e3c677bf82.mp3": {
+    "text": "pela",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4fa5cd420f17b0ea.mp3": {
+    "text": "Eu vou pela cidade.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "33a560a37d00c7de.mp3": {
+    "text": "dos",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c020c080f88fdc5c.mp3": {
+    "text": "Eu gosto dos livros.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "349037a8390f152d.mp3": {
+    "text": "hoje",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "cc25a02a4de878ec.mp3": {
+    "text": "Eu estou em casa hoje.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6716c9742c9469c4.mp3": {
+    "text": "ontem",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "35bb7ae3faf6f005.mp3": {
+    "text": "Ontem eu falei com a Ana.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b08b29e8e2982466.mp3": {
+    "text": "amanhã",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "202f07bfad10e7a0.mp3": {
+    "text": "Amanhã eu vou ao trabalho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6658e787878ed157.mp3": {
+    "text": "sempre",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "5f97be092bd0ec20.mp3": {
+    "text": "Eu sempre bebo café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1ed5c725ee475211.mp3": {
+    "text": "nunca",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "560b690961ae6afe.mp3": {
+    "text": "Eu nunca bebo leite.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b0cfeba7083cdcf4.mp3": {
+    "text": "às vezes",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f0011fd1eda6856e.mp3": {
+    "text": "Às vezes a gente estuda em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9534e35204ddbd7f.mp3": {
+    "text": "já",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6ba66301ebc9fe87.mp3": {
+    "text": "Eu já estou em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "41045f61ad15e7be.mp3": {
+    "text": "ainda",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a811ab7a480d0891.mp3": {
+    "text": "Eu ainda não sei.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "78258454ed0ae257.mp3": {
+    "text": "Hoje eu estou em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b91a30717fc2fdec.mp3": {
+    "text": "bonito",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "34431bacdc97c068.mp3": {
+    "text": "O carro é bonito.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ff7e18d274cc743e.mp3": {
+    "text": "simpático",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d6267c4ceceb7425.mp3": {
+    "text": "O Lucas é simpático.",
+    "voice": "antonio",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-AntonioNeural"
+  },
+  "dda855fe4ed2b68c.mp3": {
+    "text": "grande",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b244e7ba49b0f16f.mp3": {
+    "text": "O país é grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e0e1f2e8525e8ed8.mp3": {
+    "text": "pequeno",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9c789b62ef4b5eaf.mp3": {
+    "text": "O livro é pequeno.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6465054870f30f48.mp3": {
+    "text": "novo",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c5d0e37a5cac7019.mp3": {
+    "text": "O carro é novo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "5ab8ba89f58be628.mp3": {
+    "text": "velho",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1fd7712d34467134.mp3": {
+    "text": "O carro é velho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0c9bff2e3c76bf7c.mp3": {
+    "text": "caro",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bcd331352e823efd.mp3": {
+    "text": "O carro é caro.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "cf18f3399c0efc54.mp3": {
+    "text": "barato",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7eb6ac01541c3787.mp3": {
+    "text": "O café é barato.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0a9ddcb75e0a5928.mp3": {
+    "text": "O livro é novo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0a1240985dd99daf.mp3": {
+    "text": "A cidade é bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d20d81b0f0fef4ae.mp3": {
+    "text": "Os livros são novos.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f78d1ac21ff01010.mp3": {
+    "text": "As cidades são bonitas.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7fd02a51653a91e4.mp3": {
+    "text": "Ela é uma boa amiga.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "87699e6fc3104362.mp3": {
+    "text": "falar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2bdfc3d4fe89ae30.mp3": {
+    "text": "Eu falo português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "75b7a2d0633faa82.mp3": {
+    "text": "morar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "becbc2d7c71ef33d.mp3": {
+    "text": "A gente mora em São Paulo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e6ca213647221f66.mp3": {
+    "text": "trabalhar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b8d78560b640b76a.mp3": {
+    "text": "Eu trabalho em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e5f5cbd88c125efc.mp3": {
+    "text": "estudar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "692bcd3b3cc8b6c7.mp3": {
+    "text": "A Ana estuda português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3f75bc1ed528c970.mp3": {
+    "text": "gostar de",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "653145df67c624a4.mp3": {
+    "text": "Eu gosto de café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "204385ae9d12b552.mp3": {
+    "text": "precisar de",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "616e3cc87d0aa9df.mp3": {
+    "text": "A gente precisa de água.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e42a65ab220b7a6c.mp3": {
+    "text": "comprar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ffa68e2be120d0b0.mp3": {
+    "text": "Eu compro um café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c96d15e5d3692367.mp3": {
+    "text": "usar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "47dfc6032c319862.mp3": {
+    "text": "A gente usa o livro.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "cc9ca94953f04690.mp3": {
+    "text": "Você mora aqui?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ccd67c41dbceed94.mp3": {
+    "text": "A gente estuda português.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "05d9cd933d4526e4.mp3": {
+    "text": "Eles compram café.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "24aa4b9597f6f984.mp3": {
+    "text": "meu",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "44f8282dd984335f.mp3": {
+    "text": "Meu café está bom.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4cb7d9c61ab8490b.mp3": {
+    "text": "minha",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "92d5983359f3db7a.mp3": {
+    "text": "Minha amiga é simpática.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "5827204686be9e44.mp3": {
+    "text": "seu",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0a234a0f132797a4.mp3": {
+    "text": "Seu livro é novo?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4ffd1588a6ebf63b.mp3": {
+    "text": "sua",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "293c5a908295c661.mp3": {
+    "text": "Sua cidade é bonita?",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7632b18c5f83e1cf.mp3": {
+    "text": "nosso",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "309bd6d2b82b020d.mp3": {
+    "text": "Nosso país é grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1db2e7ec9c9d5049.mp3": {
+    "text": "nossa",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "92fe7b36b96a6d07.mp3": {
+    "text": "Nossa cidade é bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "223375bb4271f30e.mp3": {
+    "text": "dele",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d59115a3ca513b44.mp3": {
+    "text": "O livro dele é novo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1de08e3e687760c3.mp3": {
+    "text": "deles",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f30c272fefb0e361.mp3": {
+    "text": "A casa deles é grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "94e174d6a449f3da.mp3": {
+    "text": "este",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "90b49068b33af8ba.mp3": {
+    "text": "Este café está bom.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "517d3e0bea05d874.mp3": {
+    "text": "esta",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "fe12c051ae13144c.mp3": {
+    "text": "Esta cidade é bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1bfb07591534d425.mp3": {
+    "text": "esse",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "100ae3d05047dcdf.mp3": {
+    "text": "Esse livro é novo.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c61459f8b03be4c8.mp3": {
+    "text": "essa",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d886abccf03b6d89.mp3": {
+    "text": "Essa mesa é pequena.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c0057e471d5319b0.mp3": {
+    "text": "aquele",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "a21098215dd928d2.mp3": {
+    "text": "Aquele café é caro.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "31b18170cf81a393.mp3": {
+    "text": "aquela",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ec68166450fa7989.mp3": {
+    "text": "Aquela cidade é bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "8cfd76646963b1fd.mp3": {
+    "text": "isso",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "aeb0a1ab96193e0d.mp3": {
+    "text": "Isso é bom.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "0db572aaa230156d.mp3": {
+    "text": "isto",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9b024e1b87c16ed2.mp3": {
+    "text": "Isto é um livro.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6ab3dc1229fa0407.mp3": {
+    "text": "Essa cidade é bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e07ce35cf9880451.mp3": {
+    "text": "Aquele país é grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b5772addca0506c1.mp3": {
+    "text": "Aquela água está boa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b05af17f268f97b3.mp3": {
+    "text": "ser",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "9629c58c01eeece4.mp3": {
+    "text": "Eu sou estudante.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "8f81662a843b79f5.mp3": {
+    "text": "estar",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4ce8b11b202e5430.mp3": {
+    "text": "brasileiro",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7ee9a0b3bb3b2e29.mp3": {
+    "text": "O Lucas é brasileiro.",
+    "voice": "antonio",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-AntonioNeural"
+  },
+  "9aae9f3176c08470.mp3": {
+    "text": "cansado",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d635a9f7da155d80.mp3": {
+    "text": "O Lucas está cansado hoje.",
+    "voice": "antonio",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-AntonioNeural"
+  },
+  "83f95a43aa8d0ca9.mp3": {
+    "text": "feliz",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "be2f251b81e8bb80.mp3": {
+    "text": "Eu estou feliz hoje.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "231f7ce16bb22e4a.mp3": {
+    "text": "em casa",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "968d74947e49f2fb.mp3": {
+    "text": "A gente está em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e6fd00426dd59406.mp3": {
+    "text": "no trabalho",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f06c0bc9b98b0bb7.mp3": {
+    "text": "Ele está no trabalho.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c50c02502c38e1b1.mp3": {
+    "text": "de férias",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "bd36a1b3843d9448.mp3": {
+    "text": "Nós estamos de férias.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "10b273ab40099c16.mp3": {
+    "text": "A Ana é estudante.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d693d6d9e28d2c34.mp3": {
+    "text": "Ela está cansada hoje.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "588adf9bcd91be37.mp3": {
+    "text": "Nós estamos bem.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "49c516dbf63a1400.mp3": {
+    "text": "A Ana está em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "f8362929c96d377a.mp3": {
+    "text": "o livro",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "d1c5f3c37b45184c.mp3": {
+    "text": "O livro é bom.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "19a399c72c442e30.mp3": {
+    "text": "a mesa",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "1b2cf73522a2fada.mp3": {
+    "text": "A mesa é grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6001b6d27f4c6a09.mp3": {
+    "text": "o país",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "2a699463d1d022dd.mp3": {
+    "text": "O Brasil é um país grande.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b83bc17ab213bebf.mp3": {
+    "text": "a cidade",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b94e2a73da280cf8.mp3": {
+    "text": "O Rio é uma cidade bonita.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6c4b17d23c7ff2df.mp3": {
+    "text": "o homem",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "90f085d54b72031f.mp3": {
+    "text": "O homem é simpático.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "dcfc29fce9f3a745.mp3": {
+    "text": "a mulher",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7ff410025cddb514.mp3": {
+    "text": "A mulher é simpática.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "aa173fba8aedfe9e.mp3": {
+    "text": "os livros",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "378ad4f08dba51a6.mp3": {
+    "text": "Os livros são bons.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "924c88916d1b5512.mp3": {
+    "text": "as cidades",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "5139e72b192a6a34.mp3": {
+    "text": "As cidades são grandes.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3c0ed465277549c5.mp3": {
+    "text": "Os países são grandes.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3f40c690ec592d98.mp3": {
+    "text": "As mulheres são simpáticas.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "918e0fa682de1b56.mp3": {
+    "text": "um café",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "e44d2f1eb183fcf9.mp3": {
+    "text": "uma água",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "804c6c4d5717d40e.mp3": {
+    "text": "Uma água, por favor.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "c212f5cd843dd5fc.mp3": {
+    "text": "um livro",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "15627159cc5ea3d7.mp3": {
+    "text": "uma amiga",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "4ae8bdb54ca55202.mp3": {
+    "text": "A Ana é uma amiga.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "6d57bfded8831685.mp3": {
+    "text": "uns amigos",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "ff9c96581b5bd1be.mp3": {
+    "text": "Uns amigos estão em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "66ee2a4c9e232d48.mp3": {
+    "text": "umas amigas",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "39e7738526c3fc1e.mp3": {
+    "text": "Umas amigas estão em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7ba0a59826391b8a.mp3": {
+    "text": "os amigos",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "3b6a5a816b4ae51d.mp3": {
+    "text": "Os amigos estão em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "b51677e743d80b21.mp3": {
+    "text": "as amigas",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "597fbe662a168d1d.mp3": {
+    "text": "As amigas estão em casa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "7a8071bc33c02646.mp3": {
+    "text": "O café está bom.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
+  },
+  "88eb40316a32d727.mp3": {
+    "text": "A água está boa.",
+    "voice": "francisca",
+    "engine": "edge-tts",
+    "voiceId": "pt-BR-FranciscaNeural"
   }
 }

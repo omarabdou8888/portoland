@@ -5,7 +5,7 @@ export const unit: Unit = {
   number: 1,
   title: "Primeiro contato",
   description:
-    "Say olá, introduce yourself, and learn the pronouns that keep a first conversation moving.",
+    "Say olá, introduce yourself, and learn the pronouns, ser/estar, gender, and articles that keep a first conversation moving.",
   status: "available",
   lessons: [
     {
@@ -28,7 +28,7 @@ export const unit: Unit = {
       subtitle: "Use ser and estar for identity, origin, and how you feel.",
       canDo: "Talk about who people are, where they are from, and how they are feeling.",
       estimatedMinutes: 9,
-      status: "locked",
+      status: "available",
       kind: "core",
     },
     {
@@ -39,7 +39,7 @@ export const unit: Unit = {
       subtitle: "Make nouns plural and match words to masculine and feminine forms.",
       canDo: "Describe people and things with the right gender and number.",
       estimatedMinutes: 9,
-      status: "locked",
+      status: "available",
       kind: "core",
     },
     {
@@ -50,7 +50,7 @@ export const unit: Unit = {
       subtitle: "Use articles naturally when you talk about people and things.",
       canDo: "Choose between o, a, os, as and um, uma, uns, umas in everyday sentences.",
       estimatedMinutes: 9,
-      status: "locked",
+      status: "available",
       kind: "core",
     },
     {
@@ -58,10 +58,10 @@ export const unit: Unit = {
       unitId: "unit-01-primeiro-contato",
       number: 5,
       title: "Revisão em conversa",
-      subtitle: "Recycle greetings, introductions, ser/estar, and articles.",
+      subtitle: "Recycle greetings, introductions, ser/estar, gender, and articles.",
       canDo: "Handle a complete first meeting from olá to tchau.",
       estimatedMinutes: 10,
-      status: "locked",
+      status: "available",
       kind: "review",
     },
   ],
