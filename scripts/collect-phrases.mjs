@@ -34,6 +34,8 @@ function extractSpoken(lesson) {
   for (const step of lesson.steps) {
     if (step.type === "vocab") {
       phrases.push(step.pt, step.example);
+    } else if (step.type === "vocabBatch") {
+      for (const item of step.items) phrases.push(item.pt);
     } else if (step.type === "grammar") {
       for (const block of step.blocks) {
         if (block.kind === "examples") {
@@ -68,9 +70,20 @@ async function main() {
     }
   }
 
+  // Keep existing entries in their current order so adding new lessons only
+  // appends to the audio manifests instead of reordering every old phrase.
+  const phrasesPath = path.join(root, "scripts", "audio-phrases.json");
+  const previousEntries = fs.existsSync(phrasesPath)
+    ? JSON.parse(fs.readFileSync(phrasesPath, "utf8"))
+    : [];
+  const collected = new Set(phrases);
+  const keptOrder = previousEntries.map((entry) => entry.text).filter((text) => collected.has(text));
+  const keptSet = new Set(keptOrder);
+  const orderedPhrases = [...keptOrder, ...phrases.filter((text) => !keptSet.has(text))];
+
   const manifest = {};
   const entries = [];
-  for (const text of phrases) {
+  for (const text of orderedPhrases) {
     const voice = assignVoice(text, config);
     const hash = crypto
       .createHash("sha1")

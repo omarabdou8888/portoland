@@ -47,6 +47,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [69],
       pt: "eu",
       en: "I",
       example: "Eu sou a Ana.",
@@ -54,6 +55,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [143],
       pt: "você",
       en: "you",
       example: "Você é o Lucas?",
@@ -61,6 +63,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [359],
       pt: "a gente",
       en: "we (everyday Brazilian Portuguese)",
       example: "A gente fala português.",

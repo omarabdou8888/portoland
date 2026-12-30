@@ -24,16 +24,18 @@ export function FlashCard({ card, revealed, onReveal }: FlashCardProps) {
       {revealed ? (
         <div className={styles.flashBack}>
           <p className={styles.flashMeaning}>{card.en}</p>
-          <div className={styles.flashExample}>
-            <div className={styles.flashExampleHead}>
-              <span>Example</span>
-              <SpeakerButton text={card.example} size="sm" tone="bare" />
+          {card.example ? (
+            <div className={styles.flashExample}>
+              <div className={styles.flashExampleHead}>
+                <span>Example</span>
+                <SpeakerButton text={card.example} size="sm" tone="bare" />
+              </div>
+              <p className={styles.flashExamplePt} lang="pt-BR">
+                {card.example}
+              </p>
+              {card.exampleEn ? <p className={styles.flashExampleEn}>{card.exampleEn}</p> : null}
             </div>
-            <p className={styles.flashExamplePt} lang="pt-BR">
-              {card.example}
-            </p>
-            <p className={styles.flashExampleEn}>{card.exampleEn}</p>
-          </div>
+          ) : null}
         </div>
       ) : (
         <div className={styles.flashReveal}>

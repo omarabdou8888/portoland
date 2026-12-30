@@ -24,6 +24,14 @@ interface LessonPlayerProps {
 function hintFor(step: Step, checked: boolean, response: StepResponse | null, isLast: boolean): string {
   if (!isExerciseStep(step)) {
     if (step.type === "vocab") return "Read it, hear it, then say it aloud before continuing.";
+    if (step.type === "vocabBatch") {
+      return step.recycle
+        ? "Read the review words and say them aloud before continuing."
+        : "Read, listen, and repeat each word aloud before continuing.";
+    }
+    if (step.type === "context") {
+      return "Read the context and notice the target words before continuing.";
+    }
     return "Read the explanation and listen to the examples before continuing.";
   }
 

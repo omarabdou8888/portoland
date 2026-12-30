@@ -1,0 +1,5001 @@
+﻿rank,portuguese,english
+1,"o, a",the
+2,de,"of, from"
+3,ser,to be
+4,em,"in, on"
+5,e,and
+6,que,"that, what"
+7,para,"to, for, in order to"
+8,por,"by, through, to"
+9,o peixe,the fish
+10,o cavalo,the horse
+11,o cão,the dog
+12,o gado,cattle
+13,a ave,the bird
+14,o gato,the cat
+15,o lobo,the wolf
+16,o porco,the pig
+17,a vaca,the cow
+18,o rato,mouse
+19,o leão,the lion
+20,o bol,the bull
+21,o pássaro,the bird
+22,o bicho,the bug
+23,a galinha,the chicken
+24,a ovelha,sheep
+25,o insecto,insect
+26,a cobra,snake
+27,o burro,donkey
+28,o touro,bull
+29,a cabra,goat
+30,o cachorro,dog
+31,a baleia,the whale
+32,o macaco,the monkey
+33,a aranha,spider
+34,a formiga,ant
+35,o tuburão,shark
+36,o mamifero,mammal
+37,o urso,bear
+38,o cordeiro,lamb
+39,também,"as well, also"
+40,quando,when
+41,mesmo,same
+42,ver,to see
+43,até,"until, even"
+44,dois,two
+45,ainda,"still, yet"
+46,isso,that
+47,grande,big
+48,a vez,"time, turn"
+49,algum,some
+50,ela,"she, it"
+51,depois,after
+52,entre,"between, among"
+53,estar,to be
+54,seu,"his, hers, theirs"
+55,como,"how, like, as"
+56,mais,"more, most"
+57,mas,but
+58,fazer,"to do, make"
+59,poder,"can, be able to"
+60,este,this
+61,ou,"either, or"
+62,ele,"he, it"
+63,esse,that
+64,outro,"other, another"
+65,muito,"very, much, many"
+66,"haver ""há""","""there is"", to have"
+67,ir,to go
+68,todo,"all, every"
+69,eu,I
+70,já,"already, now"
+71,dizer,"to say, tell"
+72,o ano,year
+73,dar,to give
+74,o dia,day
+75,só,"only, just"
+76,aquele,that
+77,sobre,"about, over, upon"
+78,primeiro,first
+79,ficar,"to stay, be located"
+80,dever,"should, must, owe"
+81,passar,"to go through, spend time"
+82,saber,to know (something)
+83,assim,"thus, so, like this"
+84,onde,where
+85,novo,new
+86,sem,without
+87,vir,to come
+88,o tempo,"time, weather"
+89,bem,"well, very"
+90,porque,because
+91,meu,"my, mine"
+92,a pessoa,person
+93,a coisa,the thing
+94,então,"then, so"
+95,quem,"who, whom"
+96,sempre,always
+97,qual,which
+98,chegar,to arrive
+99,a vida,life
+100,pouco,"a little, bit"
+101,o homem,man
+102,a parte,part
+103,tudo,"everything, all"
+104,a casa,"house, home"
+105,agora,now
+106,ihe,"to him, to you, to her"
+107,o trabalho,work (noun)
+108,nosso,our
+109,levar,"to carry, take away"
+110,pois,"for, because, whereas"
+111,deixar,"to leave, allow"
+112,bom,good (adj)
+113,começar,"to begin, to start"
+114,própio,own
+115,três,three
+116,se,if
+117,encontrar,"to find, meet"
+118,meio,"means, halfway, middle"
+119,aqui,here
+120,maior,"greater, larger"
+121,o caso,case
+122,o mundo,the world
+123,apenas (adv),"only, just (adv)"
+124,falar,"to talk, to speak"
+125,o país,country
+126,o estado,"state, condition"
+127,segundo,"second, according to"
+128,a forma,"the form, way"
+129,cada,"each, every"
+130,qualquer,any
+131,a cidade,city
+132,nem,"neither, nor, not"
+133,hoje,today
+134,menos,"less, fewer"
+135,o governo,government
+136,o exemplo,example
+137,partir,to leave
+138,existir,to exist
+139,conseguir,"to succeed in, to be able to"
+140,antes,before
+141,o lado,the side
+142,tal,such
+143,você,"you (PT formal, BR informal)"
+144,chamar,to call
+145,lá,"there, over there"
+146,melhor,"better, best"
+147,durante,"during, for a long time"
+148,pensar,to think
+149,a terra,"the land, earth"
+150,o nome,the name
+151,último,last
+152,isto,this
+153,desde,since
+154,certo,"certain, right, sure"
+155,contra,against
+156,a mulher,"woman, wife"
+157,conhecer,to know (person or place)
+158,aí,there
+159,parecer,to seem
+160,pequeno,small
+161,pôr (v),"to put, to place"
+162,quanto?,how much?
+163,a história,"the story, history"
+164,nada,nothing
+165,o grupo,group
+166,português,Portuguese
+167,o filho,"son, children"
+168,a hora,hour
+169,sair (v),to leave
+170,tornar,"to become, turn into"
+171,água,water
+172,acabar,"to finish, to end up"
+173,direito,"right, law"
+174,continuar,to continue
+175,tão,"so, as"
+176,público,public
+177,nunca,never
+178,entrar,"to come, to enter"
+179,dentro,"within, inside"
+180,voltar,to return
+181,o problema,problem
+182,viver (v),to live
+183,tomar,"to take (posession of), drink"
+184,a obra,"the work, project"
+185,além,"beyond, in addition to"
+186,a mão,the hand
+187,a cabeça,the head
+188,o pé,the foot
+189,a lingua,"the language, the tongue"
+190,o sangue,the blood
+191,a face,"the face, surface"
+192,o coração,the heart
+193,a boca,the mouth
+194,a perna,the leg
+195,o braço,the arm
+196,a pele,the skin
+197,o dedo,the finger
+198,o dente,the tooth
+199,o cabelo,the hair
+200,o osso,the bone
+201,o rosto,the face
+202,a mente,the mind
+203,o seio,the bosom
+204,o cérebro,the brain
+205,o pesoço,the neck
+206,o peito,"the chest, breast"
+207,o ombro,the shoulder
+208,a orelha,the ear
+209,o músculo,the muscle
+210,o nariz,the nose
+211,o joelho,the knee
+212,o nervo,the nerve
+213,o pulmão,the lung
+214,o estômago,the stomach
+215,a barba,the beard
+216,a barriga,"stomach, belly"
+217,a unha,fingernail
+218,o colo,lap (of person)
+219,a cintura,waist
+220,garganta (f),throat
+221,o figado,liver
+222,a coxa,thigh
+223,o ventre,womb
+224,o lábio,lip
+225,a testa,forehead
+226,a artéria,artery
+227,o punho,fist
+228,o esqueleto,skeleton
+229,o rim,the kidney
+230,o crânio,skull
+231,o intestino,intestine
+232,o bigode,moustache
+233,bexiga,bladder
+234,a costela,rib
+235,o cotovelo,elbow
+236,queixo,chin
+237,o calcanhar,heel
+238,o tornozelo,ankle
+239,o lombo,lower back
+240,facto (m),fact
+241,relação (f),relation
+242,o ponto,"point, dot, fullstop"
+243,trabalhar (v),to work
+244,criar,to create
+245,o fim,"purpose, end"
+246,considerar,to consider
+247,o momento,moment
+248,o pai,"father, parents"
+249,quase,almost
+250,apresentar,"to introduce, present"
+251,a idela,idea
+252,receber,to receive
+253,a política,politics
+254,mil,thousand
+255,vários,"various, many"
+256,tratar (v),"to treat, to deal with"
+257,o lugar,place
+258,enquanto,while
+259,sentir (v),to feel
+260,o livro,the book
+261,achar,"to find, to think, to suppose"
+262,o mês,the month
+263,quatro,four
+264,nós,"us, we"
+265,escrever,to write
+266,perder (v),to lose
+267,alto (adj),"tall, high, top"
+268,usar,to use
+269,único (adj),"unique, only"
+270,a força,"the force, strength"
+271,a família,the family
+272,acontecer (v),"to happen, to occur"
+273,nenhum (adj),"none, not a single one"
+274,contar,"to tell, to count"
+275,o tipo,"type, like"
+276,real,"Real, Royal (Brazillian Currency)"
+277,o presidente,President
+278,a palavra,word
+279,embora,"although, even if"
+280,seguir,to follow
+281,diferente,different
+282,a situação,situation
+283,a questão,"question, point, issue"
+284,possível,possible
+285,procurar,"to seek, to look for"
+286,importante,important
+287,o campo,field
+288,mostrar,to show
+289,através,"by way of, through"
+290,social,social
+291,brasileiro,Brazilian
+292,tentar,"to try, to attempt"
+293,alí,over there
+294,serviço,service
+295,claro,"clear, light"
+296,a lei,the law
+297,a criança,child
+298,próximo,"next, close, near"
+299,o rio,river
+300,logo,"soon, quickly, as soon as"
+301,nacional,national
+302,morrer,to die
+303,trazer (v),to bring
+304,a guerra,the war
+305,geral,general (adj)
+306,a música,the music
+307,a frente,the front
+308,a região,the region
+309,baixo (adj),"low, short"
+310,aparecer,to appear
+311,manter,to maintain
+312,o professor,the teacher
+313,longo,long (adj)
+314,acção,action
+315,colocar,"to place, to put"
+316,a conta,"account, bill"
+317,entender (v),to understand
+318,pedir,"to ask for, to request"
+319,o movimento,movement
+320,a escola,the school
+321,o corpo,the body
+322,o processo,the process
+323,ganhar (v),"to win, earn, gain"
+324,a verdade,truth
+325,cinco,five
+326,a arte,the art
+327,o papel,"paper, role"
+328,sim,yes
+329,a volta,"return, turn"
+330,condição,condition
+331,a altura,"height, time period"
+332,o fundo,"bottom, rear, fund"
+333,apesar,"even though, despite"
+334,esperar,"to wait, hope, expect"
+335,Senhor,"Lord, Sir, Mister"
+336,tarde,"late, afternoon"
+337,o número,the number
+338,definir,to define
+339,a mãe,mother
+340,servir,to serve
+341,pagar (v),to pay
+342,abrir,to open
+343,a causa,cause
+344,o povo,the people
+345,a maneira,"the manner, way"
+346,antigo,"ancient, old, former"
+347,forte,"strong, stronghold"
+348,a sociedade,society
+349,a causa,the cause
+350,humano,human
+351,o sentido,"sentiment, feeling, meaning"
+352,o projecto,project
+353,final,"final, ending, end"
+354,permitir,"to permit, allow"
+355,o deus,God
+356,o jornal,newspaper
+357,o modo,"manner, mode"
+358,a razão,the reason
+359,a gente,the people
+360,espécie,"type, kind, species"
+361,junto (adj),together
+362,a imagem,image
+363,a época,"epoch, time period"
+364,a noite,night
+365,velho (adj),old
+366,precisar,to need
+367,ler,to read
+368,preciso (adj),"necessary, precise"
+369,o dinheiro,money
+370,cair (v),to fall
+371,aquilo,that (more remote)
+372,talvez,maybe
+373,o século,century
+374,plano,"flat, smooth"
+375,a medida,measure
+376,nascer,to be born
+377,o centro,centre
+378,ouvir,to hear
+379,o partido,political party
+380,espaço,"space, room"
+381,o animal,animal
+382,santo,"saint, holy"
+383,descobrir (v),to discover
+384,o teatro,theatre
+385,ligar (v),"to connect, turn on"
+386,olhar,to look (at)
+387,o interesse,interest
+388,o acordo,agreement
+389,necessário (adj),necessary
+390,o amigo,friend
+391,seguinte,following
+392,jovem,young person
+393,o termo,term
+394,o futuro,future
+395,mudar,to change
+396,a linha,line
+397,a falta,the lack
+398,o local,"location, place"
+399,comer,to eat
+400,doce,sweet (adj) sweets
+401,a fome,hunger
+402,a receita,"recipe, revenue, income"
+403,o alimento,"food, nourishment"
+404,o prato,plate
+405,a bebida,drink
+406,o bocado,mouthful
+407,o almoço,lunch
+408,a garrafa,bottle
+409,o copo,"cup, glass"
+410,a faca,knife
+411,a ceia,supper
+412,a louça,"dishes, china"
+413,o ingrediente,ingredient
+414,jantar,to eat dinner
+415,a água,water
+416,a carne,"meat, flesh"
+417,o leite,milk
+418,o café,coffee
+419,o vinho,wine
+420,o ovo,egg
+421,o pão,bread
+422,o milho,corn
+423,o sal,salt
+424,açúcar,sugar
+425,o porco,pork
+426,álcool,alcohol
+427,fruta (f),fruit
+428,o trigo,wheat
+429,óleo,oil
+430,o arroz,rice
+431,a erva,herb
+432,o grão,grain
+433,a galinha,chicken
+434,a farinha,flour
+435,chá,tea
+436,a batata,potato
+437,feijão,bean
+438,a laranja,orange
+439,a cerveja,beer
+440,o frango,chicken
+441,o qeuijo,cheese
+442,azeite,olive oil
+443,o bolo,cake
+444,o mel,honey
+445,as uvas,grapes
+446,a sopa,soup
+447,a manteiga,butter
+448,o bacalhau,codfish
+449,a banana,banana
+450,chocolate,chocolate
+451,o cereal,cereal
+452,azeitona,olive
+453,couve,cabbage
+454,suco (BP) sumo (EP),juice
+455,a pimenta,pepper
+456,a canela,cinnamon
+457,a cebola,onion
+458,alho,garlic
+459,o coco,coconut
+460,a morte,death
+461,a rua,street
+462,o político,"politician, political"
+463,difícil,difficult
+464,o banco,"bank, bench"
+465,o mercado,market
+466,resolver,"to resolve, decide"
+467,posição,position
+468,o caminho,"path, way"
+469,contário,"contrary, opposite, enemy"
+470,estudar,to study
+471,pessoal,"personal, personnel"
+472,o jogo,game
+473,a igreja,church
+474,explicar,to explain
+475,formar,"to form, create, graduate"
+476,bastante,enough
+477,a realidade,"reality, real life"
+478,surgir,"to appear, arise, emerge"
+479,mal (adv),"poorly, hardly"
+480,lembrar (v),"to remember, remind"
+481,militar,"military, soldier"
+482,representar,to represent
+483,a via,"way, road"
+484,o negócio,"business, deal"
+485,seis,six
+486,uma empresa,"business, company, firm"
+487,perceber,"to understand, perceive"
+488,a luz,light
+489,uma semana,a week
+490,ajudar (v),to help
+491,a ordem,order
+492,qualidade,quality
+493,defender,to defend
+494,realizar,"to fulfil, make happen"
+495,ocorrer (v),to occur
+496,uma função,function
+497,principal,"principal, main"
+498,o oiho,eye
+499,o assunto,"subject, topic"
+500,o respeito,respect
+501,o passo,step
+502,a direcção,the direction
+503,a costa,"coast, back (anatomy)"
+504,portanto,therefore
+505,aceitar,to accept
+506,o mar,the sea
+507,a actividade,activity
+508,natural,natural
+509,cima,top
+510,tirar (v),"to take out, remove"
+511,uma peça,"piece, spare part, play"
+512,uma área,area
+513,dez,ten
+514,um ministro,minister
+515,uma necessidade,necessity
+516,lançar,"to throw, send out"
+517,o norte,north
+518,andar,"to go, walk, ride"
+519,um sistema,system
+520,correr (v),to run
+521,o preço,price
+522,a vontade,"desire, will"
+523,a experiência,experience
+524,a maioria,majority
+525,acompanhar (v),"to go with, keep company"
+526,crescer (v),to grow
+527,artista,artist
+528,um curso,"Course, university subject (Major)"
+529,o principio,"start, beginning"
+530,a viagem,"journey, trip"
+531,o autor,author
+532,a senhora,lady
+533,a idade,age
+534,aumentar,"to increase, augment"
+535,o aspecto,aspect
+536,aberto,open (adj)
+537,o conto,"short story, monetary value"
+538,a câmara,"city council, chamber"
+539,a decisão,decision
+540,o médico,doctor
+541,informação (f),information
+542,comum (adj),common (adj)
+543,capital,investment (m) capital city (f)
+544,sobretudo,"above all, mainly"
+545,entanto,"however, even though"
+546,superior,"higher, greater, superior"
+547,gostar,to like
+548,a saúde,health
+549,a cultura,culture
+550,escolher (v),to choose
+551,capaz (adj),capable
+552,o conhecimento,knowledge
+553,a porta,door
+554,terceiro,third
+555,responder,"to respond, answer"
+556,república,republic
+557,pretender,"to plan to, to intend"
+558,vender,to sell
+559,a população,the population
+560,matar (v),to kill
+561,o estudo,study
+562,a reposta,"response, reply"
+563,especial,special
+564,menor,"smaller, younger, least"
+565,o sul,south
+566,negro,"black, dark"
+567,o cinema,film
+568,a pena,"penalty, shame"
+569,compreender,"to understand, to comprehend"
+570,a cor,colour
+571,milhão,million
+572,sofrer (v),to suffer
+573,a importância,importance
+574,estrangeiro,"foreigner, stranger, foreign"
+575,produzir (v),to produce
+576,o ar,air
+577,a rede,"network, net"
+578,o carro,"car, cart, buggy"
+579,o efeito,effect
+580,igual,equal
+581,a figura,"figure, character, chart"
+582,fechar,"to shut, close"
+583,interior,interior
+584,dificuldade,difficulty
+585,oito,eight
+586,principalmente,"mainly, especially"
+587,decidir,to decide
+588,o quadro,"painting, panel"
+589,filme,"film, movie"
+590,o espirito,spirit
+591,a madeira,wood
+592,o elemento,element
+593,a base,"basis, base, foundation"
+594,a natureza,nature
+595,o período,period
+596,presente,"present, present time, gift"
+597,cujo,whose
+598,sete,seven
+599,comprar (v),to buy
+600,transformar,to transform
+601,o recurso,resource
+602,tu,you (singular)
+603,após,after
+604,levantar,"to raise, stand up"
+605,mandar,"to send, command, order"
+606,a filha,daughter
+607,unido,united
+608,sob,"below, under, underneath"
+609,o resultado,result
+610,referir,to refer to
+611,a pedra,stone
+612,preso (adj),"captive, imprisoned"
+613,reconhecer,to recognise
+614,tamanho,size
+615,vestir (v),to dress
+616,o comprimento,length
+617,o vestuário,"clothing, garment"
+618,o traje,"attire, costume"
+619,a capa,"cloak, cape"
+620,o vestido,dress
+621,o sapato,shoe
+622,o bolso,pocket
+623,o chapéu,hat
+624,a bota,boot
+625,o anel,ring
+626,a calças,trousers
+627,a camisa,shirt
+628,o uniforme,uniform
+629,o botão,button
+630,a saia,skirt
+631,a camisola,sweater (PT) Nightgown (BR)
+632,o casaco,coat
+633,a luva,glove
+634,o terno,suit
+635,o manto,robe
+636,a gravata,tie
+637,o cinto,belt
+638,a blusa,blouse
+639,o boné,cap
+640,dirigir,"to direct, drive, conduct"
+641,o programa,progamme
+642,tocar,"to touch, to play (instrument)"
+643,construir,to construct
+644,o director,director
+645,diverso,"diverse, several"
+646,cerca,"about, near, close by"
+647,um irmão,brother
+648,ninguém,no-one
+649,mau (adj),"bad, evil"
+650,simples,simple
+651,o conselho,"advice, counsel, council"
+652,o amor,love
+653,a classe,"type, class"
+654,o televisão,television
+655,afirmar,affirm
+656,valer,to be worth
+657,terminar,"to end, finish"
+658,uma banda,band
+659,carta,letter (to someone)
+660,atrás,"behind, back, ago"
+661,algo,something
+662,a segurança,"security, safety"
+663,atingir,"to reach, attain"
+664,interessar,"to interest, concern"
+665,vinte,twenty
+666,discutir (v),"to discuss, dispute"
+667,a diferença,the difference
+668,a voz,voice
+669,quarto,"bedroom, room, fourth"
+670,perto,close
+671,a companhia,company
+672,significar,"to mean, signify"
+673,a opinião,opinion
+674,o objecto,object
+675,alguém,someone
+676,a luta,"fight, struggle, conflict"
+677,o tîtulo,title
+678,anterior (adj),"previous, anterior"
+679,verde (adj),green
+680,buscar,"to look for, to search for"
+681,dúvida (f),doubt
+682,a atenção,attention
+683,o nivel,level
+684,o início,"beginning, start"
+685,uma criação,a creation
+686,a matéria,"material, subject matter"
+687,verdadeiro (adj),true
+688,a graça,"thanks, grace"
+689,a justiça,justice
+690,uma lingua,"language, tongue"
+691,vivo (adj),alive
+692,enorme (adj),enormous
+693,educação (f),education
+694,francês (adj),French
+695,a guarda,"care, guard"
+696,o doutor,doctor
+697,julgar (v),to judge
+698,económico (adj),ecomonic
+699,casar (v),to marry
+700,participar (v),to participate
+701,rico (adj),rich
+702,pobre (adj),poor
+703,o cabo (m),"cape (geography), cable, end"
+704,a eleição,election
+705,o apoio,support (n)
+706,inglês,English
+707,solução (f),solution
+708,demais (adj),too much
+709,máquina (f),"machine, device"
+710,trabalhador (m),worker
+711,o produto,product
+712,envolver,involve
+713,doença (f),illness
+714,resto (m),"rest, remaining part"
+715,a ciência,science
+716,marcar (v),"to mark, set a date"
+717,cumprir,"to fulfill, obey"
+718,contacto (m),contact
+719,realmente (adj),"truly, really"
+720,morar,"to live (in or at), dwell"
+721,rápido (adj),"fast, rapid"
+722,literatura (f),literature
+723,fácil (adj),easy
+724,actual (adj),"current, up to date"
+725,morto (adj),dead (adj)
+726,exigir,"to require, demand"
+727,diante,"from then on, in front of"
+728,liberdade (f),"liberty, freedom"
+729,a zona,zone
+730,terreno (m),"land, terrain, ground"
+731,provocar (v),to provoke
+732,garantir,to guarantee
+733,jogar,to play (a game) to throw
+734,modelo (m),"model, example"
+735,assumir,to assume (a role)
+736,ofrecer,"to offer, give"
+737,visão (f),"vision, view"
+738,preparar,to prepare
+739,constituir,to constitute
+740,escritor (m),"writer, author"
+741,a estrada,"highway, road"
+742,construção (f),construction
+743,polícia (m/f),"M Officer, F force"
+744,mudança (f),change
+745,aprender,to learn
+746,mínimo (adj),"minimum, least"
+747,fugir,"to flee, to run away"
+748,motivo (m),"reason, motive"
+749,o som,sound
+750,obrigar,"to force, obligate"
+751,publicar (v),to publish
+752,o sol,sun
+753,o comércio,"commerce, trade"
+754,bater (v),"to hit, beat"
+755,aproveitar,"to make good use of, to use"
+756,depender (v),to depend
+757,parar (v),to stop
+758,metro (m),"metre, subway"
+759,material (m),material
+760,a revista (n),"magazine, periodical"
+761,ocupar (v),to occupy
+762,central,"central, station, office"
+763,curto (adj),short
+764,prova (f),"proof, test, evidence"
+765,memória (f),memory
+766,acima (adj),above (adj)
+767,crítica (f),criticism
+768,sinal (m),"sign, signal"
+769,medo (m),fear
+770,profissional,professional
+771,objectivo (m),objective
+772,inteiro (adj),entire
+773,venda (f),sale
+774,sucesso (m),success
+775,carreira (f),"career, race"
+776,assistir (v),"to watch, help, attend"
+777,esquerda (f),left (direction)
+778,cortar (v),to cut
+779,influência (f),influence (n)
+780,pertencer,to belong to
+781,personagem,character (literature)
+782,obter (v),"to get, obtain"
+783,apoiar (v),"to support, uphold, sustain"
+784,funcionar (v),to function
+785,prática (f),practice
+786,formação (f),"formation, graduation"
+787,europeu (adj),European
+788,conforme (adv),according to
+789,preocupação (f),"worry, preoccupation"
+790,establecer (v),to establish
+791,produção (f),production
+792,conjunto (m),"set, combination, group"
+793,esforço (m),effort
+794,massa (f),"mass, dough"
+795,comissão (f),commission
+796,portem (conj),"however, though"
+797,subir (v),"to go up, climb"
+798,popular (adj),popular
+799,desenvolver,to develop
+800,rei (m),king
+801,prestar (v),"to render, to be useful"
+802,dividir,to divide
+803,erro (m),"error, mistake"
+804,género (m),"kind, type, genus"
+805,favor (m),favour
+806,oficial (adj),official
+807,administração (f),administration
+808,reunir (v),to gather
+809,cento (m),percent
+810,letra (f),"letter, handwriting, lyrics"
+811,série (f),series
+812,expressão (f),expression
+813,supor (v),to suppose
+814,vila (f),"small town, village"
+815,determinar (v),to determine
+816,completamente (adv),completely
+817,energia (f),energy
+818,presença (f),presence
+819,árvore (f),tree
+820,fase (f),phase
+821,encontro (m),"encounter, meeting, date"
+822,deputado (m),"representative, deputy"
+823,emprego (m),"job, work, employment"
+824,particular (adj),"private, particular"
+825,risco (m),risk
+826,belo (adj),beautiful
+827,destino (m),destination
+828,porto (m),port
+829,passageiro (m),passenger
+830,voo (m),flight
+831,mapa (m),map
+832,avenida (f),avenue
+833,pista (f),"runway, lane, field, rink"
+834,trânsito (m),traffic
+835,piloto (m),pilot
+836,aeroporto (m),airport
+837,motorista (m),driver
+838,rota (f),route
+839,expedição (f),expedition
+840,trajectória (f),"path, trajectory"
+841,ida (f),"departure, outbound trip"
+842,túnel (m),tunnel
+843,navegação (f),navigation
+844,embarcação (f),"vessel, ship"
+845,tráfego (m),traffic
+846,cruzamento (m),"crossing, intersection"
+847,viajante m/f),traveler
+848,trilha (f),"path, trail"
+849,aviação (f),aviation
+850,rodovíario (adj),highway (adj)
+851,automóvel (m),"car, automobile"
+852,navio (m),large ship
+853,barco (m),small ship
+854,avião (m),aeroplane
+855,veículo (m),vehicle
+856,trem (m),train (BR)
+857,caminhão (m),lorry
+858,foguete (m),"rocket, fast train"
+859,bicicleta (f),bicycle
+860,ônibus (m),Bus (BP)
+861,táxi (m),taxi
+862,canoa (f),canoe
+863,submarino (m),submarine
+864,helicóptero (m),helicopter
+865,bonde (m),tram (BP)
+866,cena (f),scene
+867,consciência (f),"conscience, awareness"
+868,geração (f),generation
+869,crime (m),crime
+870,somente (adv),"only, solely"
+871,verificar,"to verify, to check"
+872,preferir,to prefer
+873,crise (f),crisis
+874,"ora (conj, adv)","now, presently"
+875,entregar,"to deliver, give"
+876,moderno (adj),modern
+877,regra (f),rule
+878,revelar (v),"to reveal, develop (photos)"
+879,desejar (v),"to desire, wish"
+880,exactamente (adv),exactly
+881,fonte (f),"source, fountain"
+882,repetir (v),to repeat
+883,largo (adj),"wide, large, broad"
+884,estilo (m),style
+885,imaginar (v),to imagine
+886,responsabilidade (f),responsibility
+887,economia (f),economy
+888,vale (m),"valley, receipt"
+889,avançar,to advance
+890,observar (v),to observe
+891,carne (f),"meat, flesh"
+892,origem (f),"origin, root"
+893,atitude (f),attitude
+894,indivíduo (m),individual
+895,inclusive (adv),"including, even"
+896,sala (f),room
+897,cheio (adj),full
+898,preto (adj),black
+899,reduzir,to reduce
+900,defesa (f),defence
+901,propor (v),to propose
+902,civil (adj),civil
+903,comunicação (f),communication
+904,resultar (v),to result
+905,texto (m),text
+906,oportunidade (f),opportunity
+907,proposta (f),proposal
+908,manhã (f),morning
+909,peso (m),weight
+910,entrada (f),"entrance, entryway"
+911,existência (f),existence
+912,modea (f),"currency, coin"
+913,total,total
+914,clube (m),club
+915,ferro (m),iron
+916,romance (m),"novel, romance"
+917,autoridade (f),authority
+918,sentimento (m),feeling
+919,grave (adj),"grave, serious"
+920,vitória (f),victory
+921,reunião (f),"meeting, reunion"
+922,marido (m),husband
+923,interessante (adj),interesting
+924,admitir (v),to admit
+925,sério (adj),serious
+926,operação (f),operation
+927,indicar (v),to indicate
+928,máximo,maximum
+929,normal,"normal, norm"
+930,juntar (v),"to join, to gather together"
+931,impedir (v),"to impede, prevent"
+932,ilha (f),island
+933,espectáculo (m),"show, spectacular"
+934,possuir (v),"to have, possess"
+935,dado,"datum, given"
+936,certeza (f),certainty
+937,"torno (prep) ""em torno de""","around, about, surrounding"
+938,frio,cold
+939,histórico (adj),historical
+940,faltar (v),"to lack, miss, not be present"
+941,iniciar,"to initiate, begin"
+942,dedicar (v),to dedicate
+943,aliás,"or rather, besides"
+944,universidade (f),university
+945,intenção (f),intention
+946,discurso (m),"speech, discourse"
+947,trinta,thirty
+948,apontar (v),"to point out, indicate"
+949,passagem (f),"ticket, fare, way, passage"
+950,tema (m),"theme, topic, subject"
+951,abandonar (v),"to leave, abandon"
+952,notar (v),"to note, notice"
+953,doente (adj),sick (person)
+954,concluir (v),to conclude
+955,leite (m),milk
+956,paz (f),peace
+957,margem (f),"margin, border, riverbank"
+958,ambos (adj),both
+959,retirar,to remove
+960,pronto (adj),ready
+961,vencer (v),"to win, triump"
+962,discussão (f),"discussion, debate"
+963,hospital (m),hospital
+964,instrumento (m),instrument
+965,minuto (m),minute
+966,monte (m),"mount, mound, a lot of"
+967,campanha (f),campaign
+968,incluir (v),to include
+969,prever (v),to foresee
+970,tarefa (f),"assignment, task, homework"
+971,indústria (f),industry
+972,viajar (v),to travel
+973,reforma (f),reform
+974,vento (m),window
+975,especializar (v),to specialise in something
+976,saída (f),exit
+977,esquecer (v),to forget
+978,adquirir (v),to aquire
+979,pergunta (f),question
+980,organização (f),organisation
+981,poeta (m),poet
+982,cargo (m),"position, responsibility"
+983,capacidade (f),capacity
+984,cantar (v),to sing
+985,chefe (m),"chief, boss"
+986,familiar,"relating to the family, family member"
+987,casamento (m),"marriage, wedding"
+988,casal (m),married couple
+989,lar (m),home
+990,adopção (f),adoption
+991,divórcio (m),divorce
+992,filho (m),"son, children"
+993,pai (m),"father, parents"
+994,irmã (f),sister
+995,neto (m),"grandson, grandchildren"
+996,parente (mf),"relative, extended family member"
+997,esposa (f),wife
+998,tio (m),uncle
+999,avô (m),grandfather
+1000,sobrinho (m),nephew
+1001,avó (f),grandmother
+1002,cunhado/a (m/f),brother or sister in law
+1003,tia (f),aunt
+1004,noiva (f),"fiancée, bride"
+1005,genro (m),son-in-law
+1006,noivo (m),"fiancé, bridegroom"
+1007,sobrinha (f),niece
+1008,papai (m),Daddy
+1009,nora (f),daughter-in-law
+1010,sogro (m),father-in-law
+1011,primo/a (m/f),cousin (m/f)
+1012,neta (f),granddaughter
+1013,cônjuge (m/f),spouse
+1014,sogra (f),mother-in-law
+1015,mamâe (f),Mum (BP)
+1016,exército (m),army
+1017,corrente,"current, chain"
+1018,festa (f),"party, celebration"
+1019,melhorar (v),"to improve, make better"
+1020,pensamento (m),thought
+1021,limite (m),limit
+1022,atender (v),"to help, to give attention, to answer the telephone"
+1023,profundo (adj),"deep, profound"
+1024,aula (f),"class, lesson"
+1025,pesar (v),to weigh
+1026,ministério (m),ministry
+1027,longe (adj),far
+1028,estrutura (f),structure
+1029,aplicar (v),to apply
+1030,uso (m),use
+1031,conduzir (v),"to lead, conduct"
+1032,vermelho (adj),red
+1033,pintura (f),painting
+1034,ramo (m),branch
+1035,cavalo (m),horse
+1036,índio (m),"Indian, Native American"
+1037,comercial (adj),commercial
+1038,técnico,"technical, coach, technician"
+1039,disco (m),"disc, record"
+1040,sujeito (m),subject
+1041,preocupar (v),to worry about
+1042,afastar (v),"to walk away, withdraw"
+1043,metade (f),half
+1044,directo (adj),direct
+1045,respeitar (v),to respect
+1046,linguagem (f),language
+1047,união (f),union
+1048,parede (f),wall
+1049,arma (f),"weapon, arm"
+1050,advogado (m),lawyer
+1051,cuidar (v),to take care
+1052,caixa (f),"box, cash register"
+1053,completar (v),to complete
+1054,aluno (m),"student, pupil"
+1055,entretanto (adv),"meanwhile, however"
+1056,revolução (f),revolution
+1057,nota (f),"note, grade, mark"
+1058,causar (v),to cause
+1059,armado (adj),"armed, military"
+1060,procura (f),search
+1061,escolha (f),choice
+1062,literário (adj),literary
+1063,responsável,"responsible, person in charge"
+1064,mesa (f),table
+1065,físico,"physical, physicist"
+1066,tamanho (m),size
+1067,leitura (f),reading
+1068,suficiente (adj),sufficient
+1069,aproximar (v),"to approach, move closer"
+1070,data (f),date
+1071,pegar (v),"to get, grab, catch"
+1072,artigo (m),article
+1073,oposição (f),opposition
+1074,ponte (f),bridge
+1075,menino (m),young boy
+1076,fixar (v),"to establish, fix"
+1077,absoluto (adj),absolute
+1078,cara (f),face
+1079,consequência (f),consequence
+1080,planta (f),plant
+1081,importar (v),"to be interested in, care, import"
+1082,caber (v),"to fit into, have capacity for"
+1083,perspectiva (f),perspective
+1084,religioso,religious
+1085,nove,nine
+1086,concordar (v),to agree
+1087,impor (v),"to impose, enforce"
+1088,exposição (f),"exposition, display"
+1089,interno (adj),internal
+1090,sector (m),sector
+1091,lutar (v),to fight
+1092,ideal,ideal
+1093,substituir (v),to substitute
+1094,tendência (f),tendency
+1095,governador (m),governor
+1096,funcionário (m),"employee, worker"
+1097,roda (f),wheel
+1098,candidato (m),candidate
+1099,compor (v),"to compose, consist of"
+1100,costumar (v),"to tend to, to have the habit of"
+1101,impressão (f),"impression, printing"
+1102,hipótese (f),hypothesis
+1103,verão (m),summer
+1104,cobrir,to cover
+1105,reflectir (v),to reflect
+1106,anunciar (v),to announce
+1107,dispor (v),"to possess, have, use"
+1108,violência (f),violence
+1109,virar (v),"to turn, become"
+1110,seguro,"safe, secure, insurance"
+1111,instituição (f),institution
+1112,exercer (v),"to exert, to exercise"
+1113,durar (v),to last
+1114,perguntar (v),to ask (a question)
+1115,café (m),coffee
+1116,financeiro (adj),financial
+1117,abaixo (adv),"below, beneath, under"
+1118,fotografia (f),"photograph, photography"
+1119,conhecido (adj),known
+1120,utilizar (v),to utilise
+1121,vantagem (f),advantage
+1122,regime (m),regime
+1123,sítio (m),"site, place, small farm (BR)"
+1124,citar (v),"to cite, quote"
+1125,tradição (f),tradition
+1126,alançar (v),"to reach, attain"
+1127,desenvolvimento (m),development
+1128,sonho (m),dream
+1129,jardim (m),garden
+1130,assembleia (f),assembly
+1131,corte (m/f),"cut (m), court (f)"
+1132,estrela (f),star
+1133,determinado (adj),"determined, certain"
+1134,faculdade (f),"college, faculty"
+1135,voto (m),"vote, vow"
+1136,estudante (nc),student
+1137,padre (m),priest
+1138,média,average
+1139,exterior,"outside, exterior"
+1140,associação (f),association
+1141,comunidade (f),community
+1142,simplesmente (adv),simply
+1143,notícia (f),news
+1144,desparacer (v),to disappear
+1145,sede (f),"headquarters, thirst"
+1146,transporte (m),transportation
+1147,cedo (adv),"early, soon"
+1148,ensinar (v),to teach
+1149,perante (prep),before (in front of)
+1150,renda (f),income
+1151,semelhante (adj),similar
+1152,amarelo (adj),yellow
+1153,enfrentar (v),"to face, confront"
+1154,moral,"moral, ethics, morale"
+1155,cruz (f),cross
+1156,convidar (v),to invite
+1157,distância (f),distance
+1158,carácter (m),"personality, character"
+1159,nação (f),nation
+1160,prazo (m),"deadline, term, amount of time"
+1161,separar (v),to separate
+1162,pior (adj),"worse, worst"
+1163,rapaz (m),"young man, kid"
+1164,prémio (m),prize
+1165,atravessar (v),"to cross, pass"
+1166,batalha (f),battle
+1167,ouro (m),gold
+1168,barro (m),"clay, mud"
+1169,plástico (m),plastic
+1170,metal (m),metal
+1171,vidro (m),glass
+1172,petróleo (m),petroleum
+1173,tecido (m),"material, fabric, tissue"
+1174,carvão (m),coal
+1175,cristal (m),crystal
+1176,algodão (m),cotton
+1177,aço (m),steel
+1178,prata (f),silver
+1179,borracha (f),rubber
+1180,seda (f),silk
+1181,palha (f),"hay, straw"
+1182,lã (f),wool
+1183,cobre (m),copper
+1184,cimento (m),cement
+1185,linho (m),linen
+1186,diamante (m),diamond
+1187,chumbo (m),lead
+1188,bronze (m),bronze
+1189,mármore (m),marble
+1190,tijolo (m),brick
+1191,alumíniuo (m),aluminium
+1192,arame (m),metal wire
+1193,cera (f),wax
+1194,cerâmica (f),ceramic
+1195,marfim (m),ivory
+1196,graniuto (m),granite
+1197,pérola (f),pearl
+1198,reacção (f),reaction
+1199,acesso (m),access
+1200,tratamento (m),treatment
+1201,salvar (v),to save
+1202,membro (m),member
+1203,gosto (m),"taste, preference"
+1204,atrair (v),to attract
+1205,profissão (f),profession (f)
+1206,poesia (f),poetry
+1207,busca (f),search
+1208,actor (m),actor
+1209,limitar (v),to limit
+1210,novamente (adv),"again, newly, recently"
+1211,permanencer (v),"to stay, remain"
+1212,desjo (m),desire
+1213,espanhol,Spanish
+1214,marca (f),"brand name, mark"
+1215,conter (v),to contain
+1216,quente (adj),hot
+1217,trás (prep),"back, behind"
+1218,ligação (f),connection
+1219,intelectual,intellectual
+1220,tom (m),"tone, sound"
+1221,estender (v),"to extend, stretch"
+1222,visitar (v),to visit
+1223,bastar (v),"to be enough, to suffice"
+1224,cidadão (m),citizen
+1225,companheiro (m),"companion, colleague"
+1226,crer (v),to believe
+1227,eléctrico (adj),electric
+1228,seco (adj),dry
+1229,acrescentar (v),to add to
+1230,juiz (m),"judge, referee"
+1231,original,original
+1232,dívida (f),debt
+1233,chão (m),"ground, floor"
+1234,eleger (v),"to elect, choose"
+1235,tentativa (f),attempt
+1236,alemão,German
+1237,baixar (v),"to lower, go down"
+1238,praia (f),beach
+1239,ajuda (f),help
+1240,lista (f),list
+1241,torre (f),tower
+1242,perigo (m),danger
+1243,céu (m),"sky, heaven"
+1244,diário (f),"diary, journal, daily"
+1245,juro (m),financial interest
+1246,comparar (v),to compare
+1247,cuidado (m),"caution, care"
+1248,imposto (m),"tax, imposition"
+1249,recusar (v),to refuse
+1250,bola (f),ball
+1251,demonstrar (v),to demonstrate
+1252,regressar (v),to return
+1253,volume (m),volume
+1254,desenho (m),drawing
+1255,domínio (m),"dominion, domain, dominance"
+1256,dominar (v),to dominate
+1257,congresso (m),congress
+1258,secretário (m),secretary
+1259,roupa (f),"clothing, clothes"
+1260,documento (m),document
+1261,acusar (v),to accuse
+1262,puro (adj),pure
+1263,negar (v),to deny
+1264,identificar (v),to identify
+1265,totalmente,totally
+1266,clássico (adj),"classic, classical"
+1267,transmitir (v),to transmit
+1268,ritmo (m),rhythm
+1269,edificio (m),building
+1270,corresponder (v),to correspond to
+1271,concepção (f),"conception, concept"
+1272,prazer (m),pleasure
+1273,propriedade (f),property
+1274,estação (f),"season, station"
+1275,fundamental (adj),fundamental
+1276,fazenda (f),"farm, fabric"
+1277,conceito (m),concept
+1278,alma (f),soul
+1279,ensino (m),"education, teaching"
+1280,imprensa (f),press
+1281,confiança (f),"confidence, trust"
+1282,carga (f),"load, cargo, baggage"
+1283,rapidamente (adv),"quickly, fast"
+1284,guardar (v),to guard
+1285,federal (adj),federal
+1286,grosso (adj),"thick, coarse, rude"
+1287,teoría (f),theory
+1288,católico,Catholic
+1289,instalar (v),"to establish, install"
+1290,par (m),pair
+1291,futebol (m),football
+1292,privado,"private, deprived"
+1293,ataque (m),attack
+1294,gerar (v),"to generate, create"
+1295,practicar (v),to practice
+1296,pesquisa (f),"study, research"
+1297,finalmente (adv),finally
+1298,leitor (m),reader
+1299,positivo,positive
+1300,vizinho (m),neighbour
+1301,ocasião (f),"occasion, chance, opportunity"
+1302,quantidade (f),quantity
+1303,diminuir (v),"to go down, diminish, reduce"
+1304,general,general
+1305,montar,"to assemble, ride (horse)"
+1306,alterar (v),to alter
+1307,cientifico (adj),scientific
+1308,mestre (m),"teacher, master"
+1309,missão (f),mission
+1310,imediato (adj),immediate
+1311,contracto (m),contract
+1312,frase (f),"phrase, sentence"
+1313,independente (adj),independent
+1314,soldado (m),soldier
+1315,pressão (f),pressure
+1316,colega (f),"colleague, friend"
+1317,órgão (m),"institution, organ"
+1318,equipamento (m),equipment
+1319,descer (v),"to descend, go down"
+1320,jornalista,journalist
+1321,ponta (f),"tip, point, end"
+1322,propósito (m),purpose
+1323,iniciativa (f),initiative
+1324,legal (adj),legal
+1325,dor (f),pain
+1326,referência (f),"reference, referral"
+1327,imenso (adj),immense
+1328,destacar (v),"to stand out, highlight"
+1329,grau (m),degree
+1330,chuva (f),rain
+1331,praça (f),"square, plaza"
+1332,engenheiro (m),Engineer
+1333,agir (v),to act
+1334,proteger (v),to protect
+1335,atribuir (v),to attribute
+1336,religião (f),religion
+1337,analisar (v),to analyse
+1338,hábito (m),habit
+1339,quinto (adj),fifth
+1340,destruir (v),to destroy
+1341,compra (v),purchase
+1342,atacar (v),to attack
+1343,availar (v),"to evaluate, assess"
+1344,dono (m),"owner, boss"
+1345,trocar (v),"to change, exchange"
+1346,ocaisão (f),occasion
+1347,horário (m),timetable
+1348,atraso (m),delay
+1349,intervaío (m),"interval, intermission"
+1350,pressa (f),"hurry, urgency"
+1351,quotidiano (adj),day-to-day
+1352,instância (f),occurence
+1353,demora (f),"delay, wait"
+1354,turno (m),shift (round)
+1355,iminente,imminent
+1356,duradouro (adj),lasting
+1357,temporada (f),season (sport)
+1358,milénio (m),millenium
+1359,era (f),time (in history)
+1360,aurora (f),dawn
+1361,alvorada (f),dawn
+1362,amanhecer (v/n),to dawn
+1363,madrugada (m),early morning
+1364,meio-dia (m),noon
+1365,anoitecer (mv),nightfall
+1366,meia-noite (f),midnight
+1367,véspera (f),the day before
+1368,domingo,Sunday
+1369,segunda-feira,Monday
+1370,terça-feira,Tuesday
+1371,quarta-feira,Wednesday
+1372,quinta-feira,Thursday
+1373,sexta-feira,Friday
+1374,sábado (m),Saturday
+1375,Janeiro,January
+1376,Fevereiro,February
+1377,Março,March
+1378,Abril,April
+1379,Maio,May
+1380,Junho,June
+1381,Julho,July
+1382,Agosto,August
+1383,Setembro,September
+1384,Outubro,October
+1385,Novembro,November
+1386,Dezembro,December
+1387,primavera (f),Spring
+1388,outono,Autumn
+1389,acontecimento (m),"event, happening"
+1390,policial (m),Police
+1391,recente (adj),recent
+1392,custar (v),to cost
+1393,enviar (v),to send
+1394,onda (f),wave
+1395,entrevista (f),interview
+1396,imediatamente (adv),immediately
+1397,declarar (v),to declare
+1398,afinal (adv),"finally, at last"
+1399,beleza (f),beauty
+1400,mina (f),mine
+1401,bonito (adj),"beautiful, pretty, handsome"
+1402,raro (adj),rare
+1403,evidente (adj),evident
+1404,esperança (f),hope
+1405,aparelho (m),"device, apparatus"
+1406,diálogo (m),dialogue
+1407,conversar (v),"to talk, converse"
+1408,vítima (f),victim
+1409,cliente (m),"client, customer"
+1410,contribuir (v),to contribute
+1411,actualmente (adv),"currently, nowadays"
+1412,fio (m),"strand, wire"
+1413,tropa (f),army
+1414,unidade (f),unit
+1415,estranho (adj),"strange, uncommon"
+1416,fronteira (f),"border, frontier"
+1417,organizar (v),to organise
+1418,carregar (v),"to carry, transport"
+1419,contudo (adv),"however, although"
+1420,intervenção (f),intervention
+1421,poder (m),power
+1422,naturalmente (adv),naturally
+1423,sensação (f),sensation
+1424,sugerir (v),to suggest
+1425,cadeia (f),"jail, chain, sequence"
+1426,colégio (m),high school
+1427,moda (f),"fashion, style"
+1428,conclusão (f),conclusion
+1429,sozinho (adj),"alone, lonely"
+1430,acidente (m),accident
+1431,bolsa (f),"purse, bag"
+1432,conflito (m),conflict
+1433,aldeia (f),village
+1434,chave (f),key
+1435,activo (adj),active
+1436,visita (f),visit
+1437,agente (m),agent
+1438,alimentar (v),to feed
+1439,prisão (f),prison
+1440,voar (v),to fly
+1441,recuperar (v),"to recover, recuperate"
+1442,bandeira (f),flag
+1443,municipal (adj),municipal
+1444,famoso (adj),famous
+1445,filosofia (f),philosophy
+1446,empregar (v),to employ
+1447,italiano,Italian
+1448,justificar (v),to justify
+1449,aumento (m),"increase, growth"
+1450,queda (f),fall
+1451,musical,musical
+1452,dança (f),dance
+1453,canto (m),"corner, chant"
+1454,apanhar (v),"to catch, grab, lift"
+1455,tribunal (m),"court, tribunal"
+1456,resistência (f),resistence
+1457,quinze (f),fifteen
+1458,fruto (m),fruit
+1459,evolução (f),evolution
+1460,provavelmente (adv),probably
+1461,paixão (f),passion
+1462,flor (f),flower
+1463,personalidade (f),personality
+1464,raiz (f),root
+1465,conversa (f),conversation
+1466,prometer (v),to promise
+1467,solo (m),soil
+1468,duro (adj),hard
+1469,informar (v),to inform
+1470,parque (m),park
+1471,exame (m),exam
+1472,comentar (v),to comment
+1473,telefone (m),telephone
+1474,azul (adj),blue
+1475,inventar (v),to invent
+1476,sustentar (v),"to support, sustain"
+1477,quebrar (v),to break
+1478,fraco (adj),weak
+1479,fino (adj),"fine, thin"
+1480,despesa (f),expense
+1481,cem (num),one hundred
+1482,factor (m),factor
+1483,encarar (v),to face
+1484,loja (f),"store, shop"
+1485,menina (f),little girl
+1486,sexo,"gender, sex"
+1487,culpa (f),"guilt, fault"
+1488,castelo (m),castle
+1489,instituto (m),institute
+1490,pleno (adj),"full, complete"
+1491,merecer (v),to deserve
+1492,breve (adj),brief
+1493,directamente (adv),directly
+1494,perfeito (adj),perfect
+1495,golpe (m),"coup, hit, blow"
+1496,fenómeno (m),phenomenon
+1497,prédio (m),building
+1498,provar (v),"to prove, test, try"
+1499,africano,African
+1500,partida (f),departure
+1501,complexo,complex
+1502,conquistar (v),"to conquer, secure"
+1503,obrigação (f),obligation
+1504,especialmente,especially
+1505,senão (adv),"or else, except, if not"
+1506,cultural (adj),cultural
+1507,elevado (adj),"high, elevated"
+1508,chamada (f),phone call
+1509,violento (adj),violent
+1510,disposição (f),"willingness, disposition"
+1511,análise (f),analysis
+1512,anormal (adj),"unusual, adnormal"
+1513,amplo (adj),"ample, broad"
+1514,confirmar (v),to confirm
+1515,perigoso (adj),dangerous
+1516,milhar,thousand
+1517,pintar (v),to paint
+1518,cometer (v),to commit (an act)
+1519,apto (adj),"capable, apt"
+1520,crédito (m),credit
+1521,enfim (adv),"in the end, finally, in short"
+1522,suceder (v),"to happen, come next"
+1523,normalmente (adv),"normally, as normal"
+1524,cá (adv),here
+1525,abertura (f),opening
+1526,extremo,extreme
+1527,desafio (m),challenge
+1528,gastar (v),"to spend, waste"
+1529,decorrer (v),"to happen as a result of, elapse (time)"
+1530,essencial (adj),essential
+1531,ajustar (v),to adjust
+1532,poema (m),poem
+1533,exercício (m),exercise
+1534,estratégia (f),strategy
+1535,corrida (f),race
+1536,tiro (m),shot
+1537,copa (f),"cup (competition), tree top"
+1538,salto (m),"leap, jump"
+1539,equipa (f),team
+1540,derrota (f),defeat
+1541,competição (f),competition
+1542,campeonato (m),championship
+1543,medalha (f),medal
+1544,desporto (m),sport
+1545,piscina (f),pool
+1546,treinamento (m),training
+1547,treino (m),training
+1548,golo (m),goal
+1549,quadra (f),court (sports)
+1550,torneio (m),tournament
+1551,canoa (f),canoe
+1552,ginásio (m),gymnasium
+1553,pontapé (m),kick
+1554,jogador (m),player
+1555,corredor (m),runner
+1556,campeão (m),champion
+1557,caçador (m),hunter
+1558,defensor,defender
+1559,árbitro (m),referee
+1560,lutador,"fighter, boxer"
+1561,tenista,tennis player
+1562,goleiro,goalkeeper
+1563,ciclista,cyclist
+1564,futebolista,football player
+1565,caça (f),hunting
+1566,ténis (m),tennis
+1567,ginástica (f),gymnastics
+1568,basquete (m),basketball
+1569,mergulho (m),diving
+1570,natação (f),swimming
+1571,remo (m),rowing
+1572,mundial (adj),worldwide
+1573,folha (f),"sheet, page, leaf"
+1574,extraordinário (adj),extraordinary
+1575,reserva (f),reserve
+1576,cenário (m),"theatre backdrop, scenery"
+1577,mensagem (f),message
+1578,crescimento (m),growth
+1579,reagir (v),to react
+1580,constituição (f),constitution
+1581,explicação (f),explanation
+1582,espera (f),"wait, expectation"
+1583,votar (v),to vote
+1584,perda (f),loss
+1585,artístico (adj),artistic
+1586,leve (adj),light
+1587,clima (m),climate
+1588,permanente (adj),permanent (adj)
+1589,quilómetro (m),kilometer
+1590,troca (f),"exchange, switch"
+1591,divisão (f),division
+1592,investigação (f),investigation
+1593,rainha (f),queen
+1594,palácio (m),palace
+1595,integrar (v),"to integrate, be part of"
+1596,administrativo (adj),administrative
+1597,útil (adj),"useful, helpful"
+1598,manifestar (v),"to manifest, express"
+1599,participação (f),participation
+1600,comportamento (m),"behaviour, conduct"
+1601,circunstância (f),circumstance
+1602,alegre (adj),happy
+1603,esconder (v),to hide
+1604,taxa (f),"rate, tax"
+1605,inicial (adj),initial
+1606,príncipe (m),Prince
+1607,universo (m),universe
+1608,dormir (v),to sleep
+1609,garantia (f),"guarantee, warranty"
+1610,amar (v),to love
+1611,assinar (v),to sign
+1612,motor (m),"engine, motor"
+1613,gravar (v),"to record, engrave"
+1614,fé (f),faith
+1615,expor (v),"to exhibit, to expose"
+1616,dedo (m),finger
+1617,canção (f),song
+1618,negativo (adj),negative
+1619,industrial (adj),industrial
+1620,posse (f),possession
+1621,lucro (m),profit
+1622,expectativa (f),expectation
+1623,traduzir (v),to translate
+1624,libertar (v),"to liberate, free"
+1625,manifestação (f),"demonstration, protest"
+1626,líder (m),leader
+1627,horizonte (m),horizon
+1628,urbano (adj),urban
+1629,território (m),territory
+1630,compromisso (m),"commitment, appointment"
+1631,feminino (adj),"female, feminine"
+1632,mover (v),to move
+1633,município (m),municipality
+1634,entidade (f),entity
+1635,constante,constant
+1636,pagamento (m),payment
+1637,sequer (adv),not even
+1638,promover (v),to promote
+1639,argumento (m),argument
+1640,controlar (v),to control
+1641,pintor (m),painter
+1642,adoptar (v),to adopt
+1643,restar (v),to remain
+1644,calor (m),"heat, warmth"
+1645,excepção (f),exception
+1646,ausência (f),absence
+1647,externo (adj),external
+1648,distribuir (v),to distribute
+1649,método (m),method
+1650,crítico,"critic, critical"
+1651,inferior (adj),"lower, less, inferior"
+1652,completo (adj),complete (adj)
+1653,protecção (f),protection
+1654,excelente (adj),excellent
+1655,calcular (v),"to calculate, reckon"
+1656,demorar (v),"to take time, to delay"
+1657,sentar (v),to sit
+1658,interpretar (v),"to interpret, act"
+1659,sorte (f),"luck, lot"
+1660,secretaria (f),office
+1661,recolher (v),"to collect, put away, remove"
+1662,deter (v),"to arrest, detain"
+1663,ceder (v),"to give in, yield"
+1664,feliz (adj),happy
+1665,cadeira (f),"chair, college course"
+1666,comunista,communist
+1667,emoção (f),emotion
+1668,representante,representative
+1669,ultrapassar (v),"to overcome, surpass, pass (car)"
+1670,comando (m),command
+1671,alvo (m),"target, aim"
+1672,concentrar (v),to concentrate
+1673,comunicar (v),"to convey, communicate"
+1674,colectivo,"collective, public transport"
+1675,jeito (m),"way, manner"
+1676,actuar (v),"to perform, act"
+1677,janela (f),window
+1678,certamente (adv),certainly
+1679,papa (m),pope
+1680,unir (v),to unite
+1681,comandante (m),commander
+1682,inimigo (m),enemy
+1683,eleitoral (adj),electoral
+1684,executivo,executive (branch)
+1685,gás (m),gas
+1686,marquês (m),marquis
+1687,raça (f),"race, ethnicity, tribe"
+1688,palco (m),stage
+1689,independência (f),independence
+1690,empregado,"employee, employed"
+1691,começo (m),"beginning, start"
+1692,desenhar (v),"to design, draw"
+1693,descrever (v),to describe
+1694,errar (v),"to err, make a mistake"
+1695,império (m),empire
+1696,explorar (v),"to explore, exploit"
+1697,critério (m),criterion
+1698,deitar (v),to lie down
+1699,chamado (adj),"called, so-called, named"
+1700,detalhe (m),detail
+1701,plástico,plastic
+1702,corda (f),"string, cord, spring"
+1703,jamais (adv),never
+1704,juventude,youth
+1705,areia (f),sand
+1706,categoria (f),category
+1707,controle (m),control
+1708,comida (f),food
+1709,sombra (f),"shadow, shade"
+1710,limpar (v),to clean
+1711,biblioteca (f),library
+1712,escuro (adj),dark
+1713,disposto (adj),"willing, arranged"
+1714,rural (adj),rural
+1715,disciplina (f),discipline
+1716,retomar (v),"to resume, retake"
+1717,justamente (adv),"exactly, actually, just"
+1718,salário (m),"salary, wage"
+1719,agricultura (f),"agriculture, farming"
+1720,russo,Russian
+1721,geralmente (adv),"generally, usually"
+1722,declaração (f),declaration
+1723,dimensão (f),dimension
+1724,feira (f),"fair, open-air market"
+1725,prender (v),"to tie, apprehend, catch, fasten"
+1726,fala (f),speech
+1727,correcto (adj),correct
+1728,medicina (f),medicine
+1729,aliança (f),"alliance, wedding band"
+1730,faixa (f),"strip, section, band"
+1731,vazio,"empty, emptiness"
+1732,tradicional (adj),traditional
+1733,infantil (adj),"childish, infantile"
+1734,acaso (adv),by chance
+1735,sócio (m),"partner, associate"
+1736,assegurar (v),"to secure, assure"
+1737,código (m),code
+1738,igualmente (adv),"also, equally, likewise"
+1739,misturar (v),to mix
+1740,coluna (f),"column, spinal column"
+1741,versão (f),version
+1742,nordeste (m),northeast
+1743,canal (m),channel
+1744,doze,twelve
+1745,espalhar (v),to spread
+1746,ameaçar (v),to threaten
+1747,relativamente (adv),"relatively, pertaining to"
+1748,quarenta,forty
+1749,fiscal,"fiscal, customs inspector"
+1750,operar (v),to operate
+1751,década (f),decade
+1752,cinquenta (f),fifty
+1753,opor (v),to oppose
+1754,fornecer (v),"to provide, supply"
+1755,floresta (f),forest
+1756,investimento (m),investment
+1757,paisagem (f),"landscape, view, surroundings"
+1758,alternativa (f),alternative
+1759,comentário (m),"comment, commentary"
+1760,resolução (f),resolution
+1761,caro (adj),"expensive, esteemed"
+1762,puxar (v),to pull
+1763,recorrer (v),"to appeal, resort to"
+1764,bem (m),goods
+1765,alteração (f),"change, alteration"
+1766,fita (f),"tape, ribbon"
+1767,necessitar (v),to need
+1768,infiância (f),childhood
+1769,prejudicar (v),"to harm, endanger"
+1770,lua (f),moon
+1771,distrito (m),district
+1772,conceder (v),to grant
+1773,caminhar (v),"to walk, go on foot"
+1774,vara (f),"stick, staff, rod"
+1775,executar (v),"to carry out, execute"
+1776,percorrer (v),to cover (distance)
+1777,organizado (adj),organised
+1778,modificar (v),"to change, modify"
+1779,agrícola (adj),agricultural
+1780,adequado (adj),adequate
+1781,investir (v),to invest
+1782,satisfazer (v),to satisfy
+1783,dente (m),tooth
+1784,intenso (adj),intense
+1785,velocidade (f),"speed, velocity"
+1786,bloco (m),"block, bloc"
+1787,representaçâo (f),representation
+1788,mental (adj),mental
+1789,riqueza (f),"riches, wealth"
+1790,chegada (f),arrival
+1791,escapar (v),to escape
+1792,absolutamente (adv),absolutely
+1793,imóvel,"real estate, immobile"
+1794,província (f),province
+1795,habitante,inhabitant
+1796,alimento (m),"food, nourishment"
+1797,beber (v),to drink
+1798,silêncio (m),silence
+1799,insistir (v),to insist
+1800,japonês,Japanese
+1801,cobrar (v),"to collect money, to charge"
+1802,computador (m),computer
+1803,invadir (v),to invade
+1804,convencer(v),to convince
+1805,móvel,piece of furniture
+1806,equilíbrio (m),"balance, equilibrium"
+1807,afectar (v),to affect
+1808,virtude (f),virtue
+1809,revisão (f),revision
+1810,gabinete (m),"office, cabinet"
+1811,democracia (f),democracy
+1812,norma (f),"norm, rule, standard"
+1813,experimentar (v),"to experiment, try out"
+1814,edição (f),edition
+1815,distinguir (v),to distinguish
+1816,falso (adj),false
+1817,proibir (v),to prohibit
+1818,exacto (adj),exact
+1819,estreito,"straight, narrow, strait"
+1820,criticar (v),to criticise
+1821,governar (v),"to govern, rule"
+1822,resistir (v),to resist
+1823,regional (adj),regional
+1824,inspirar (v),to inspire
+1825,curioso (adj),"curious, strange"
+1826,acumular (v),to accumulate
+1827,doméstico,domestic
+1828,socialista,socialist
+1829,símbolo (m),symbol
+1830,deslocar (v),"to move, dislocate"
+1831,poderoso (adj),powerful
+1832,reino (m),kingdom
+1833,medir (v),to measure
+1834,relatório (m),report
+1835,noção (f),notion
+1836,droga (f),drug
+1837,mata (f),"jungle, woods, forest"
+1838,círculo (m),circle
+1839,observação (f),observation
+1840,reclamar (v),to complain
+1841,convite (m),invitation
+1842,definitivo (adj),definitive
+1843,buraco (m),hole
+1844,isolado (adj),isolated
+1845,sal (m),salt
+1846,supremo (adj),supreme
+1847,concreto (adj),concrete
+1848,individual (adj),individual (adj)
+1849,colher (v),"to harvest, gather"
+1850,distante (adj),distant
+1851,estimar (v),"to estimate, esteem"
+1852,acordar (v),to wake up
+1853,raio (m),ray
+1854,suportar (v),"to endure, support, bear"
+1855,honra (f),honour
+1856,ameaça (f),"threat, threatening"
+1857,sindicato (m),"workers' union, syndicate"
+1858,encher (v),to fill
+1859,herói (m),hero
+1860,precisamente (adv),precisely
+1861,especifico (adj),specific
+1862,extremamente (adv),extremely
+1863,aventura (f),adventure
+1864,lógica (f),logic
+1865,parecer (m),"opinion, appearance"
+1866,assistência (f),assistance
+1867,justo (adj),"just, fair"
+1868,montanha (f),mountain
+1869,regresso (m),return
+1870,humanidade (f),humanity
+1871,apresentação (f),presentation
+1872,interessado (adj),interested
+1873,meter (v),"to put into, get involved"
+1874,ai,"oh, ouch, ow"
+1875,universal (adj),universal
+1876,atmosfera (f),atmosphere
+1877,temperatura (f),temperature
+1878,nuvem (f),cloud
+1879,neve (f),snow
+1880,tempestade (f),storm
+1881,inundação (f),flood
+1882,brisa (f),breeze
+1883,precipitação (f),preciptiation
+1884,nevoeiro (m),thick fog
+1885,relâmpago (m),lightning
+1886,trovoada (f),thunderstorm
+1887,fresco (adj),"fresh, cool"
+1888,húmido,humid
+1889,chover (v),to rain
+1890,inteligência (f),intelligence
+1891,recordar (v),"to recall, remember"
+1892,capítulo (m),chapter
+1893,frequentar (v),to attend
+1894,prosseguir (v),to proceed
+1895,choque (m),shock
+1896,mulato,mulatto
+1897,escrita (f),writing
+1898,adulto,adult
+1899,tender (v),to tend to
+1900,gestão (f),"management, administration"
+1901,rever (v),"to see again, look over, examine"
+1902,serra (f),"mountain range, saw"
+1903,forno (m),oven
+1904,médio (adj),"middle, average"
+1905,instalação (f),installation
+1906,democrático (adj),democratic
+1907,proprietário (m),"owner, proprietor"
+1908,orçamento (m),"budget, financing"
+1909,temer (v),to fear
+1910,debate (m),"debate, discussion"
+1911,implicar (v),"to involve, imply"
+1912,facilitar (v),"to facilitate, ease"
+1913,realização (f),"accomplishment, fulfillment"
+1914,disponível (adj),available
+1915,repousar (v),to rest
+1916,continente (m),continent
+1917,líquido,liquid
+1918,teste (m),"test, exam"
+1919,junta (f),"council, commission"
+1920,talento (m),talent
+1921,dona (f),"Mrs, madam, owner"
+1922,variar (v),to vary
+1923,contemporâneo (adj),contemporary
+1924,secção (f),"department, section"
+1925,escritório (m),office
+1926,barato (adj),"cheap, inexpensive"
+1927,atirar (v),"to shoot, throw"
+1928,relativo (adj),relative (adj)
+1929,pedaço (m),"chunk, piece"
+1930,presidência (f),presidency
+1931,piano (m),piano
+1932,negociar (v),to negotiate
+1933,vago (adj),"vague, vacant"
+1934,tratado (m),treaty
+1935,superfície (f),surface
+1936,derrubar (v),"to overthrow, demolish"
+1937,padrão (m),"standard, pattern"
+1938,operário (m),"worker, labourer, operator"
+1939,fórmula (f),formula
+1940,transportar (v),"to carry, transport"
+1941,esclarecer (v),"to clear up, clarify"
+1942,distribuição (f),distribution
+1943,lento (adj),slow
+1944,concurso (m),contest
+1945,sobreviver (v),to survive
+1946,freguesia (f),"muncipality, clientele, parish"
+1947,féria (f),"vacation, holidays"
+1948,arranjar (v),"to arrange, obtain"
+1949,nervoso (adj),nervous
+1950,surpresa (f),surprise
+1951,introduzir (v),to introduce
+1952,selecção (f),"selection, team of selected players"
+1953,progresso (m),progress
+1954,exigência (f),"demand, requirement"
+1955,opção (f),option
+1956,vasto (adj),"vast, wide"
+1957,promessa (f),promise
+1958,laboratório (m),laboratory
+1959,benefício (m),benefit
+1960,nascimento (m),birth
+1961,básico (adj),basic
+1962,semente (f),seed
+1963,osso (m),bone
+1964,frequência (f),"frequency, rate"
+1965,conquista (f),conquest
+1966,arquitectura (f),architecture
+1967,encaminhar (v),"to direct, put on the right path"
+1968,fiel (adj),faithful
+1969,seguida (adv),"afterwards, then"
+1970,escudo (m),shield
+1971,proceder (v),to proceed
+1972,quadrado,"square, squared"
+1973,condenar (v),to condemn
+1974,património (m),"estate, heritage, patrimony"
+1975,destinado (adj),"meant for, destined"
+1976,visar (v),"to aim at, have in sight, drive at"
+1977,transformação (f),transformation
+1978,interpretação (f),interpretation
+1979,veículo (m),vehicle
+1980,aéreo (adj),"by air, aerial"
+1981,"ontem (adv, n)",yesterday
+1982,conferência (f),conference
+1983,criado (m),servant
+1984,tecnologia (f),technology
+1985,adaptar (v),to adapt
+1986,barra (f),"stripe, bar"
+1987,hotel (m),hotel
+1988,mistura (f),"mixture, mix"
+1989,obrigado (adj),"thank you, obligated"
+1990,teu (adj),"your, yours"
+1991,romper (v),"to tear, rip, begin to"
+1992,comandar (v),to command
+1993,respectivo (adj),respective
+1994,availação (f),assessment
+1995,dólar (m),dollar
+1996,identidade (f),identity
+1997,centena (f),a hundred
+1998,interromper (v),to interrupt
+1999,músico,"musician, musical"
+2000,roubar (v),"to steal, rob"
+2001,paciente (adj),patient
+2002,jurídico (adj),judicial
+2003,adversário (m),"adversary, opponent"
+2004,prejuízo (m),"damage, loss"
+2005,capela (f),chapel
+2006,grego,Greek
+2007,episódio (m),episode
+2008,composição (f),composition
+2009,adiantar (v),"to put forth, move forward"
+2010,ciclo (m),cycle
+2011,exisente (adj),existing
+2012,excesso (m),excess
+2013,teto (m),ceiling
+2014,rosto (m),face
+2015,revolucionário,revolutionary
+2016,denunciar (v),to denounce
+2017,associado,associated
+2018,organismo (m),"organism, organisation"
+2019,rendimento (m),"profit, revenue"
+2020,rumo (m),"course of action, way, path"
+2021,encerrar (v),"to close, end"
+2022,concerto (m),concert
+2023,electrónico (adj),electronic
+2024,mostra (f),"sampling, exhibition, display"
+2025,trecho (m),"excerpt, passage"
+2026,intervir (v),to intervene
+2027,ferir (v),"to wound, hurt"
+2028,agência (f),agency
+2029,latino,relating to Latin America
+2030,placa (f),"plate, plaque, sign"
+2031,mandato (m),mandate
+2032,practicamente (adv),practically
+2033,establecimento (m),establishment
+2034,ignorar (v),to ignore
+2035,brilhante (adj),"bright, brilliant"
+2036,ser (m),being
+2037,capitão,captain
+2038,conselheiro,counselor
+2039,comerciante,"salesperson, business person"
+2040,cientista,scientist
+2041,arquitecto,architect
+2042,pastor,"pastor, shepherd"
+2043,primeiro-ministro,Prime Minister
+2044,piloto,pilot
+2045,patrão,"boss, business owner, propiertor"
+2046,embaixador,ambassador
+2047,enfermeiro (m/f),nurse
+2048,filósofo,philosopher
+2049,saco (m),"bag, sack, pouch"
+2050,departamento (m),department
+2051,amizade (f),friendship
+2052,perfil (m),profile
+2053,assentar (v),"to settle, rest on"
+2054,produtor,"producing, producer"
+2055,retrato (m),"picture, portrait"
+2056,bruto (adj),"rude, gross"
+2057,queimar (v),to burn
+2058,globo (m),globe
+2059,bispo (m),bishop
+2060,mente (f),mind
+2061,parlamentar (v),"to agree, to negotiate, parliamentary, parlamentarian"
+2062,significativo (adj),"significant, meaningful"
+2063,falha (f),"flaw, fault, failure"
+2064,marcha (f),"march, long walk, parade"
+2065,extensão (f),extension
+2066,paulista,from São Paulo
+2067,foto (f),photo
+2068,aplicação (f),application
+2069,conteúdo (m),content
+2070,inúmero (adj),innumerable
+2071,constitucional (adj),constitutional
+2072,escala (f),scale
+2073,negociação (f),negotation
+2074,criador (m),creator
+2075,alegria (f),"joy, happiness"
+2076,depósito (m),"deposit, safe, warehouse"
+2077,instrução (f),"formal schooling, instruction"
+2078,comprido (adj),long
+2079,dançar (v),to dance
+2080,conservar (v),"to keep, conserve"
+2081,tela (f),"screen, painting canvas"
+2082,disputar (v),"to compete, dispute"
+2083,adolescente,"adolescent, teenager"
+2084,restante,"remaining, rest, remainder"
+2085,sólido (adj),solid
+2086,nobre,"noble, nobleman"
+2087,balanço (m),balance
+2088,corrigir (v),to correct
+2089,passageiro (m),passenger
+2090,facilidade (f),ease
+2091,forçar (v),to force
+2092,mecanismo (m),mechanism
+2093,álcool (m),alcohol
+2094,convénio (m),"agreement, accord"
+2095,curva (f),curve
+2096,concentração (f),concentration
+2097,desconhecido (adj),unknown
+2098,asa (f),"wing, wingspan"
+2099,mudo (adj),"silent, mute"
+2100,cama (f),bed
+2101,empresário (m),"entrepeneur, business owner"
+2102,distinto (adj),"distinct, distinctive"
+2103,especialista (m),specialist
+2104,julgamento (m),judgment
+2105,elevar (v),"to raise, elevate"
+2106,nomedamante (adv),"namely, more specifically"
+2107,exibir (v),"to exhibit, display"
+2108,êxito (m),success
+2109,internacional (adj),international
+2110,afirmação (f),affirmation
+2111,fuga (f),"escape, flight (fugitive)"
+2112,reforçar (v),to reinforce
+2113,engenharia (f),engineering
+2114,ah,"ah, oh"
+2115,confusão (f),confusion
+2116,bar (m),bar
+2117,parente,"relative, extended family member"
+2118,recentemente (adv),recently
+2119,primário (adj),"primary, elementary"
+2120,definição (f),definition
+2121,gesto (m),gesture
+2122,liberal,liberal
+2123,licença (f),"license, permission"
+2124,contemplar (v),to contemplate
+2125,funcionamento (m),"operation, functioning"
+2126,correio (m),"mail, post office"
+2127,fechado (adj),closed
+2128,revolta (f),revolt
+2129,cumprimento (m),"compliment, fulfillment"
+2130,banho (m),bath
+2131,depressa (adv),"quickly, fast"
+2132,ocupação (f),occuptation
+2133,reflexão (f),reflection
+2134,percurso (m),"route, path"
+2135,orientar (v),"to direct, guide, orient"
+2136,planeta (m),planet
+2137,rir (v),to laugh
+2138,parceiro (m),"partner, friend"
+2139,homenagem (f),"homage, honour"
+2140,fundação (f),"foundation, founding"
+2141,comprometer (v),"to commit to, negatively compromise"
+2142,cópia (f),copy
+2143,pairar (v),"to hover, hang over"
+2144,secundário (adj),"secondary, supporting"
+2145,sessão (f),session
+2146,actuação (f),"performance, acting"
+2147,consideração (f),consideration
+2148,ensaio (m),"rehearsal, practice"
+2149,projectar (v),"to project, make plans"
+2150,estadual (adj),relating to the state
+2151,mal (m),evil
+2152,conde (m),Count (title)
+2153,proporção (f),proportion
+2154,cantor (m),singer
+2155,oferta (f),"supply, offer"
+2156,antigamente (adv),"used to, anciently"
+2157,debaixo (adv),"under, beneath, below"
+2158,confiar (v),"to trust, confide"
+2159,colaborar (v),to collaborate
+2160,judeu,Jew
+2161,aprovar (v),"to approve, pass a law"
+2162,orientação (f),"orientation, guidance"
+2163,sexual (adj),sexual
+2164,bomba (f),bomb
+2165,constar (v),"to consist of, appear in, be part of"
+2166,derrota (f),defeat
+2167,relógio (m),"watch, clock"
+2168,universitário (adj),relating to the university
+2169,coronel (m),Colonel
+2170,cálculo (m),"calculation, calculus"
+2171,apreciar (v),to appreciate
+2172,coragem (f),courage
+2173,sentença (f),sentence
+2174,dom (m),"gift, honorific title"
+2175,abordar (v),"to deal with, approach"
+2176,terrível (adj),terrible
+2177,contínuo (adj),continuous
+2178,exploração (f),exploration
+2179,febre (f),fever
+2180,competência (f),competence
+2181,tese (f),thesis
+2182,consumo (m),"use, consumption"
+2183,invasão (f),invasion
+2184,mineiro,"mining, miner"
+2185,propriamente (adv),"exactly, properly"
+2186,lago (m),lake
+2187,despertar (v),to awaken
+2188,expansão (f),"expansion, expanse"
+2189,demasiado (adj/adv),too much
+2190,novela (f),soap opera
+2191,civilização (f),civilization
+2192,arrancar (v),to tear away or out of
+2193,facilmente (adv),easily
+2194,desistir (v),to give up
+2195,gasto (m),expenditure
+2196,culto (m),"worship, cult"
+2197,confundir (v),"to confuse, confound"
+2198,sensível (adj),"sensitive, sensible"
+2199,trigo (m),wheat
+2200,carecer (v),"to need, lack, do without"
+2201,retornar (v),to return to
+2202,quilo (m),kilogram
+2203,lavar (v),"to wash, clean"
+2204,obedecer (v),to obey
+2205,liga (f),"league, union, connection"
+2206,pacto (m),"pact, agreement"
+2207,particularmente (adv),particularly
+2208,novidade (f),"news (gossip), thing"
+2209,crescente (adj),"growing, increasing"
+2210,favorável (adj),"favourable, in favour"
+2211,suspenso (adj),suspended
+2212,domingo (m),Sunday
+2213,verso (m),verse
+2214,fabricar (v),to manufacture
+2215,mecânico,"mechanic, mechanical"
+2216,reconhecimento (m),recognition
+2217,prolongar (v),"to go on, prolong"
+2218,redução (f),reduction
+2219,adminstrador (m),"administrator, manager"
+2220,leste,East
+2221,perfeitamente (adv),perfectly
+2222,compreensão (f),"understanding, comprehension"
+2223,glória (f),glory
+2224,instante (m),instant
+2225,drama (m),drama
+2226,render (v),"to yield, earn interest"
+2227,segredo (m),secret
+2228,chinês,Chinese
+2229,paralelo (adj),parallel
+2230,soltar (v),"to release, unfasten"
+2231,redondo (adj),round
+2232,pedido (m),"request, requested"
+2233,idêntico (adj),identical
+2234,cultivar (v),to cultivate
+2235,cristão (adj),Christian
+2236,equipe (f),team
+2237,muro (m),wall
+2238,salão (m),"large room, meeting hall"
+2239,visível (adj),visible
+2240,camada (f),"layer, sheet"
+2241,colecção (f),collection
+2242,publicação (f),publication
+2243,romano (adj),Roman
+2244,juízo (m),"judgement, good sense"
+2245,concelho (m),"municipality, county, council"
+2246,satisfação (f),satisfaction
+2247,caracterizar (v),to characterise
+2248,primo (m),cousin
+2249,exclusivamente (adv),exclusively
+2250,miséria (f),"misery, poverty"
+2251,execução (f),execution
+2252,escândalo (m),scandal
+2253,ordenar (v),"to command, order"
+2254,avenida (f),avenue
+2255,esquema (m),scheme
+2256,expresso (adj),expressed
+2257,sensibilidade (f),"sensitivity, sensibility"
+2258,galeria (f),gallery
+2259,âmbito (m),"level, sphere of action or work"
+2260,lançamento (m),"release, launching"
+2261,armar (v),"to arm, assemble, equip"
+2262,estatuto (m),statute
+2263,sequência (f),sequence
+2264,composto (adj),"composed of, made up of"
+2265,mistério (m),mystery
+2266,louco (adj),"mad, crazy"
+2267,significado (m),"meaning, significance"
+2268,pacifico,"Pacific Ocean, Calm"
+2269,absorver (v),to absorb
+2270,evento (m),event
+2271,senador (m),Senator
+2272,estimular (v),to stimulate
+2273,decisivo (adj),decisive
+2274,solidariedade (f),"solidarity, mutual responsibility"
+2275,núcleo (m),"nucleus, core"
+2276,optar (v),to opt
+2277,todavia (adv),"but, still"
+2278,sujeitar (v),to subject
+2279,apurar (v),"to find out, investigate, perfect"
+2280,cartão (m),card
+2281,triste (adj),sad
+2282,legislativo (adj),legislative
+2283,baseado (adj),"based, on the basis of"
+2284,influenciar (v),to influence
+2285,preparado (adj),prepared
+2286,ganho,"earnings, profits, gained"
+2287,combinar (v),to combine
+2288,emitir (v),"to emit, issue, broadcast"
+2289,divulgar (v),"to make known, publicise"
+2290,claramente (adv),clearly
+2291,mexer (v),"to touch, shake, mix, stir"
+2292,senado (m),Senate
+2293,alargar (v),"to enlarge, increase, widen"
+2294,traço (m),"trace, line, signal"
+2295,pau (m),"stick, wood"
+2296,missa (f),religious mass
+2297,consumir (v),to consume
+2298,libertação (f),"freedom, liberation"
+2299,arrastar (v),to drag
+2300,superar (v),"to overcome, surpass, exceed"
+2301,protesto (m),protest
+2302,envolvido (adj),"surrounded, enveloped"
+2303,preferência (f),preference
+2304,travar (v),"to take place, impede, stop"
+2305,eliminar (v),to eliminate
+2306,federação (f),federation
+2307,sagrado (adj),sacred
+2308,"amanhã (n,adv)",tomorrow
+2309,deserto (na),"desert, deserted"
+2310,reparar (v),"to make reparations, fix, notice"
+2311,parlamento (m),parliament
+2312,autêntico (adj),authentic
+2313,fantástico (adj),fantastic
+2314,aliado (na),"ally, allied"
+2315,competir (v),to compete
+2316,regular (adj),regular
+2317,erva (f),herb
+2318,prato (m),plate
+2319,masculino (adj),"masculine, male"
+2320,alcance (m),"range, reach"
+2321,centímetro (m),centimeter
+2322,crónica (f),"newspaper column, narrative"
+2323,condenado (na),condemned (person)
+2324,concorrer (v),to compete (against) apply for
+2325,vigor (m),"in effect, energy"
+2326,arco (m),"bow, arch, arc"
+2327,ficção (f),fiction
+2328,sugestão (f),suggestion
+2329,escravo (m),slave
+2330,agarrar (v),"to grab, seize, lay hold of"
+2331,proporcionar (v),"to provide, offer"
+2332,desempenho (m),performance
+2333,intervalo (m),"interval, intermission"
+2334,fundar (v),to found
+2335,etapa (f),"phase, stage"
+2336,parada (f),"bus stop, break"
+2337,registrar (v),to register
+2338,acusação (f),accusation
+2339,estratégico (adj),strategic
+2340,inteligente (adj),intelligent
+2341,pescoço (m),neck
+2342,moçã (f),"young woman, girl"
+2343,legislação (f),legislation
+2344,desviar (v),"to avert, deviate, take a detour"
+2345,submeter (v),"to subject, submit"
+2346,dramático (adj),dramatic
+2347,desemprego (m),unemployment
+2348,contribuição (f),contribution
+2349,dobrar (v),"to fold, double"
+2350,pronunciar (v),to pronounce
+2351,comparação (f),comparison
+2352,animar (v),"to encourage, to cheer up"
+2353,capitão (m),captain
+2354,conferir (v),"to confer, give the right to"
+2355,ruim (adj),"bad, vile, wicked, rotten"
+2356,aprovação (f),approval
+2357,pasta (f),"folder, suitcase, paste"
+2358,liderança (f),leadership
+2359,estabilidade (f),stability
+2360,campeonato (m),championship
+2361,conservador (na),conservative
+2362,converter (v),to convert
+2363,definido (adj),defined
+2364,absurdo (na),"absurd, absurdity"
+2365,registar (v),to register
+2366,beira (f),"side, edge"
+2367,tragédia (f),tragedy
+2368,manutenção (f),maintenance
+2369,fortaleza (f),"fortress, fort"
+2370,secreto (adj),secret
+2371,aparentemente (adv),apparently
+2372,notável (adj),"notable, noteworthy"
+2373,barreira (f),barrier
+2374,grão (m),grain
+2375,avanço (m),advance
+2376,onze,eleven
+2377,espelho (m),mirror
+2378,juntamente (adv),together
+2379,brincar (v),"to play, joke"
+2380,ouvido (m),ear
+2381,greve (f),strike
+2382,tecer (v),to weave
+2383,conselheiro (m),counselor
+2384,pobreza (f),poverty
+2385,colaboração (f),collaboration
+2386,consumidor (m),consumer
+2387,perseguir (v),"to pursue, persecute"
+2388,nu (adj),"naked, nude"
+2389,selvagem (adj),"wild, savage"
+2390,pesca (f),fishing
+2391,peito (m),"chest, breast"
+2392,consulta (f),consultation
+2393,impacto (m),impact
+2394,emprestar (v),"to lend, loan"
+2395,antecipar (v),"to do earlier than planned, anticipate"
+2396,desmpenhar (v),"to perform, act, fulfill"
+2397,empréstimo (m),loan
+2398,segurar (v),"to hold, secure, make sure"
+2399,vestir (v),"to wear, dress"
+2400,escrito (na),"writings, written"
+2401,rapariga (f),young girl
+2402,indispensável (adj),indispensable
+2403,convocar (v),to call a meeting
+2404,nocturno (adj),"nocturnal, of the night"
+2405,estétic (f),"aesthetics, beauty"
+2406,recomendar (v),to recommend
+2407,norte-americano,North American
+2408,jantar (v),to eat dinner
+2409,redacção (f),"writing, editorial staff"
+2410,pano (m),cloth
+2411,reflexo (m),"relection, reflex"
+2412,romântico (adj),romantic
+2413,demanda (f),demand
+2414,acerca (adv),"about, near"
+2415,impulso (m),"impulse, impetus"
+2416,cerimónia (f),ceremony
+2417,entendimento (m),understanding
+2418,saltar (v),"to jump, leap"
+2419,demitir (v),"to resign, quit"
+2420,excessivo (adj),excessive
+2421,componente (m),"component, part"
+2422,fecilidade (f),"joy, happiness"
+2423,remédio (m),"medicine, remedy"
+2424,mancha (f),"spot, stain"
+2425,nova (f),news
+2426,preparação (f),preparation
+2427,delegado (na),"delegate, delegated"
+2428,imaginação (f),imagination
+2429,ferido (na),"wound, wounded"
+2430,actriz (f),actress
+2431,tensão (f),"anxiety, tension"
+2432,surpreender (v),to surprise
+2433,conceber (v),to conceive
+2434,parceria (f),partnership
+2435,acelerar (v),"to accelerate, speed up"
+2436,concessão (f),"concession, favour, right"
+2437,radical (na),radical
+2438,ampliar (v),"to increase, amplify, enlarge"
+2439,reservar (v),to reserve
+2440,ofício (m),"occupation, official letter"
+2441,templo (m),temple
+2442,ligeiro (adj),"light, swift, quick, agile"
+2443,residir (v),"to live in, reside"
+2444,potencial (na),potential
+2445,adiante (adv),"further along, farther ahead"
+2446,meta (f),goal
+2447,chama (f),flame
+2448,disputa (f),dispute
+2449,prestígio (m),prestige
+2450,passeio (m),"walk, stroll"
+2451,eixo (m),"dividing line, axle, axis"
+2452,bico (m),beak
+2453,utilização (f),"use, utilisation"
+2454,herança (f),"heritage, inheritance"
+2455,contexto (m),context
+2456,exportação (f),exportation
+2457,vela (f),"candle, sail, spark plug"
+2458,sessenta,sixty
+2459,especializado (adj),specialised
+2460,situar (v),to situate
+2461,preencher (v),to fill out
+2462,pólo (m),pole
+2463,argentino (na),Argentine
+2464,rejeitar (v),to reject
+2465,provisório (adj),"temporary, provisionary"
+2466,devolver (v),to return (something)
+2467,orquestra (f),orchestra
+2468,corrupção (f),corruption
+2469,gordo (adj),"fat, thick"
+2470,acentuar (v),"to intensify, accentuate"
+2471,explosão (f),explosion
+2472,terço (na),"third, a third"
+2473,efectivamente (adv),"in fact, effectively"
+2474,incêndio (m),fire
+2475,classificar (v),to classify
+2476,mercadoria (f),merchandise
+2477,procedimento (m),"procedure, process"
+2478,relacionado (adj),related
+2479,ocidental (adj),Western
+2480,apertar (v),"to shake a hand, press, tighten, tie"
+2481,queixa (f),complaint
+2482,tranquilo (adj),"calm, serene, tranquil"
+2483,convicção (f),conviction
+2484,habitual (adj),"familiar, customary"
+2485,previsto (adj),foreseen
+2486,levantamento (m),"the act of raising, uprising"
+2487,trânsito (m),traffic
+2488,vencedor (m),winner
+2489,comerciante (m),"business person, salesperson"
+2490,rigor (m),"rigor, worst of"
+2491,correcção (f),correction
+2492,sonhar (v),to dream
+2493,redor (adv),all around
+2494,prioridade (f),priority
+2495,atento (adj),"alert, attentive"
+2496,chorar (v),to cry
+2497,humor (m),"humour, mood"
+2498,localizar (v),"to find, pin point the location"
+2499,divulgação (f),"publication, spread, reporting"
+2500,botar (v),"to put, place"
+2501,farinha (f),flour
+2502,sapato (m),shoe
+2503,oriental (adj),"Eastern, oriental"
+2504,pensão (f),pension
+2505,mágico (na),"magician, magical"
+2506,meado (adj),"middle (time), half-way"
+2507,coroa (f),crown
+2508,infelizmente (adv),"unfortunately, sadly"
+2509,erguer (v),"to erect, raise up, support"
+2510,bocado (m),"piece, portion, mouthful"
+2511,falhar (v),to fail
+2512,consistir (v),to consist of
+2513,avisar (v),"to warn, advise, inform"
+2514,zero,zero
+2515,adorar (v),"to worship, adore"
+2516,transferência (f),transfer
+2517,curioisdade (f),curiosity
+2518,contrariar (v),"to contradict, disagree"
+2519,propaganda (f),"propaganda, advertisement"
+2520,abranger (v),"to span, encompass"
+2521,investigar (v),to investigate
+2522,cruzado (adj),crossed
+2523,anjo (m),angel
+2524,cobertura (f),covering
+2525,oceano (m),ocean
+2526,atracção (f),attraction
+2527,habitação (f),"home, dwelling place, habitat"
+2528,psicológico (adj),psychological
+2529,passe (m),"assist, pass"
+2530,consicente (adj),"conscious, aware"
+2531,postura (f),"position, posture, attitude"
+2532,pó (m),"powder, dust"
+2533,relacionamento (m),relationship
+2534,substância (f),substance
+2535,cientista (m),scientist
+2536,jornalismo (m),journalism
+2537,devido (adj),"due to, owing to"
+2538,resumir (v),to summarise
+2539,nomeado (na),"nominee, nominated"
+2540,previsão (f),"forecast, prediction"
+2541,espiritual (adj),spiritual
+2542,sonoro (adj),pertaining to sound
+2543,recuar (v),"to retreat, draw back"
+2544,assinado (adj),signed
+2545,requerer (v),to require
+2546,pregar (v),"to preach, nail"
+2547,defeito (m),"shortcoming, defect"
+2548,sofrimento (m),"suffering, pain"
+2549,determinação (f),determination
+2550,efectivo (na),"effective, strength, assets"
+2551,global (adj),global
+2552,marco (m),"landmark, boundary"
+2553,financiamento (m),financing
+2554,típico (adj),"typical, characteristic"
+2555,solicitar (v),to solicit
+2556,académico (na),academic
+2557,compositor (m),composer
+2558,frequente (adj),"common, frequent"
+2559,residência (f),residence
+2560,matriz (f),mould
+2561,oriente (na),"East, orient"
+2562,colorido (adj),"coloured, colourful"
+2563,arquivo (m),archive
+2564,rocha (f),large rock
+2565,indicação (f),indication
+2566,escutar (v),to listen
+2567,agradar (v),to please
+2568,associar (v),to associate
+2569,continuidade (f),continuity
+2570,liderar (v),to lead
+2571,obstáculo (m),obstacle
+2572,autorizar (v),to authorise
+2573,destruição (f),destruction
+2574,britânico (na),British
+2575,correspondente (na),"corresponding, correspondent"
+2576,matemática (f),mathematics
+2577,encarregar (v),"to be put in charge of, entrust"
+2578,enganar (v),"to trick, deceive"
+2579,desfazer (v),to undo
+2580,suspender (v),to suspend
+2581,aguardar (v),to await
+2582,dirigente (na),"leader, director, direction"
+2583,rodear (v),to surround
+2584,palmeira (f),palm tree
+2585,macho (na),"male, masculine"
+2586,beneficiar (v),to benefit
+2587,privilégio (m),privilige
+2588,inteiramente (adv),"entirely, wholly"
+2589,destinar (v),to be geared to earmarked for
+2590,lidar (v),"to deal with, treat"
+2591,desconhecer (v),"to not know, ignore"
+2592,basear (v),to base
+2593,evoluir (v),to evolve
+2594,íntimo (na),"intimate, close friend"
+2595,comboio (m),train
+2596,de repente (adv),suddenly
+2597,marcado (adj),"set, marked"
+2598,rock (m),rock music
+2599,criminoso (na),criminal
+2600,candidatura (f),candidacy
+2601,lixo (m),"trash, waste, rubbish"
+2602,cozinha (f),kitchen
+2603,agrário (adj),agrarian
+2604,consultar (v),"to look up, consult"
+2605,bebida (f),drink
+2606,partidário (na),"party member, relating to a political party"
+2607,festival (m),festival
+2608,celebrar (v),to celebrate
+2609,judiciário (na),"judicial, judiciary"
+2610,arquitecto (m),architect
+2611,exclusivo (adj),exclusive
+2612,numeroso (adj),numerous
+2613,cruzar (v),to cross
+2614,designar (v),to designate
+2615,espectador (m),spectator
+2616,recuperação (f),"recovery, recuperation"
+2617,ilusão (f),illusion
+2618,denúncia (f),"accusation, denunciation"
+2619,destaque (m),"prominence, distinction"
+2620,campeão (m),champion
+2621,confessar (v),to confess
+2622,projecção (f),projection
+2623,integração (f),integration
+2624,amiga (f),female friend
+2625,madrugada (f),early morning
+2626,restaurante (m),restaurant
+2627,descartar (v),"to disagree, deny, get rid of"
+2628,captar (v),"to attract, capture"
+2629,sacrifício (m),sacrifice
+2630,ditadura (f),dictatorship
+2631,fila (f),"line, row, series"
+2632,largar (v),"to release, get rid of"
+2633,situado (adj),"located, situated"
+2634,imperador (m),emperor
+2635,reproduzir (v),to reproduce
+2636,presidir (v),to preside
+2637,receio (m),"fear, apprehension"
+2638,poético (adj),poetic
+2639,servidor (m),"servant, server"
+2640,primeiro-ministro (m),Prime Minister
+2641,almoço (m),lunch
+2642,piloto (m),pilot
+2643,tesouro (m),"treasury, treasure"
+2644,contraste (m),contrast
+2645,assinatura (f),"signature, subscription"
+2646,álbum (m),album
+2647,válido (adj),valid
+2648,apagar (v),"to turn off, erase"
+2649,chá (m),tea
+2650,relatar (v),"to narrate, relate"
+2651,agravar (v),"to worsen, aggravate"
+2652,prefeito (m),Mayor (BP)
+2653,pormenor (m),detail
+2654,esgotar (v),"to exhaust (supplies), deplete"
+2655,derivar (v),to derive
+2656,correspondência (f),"mail, correspondence"
+2657,viver (v),to live
+2658,disparar (v),to fire (weapon)
+2659,autorização (f),authorisation
+2660,treinar (v),to train
+2661,oeste (m),West
+2662,lateral,"outfielder, sideline, lateral"
+2663,porte (m),"size, price, fare"
+2664,obrigatório (adj),"mandatory, obligatory"
+2665,vinda (f),"arrival, coming"
+2666,profundamente (adv),"profoundly, deeply"
+2667,classificação (f),classification
+2668,chapéu (m),hat
+2669,manifesto (f),manifesto
+2670,são (adj),"sound, safe"
+2671,firme (adj),firm
+2672,cruziero (m),cruise
+2673,embaixador (m),ambassador
+2674,algodão (m),cotton
+2675,censura (f),censorship
+2676,guia,guide
+2677,oficina (f),"shop, workshop"
+2678,sucessivo (adj),successive
+2679,cheiro (m),"smell, odour"
+2680,plantar (v),to plant
+2681,seminário (m),"seminary, seminar"
+2682,finanças (f),finance
+2683,convenção (f),convention
+2684,harmonia (f),harmony
+2685,anual (adj),"annual, yearly"
+2686,sobrevivência (f),survival
+2687,girar (v),"to spin, turn, rotate"
+2688,violar (v),"to violate, to rape"
+2689,tradução (f),translation
+2690,carteira (f),wallet
+2691,habitar (v),to inahbit
+2692,adaptação (f),adaptation
+2693,exprimir (v),to express
+2694,miúdo,"scrawny, small, child"
+2695,gasolina (f),"petrol, gasoline"
+2696,litoral (m),"coast, coastal"
+2697,acertar (v),"to be right on, hit the mark"
+2698,bancário (m),banker
+2699,rodar (v),"to spin, turn around, roll"
+2700,carnaval (m),"carnival, mardi gras"
+2701,vergonha (f),shame
+2702,triunfo (m),"victory, triumph"
+2703,aderir (v),"to adhere, join"
+2704,estímulo (m),"stimulus, stimulant"
+2705,preservar (v),to preserve
+2706,turismo (m),tourism
+2707,tribo (f),tribe
+2708,admirar (v),to admire
+2709,inicialmente (adv),"at first, initially"
+2710,publicidade (f),"advertising, publicity"
+2711,frequentemente (adv),frequently
+2712,indicador,"indicator, indicating"
+2713,preocupado (adj),"worried, preoccupied"
+2714,prata (f),silver
+2715,eterno (adj),eternal
+2716,variação (f),"fluctuation, variation"
+2717,profundidade (f),depth
+2718,delicado (adj),delicate
+2719,enfermeiro (nm),nurse
+2720,definitivamente (adv),definitively
+2721,calar (v),"to be or keep quiet, shut up"
+2722,circulação (f),circulation
+2723,célula (f),cell
+2724,providência (f),"providence, welfare"
+2725,sexto (adj),sixth
+2726,transmissão (f),transmission
+2727,maravilhoso (adj),"marvelous, wonderful"
+2728,presidencial (adj),presidential
+2729,legítimo (adj),legitimate
+2730,escolar (adj),relating to school
+2731,colónia (f),colony
+2732,melhoria (f),"improvement, benefit"
+2733,eficaz (adj),effective
+2734,bilhão (num),billion
+2735,sabor (m),"taste, flavour"
+2736,movimentar (v),to move
+2737,cego (adj),blind
+2738,reportagem (f),news report
+2739,batata (f),potato
+2740,primavera (f),Spring
+2741,índice (m),"index, rate"
+2742,revelação (f),"revelation, development"
+2743,amante,"lover, mistress"
+2744,pátria (f),"homeland, native country"
+2745,tabela (f),"table, chart"
+2746,demissão (f),"dismissal, resignation"
+2747,rebelde (adj),"rebel, rebellious"
+2748,gráfico,"graph, graphic"
+2749,aeroporto (m),airport
+2750,franco (adj),"honest, frank"
+2751,improvisar (v),to improvise
+2752,excluir (v),to exclude
+2753,manual,manual
+2754,prestação (f),installment
+2755,aproximação (f),"act of getting closer, approximation"
+2756,ombro (m),shoulder
+2757,aguentar (v),"to bear, withstand"
+2758,provável (adj),probable
+2759,químico,"chemical, chemist"
+2760,terror (m),terror
+2761,fumo (m),smoke
+2762,efectuar (v),"to put into action, take place, perform"
+2763,cansado (adj),tired
+2764,traçar (v),"to set goals, plan, trace"
+2765,assalto (m),assault
+2766,feijão (m),bean
+2767,abalar (v),"to shake, rock back and forth"
+2768,monetário (adj),monetary
+2769,prático (adj),practical
+2770,agradável (adj),"pleasant, pleasing"
+2771,estágio (m),"stage, internship"
+2772,celular,cellular (phone)
+2773,retorno (m),return
+2774,favorecer (v),to favour
+2775,divino (adj),divine
+2776,falecer (v),"to pass away, die"
+2777,guiar (v),"to guide, lead"
+2778,sobrar (v),"to remain, be left"
+2779,major (m),major (Military rank)
+2780,oração (f),"prayer, grammar clause"
+2781,alegar (v),to allege
+2782,taça (f),glass
+2783,motorista (m),driver
+2784,restrição (f),restriction
+2785,árabe,"Arab, Arabic"
+2786,modificação (f),"modification, change"
+2787,porquê (adv),"why, for what reason"
+2788,inevitável (adj),"inevitable, unavoidable"
+2789,orgulho (m),pride
+2790,financiar (v),"to fund, finance"
+2791,adesão (f),"admission, enlistment"
+2792,esquerdo (adj),left (direction)
+2793,arriscar (v),to risk
+2794,reduzido (adj),"reduced, small"
+2795,evidentemente (adv),evidently
+2796,audiência (f),"hearing, audience"
+2797,editora (f),publishing house
+2798,cooperação (f),cooperation
+2799,lar (m),home
+2800,partilhar (v),"to share, divide among"
+2801,enterrar (v),to bury
+2802,guerreiro (m),warrior
+2803,inspiração (f),inspiration
+2804,filósofo (m),philosopher
+2805,forçado (adj),"obligated, forced"
+2806,resíduo (m),"remains, residue, residual"
+2807,temporada (f),"season, period"
+2808,expulsar (v),to expel
+2809,empurrar (v),to push
+2810,mergulhar (v),"to submerge, dive"
+2811,sono (m),sleep
+2812,ópera (f),opera
+2813,entrega (f),delivery
+2814,apelo (m),appeal
+2815,magistrado (m),magistrate
+2816,bota (f),boot
+2817,aparência (f),appearance
+2818,suporte (m),support
+2819,transferir (v),to transfer
+2820,republicano (m),republican
+2821,cavaleiro (m),"rider, horseman, knight"
+2822,quebra (f),"decrease, break, fracture"
+2823,atendimento (m),"care, service"
+2824,parcela (f),"portion, parcel, segment"
+2825,constatar (v),"to notice, realise"
+2826,gelo (m),ice
+2827,orelha (f),ear
+2828,rígido (adj),"rigid, strict"
+2829,dupla (f),"pair, set of two"
+2830,marítimo (adj),maritime
+2831,digital (adj),digital
+2832,inflação (f),inflation
+2833,aconselhar (v),"to counsel, advise"
+2834,limpeza (f),"cleaning, cleanliness"
+2835,dependência (f),dependency
+2836,ética (f),ethics
+2837,grandeza (f),"greatness, amplitude"
+2838,intensidade (f),intensity
+2839,descansar (v),to rest
+2840,incidente (m),incident
+2841,solar,"solar, manor house"
+2842,trem (m),train (Brazil)
+2843,renovar (v),to renew
+2844,assassinato (m),"murder, assasination"
+2845,colonial (adj),colonial
+2846,estructural (adj),structural
+2847,separação (f),separation
+2848,incomodar (v),"to inconvenience, bother"
+2849,decreto (m),decree
+2850,planeamento (m),"planning, scheduling"
+2851,tonelada (f),ton
+2852,essência (f),essence
+2853,holandês,Dutch
+2854,lição (f),lesson
+2855,relacionar (v),"to relate, equate"
+2856,infinito (na),"infinite, infinity"
+2857,mosteiro (m),monastery
+2858,voluntáiro (m),"voluntary, volunteer"
+2859,ângulo (m),angle
+2860,intensivo (adj),intensive
+2861,gritar (v),"to yell, shout"
+2862,auxílio (m),"help, aid, service"
+2863,debater (v),"to debate, discuss"
+2864,ribeira (f),"stream, riverbank"
+2865,sobrinho (m),nephew
+2866,gigante (na),giant
+2867,esporte (m),sport (Brazil)
+2868,gravidade (f),"severity, gravity"
+2869,laranja (f),orange
+2870,saudade (f),"longing, nostalgia"
+2871,monumento (m),monument
+2872,senso (m),sense
+2873,lindo (adj),beautiful
+2874,apartamento (m),apartment
+2875,incorporar (v),to incorporate
+2876,diabo (m),devil
+2877,luxo (m),luxury
+2878,indígena (na),indigenous (person)
+2879,distinção (f),distinction
+2880,somar (v),"to add up, sum up"
+2881,visual (adj),visual
+2882,produtivo (adj),productive
+2883,duzentos,two hundred
+2884,comédia (f),comedy
+2885,inédito (adj),unpublished
+2886,sertão (m),arid and remote interior region
+2887,fluxo (m),"flux, flow"
+2888,traseiro (na),"rear, bottom"
+2889,véspera (f),"eve, night before"
+2890,prefeitura (f),municipal government (Brazil)
+2891,planaito (m),plateau
+2892,anel (m),ring
+2893,inferno (m),"hell, inferno"
+2894,herdeiro (m),heir
+2895,ferramenta (f),tool
+2896,aquisição (f),acquisition
+2897,anúncio (m),announcement
+2898,fantasia (f),fantasy
+2899,localizado (adj),located
+2900,namorado (m),boyfriend/girlfriend
+2901,grito (m),"shout, scream, yell"
+2902,queixar (v),to complain
+2903,fundador (na),"founder, founding"
+2904,firmar (v),"to sign, settle, fix"
+2905,precioso (adj),precious
+2906,briga (f),"fight, quarrel"
+2907,inquérito (m),"survey, inquiry"
+2908,horta (f),vegetable garden
+2909,mutliplicar (v),to multiply
+2910,insecto (m),insect
+2911,inaugurar (v),"to inaugurate, start"
+2912,ambiental (adj),environmental
+2913,patente (na),"obvious, patent, rank"
+2914,viúva (f),widow
+2915,editor (m),editor
+2916,dignidade (f),"dignity, worthiness"
+2917,elaborar (v),"to create, elaborate"
+2918,lance (m),"glance, throw, slap"
+2919,manobra (f),manoeuvre
+2920,tronco (m),trunk
+2921,apostar (v),"to wager, bet"
+2922,praga (f),plague
+2923,escada (f),"stair, staircase"
+2924,sucessão (f),"series, succession"
+2925,fortuna (f),fortune
+2926,fotógrafo (m),photographer
+2927,segmento (m),segment
+2928,singular (adj),singular
+2929,balança (f),scales
+2930,modalidade (f),"way, form"
+2931,cigarro (m),cigarette (m)
+2932,garoto (m),young boy
+2933,arranjo (m),arrangement
+2934,promoção (f),promotion
+2935,garrafa (f),bottle
+2936,identificação (f),identification
+2937,bordo (m),aboard
+2938,calças (f),trousers
+2939,simultaneamente (adv),simultaneously
+2940,circular (na),"circular, shuttle"
+2941,estátua (f),statue
+2942,proximidade (f),"nearness, proximity"
+2943,chover (v),to rain
+2944,elaborado (adj),"planned, created, mapped out"
+2945,desvio (m),"detour, redirection"
+2946,salientar (v),"to highlight, point out"
+2947,formular (v),to formulate
+2948,herdar (v),to inherit
+2949,dominante (adj),dominant
+2950,carioca (na),from Rio de Janiero (Brazil)
+2951,passear (v),to go for a walk or stroll
+2952,tanque (m),tank
+2953,autónomo (adj),"autonomous, self-employed"
+2954,comunitário (adj),of the community
+2955,competente (adj),competent
+2956,horror (m),"horror, fear"
+2957,alheio (adj),"belonging to somone else, alien"
+2958,acolher (v),"to welcome, shelter"
+2959,duque (m),Duke
+2960,entusiasmo (m),enthusiasm
+2961,foco (m),"focus, epicentre"
+2962,cercar (v),to surround
+2963,evidência (f),evidence
+2964,variedade (f),variety
+2965,rotina (f),routine
+2966,militante (na),"party member, militant"
+2967,subsídio (m),subsidy
+2968,ambição (f),ambition
+2969,processar (v),"to process, sue"
+2970,pacote (m),"package, packet, bundle"
+2971,músculo (m),muscle
+2972,assistente (nc),assistant
+2973,lama (f),mud
+2974,primitivo (adj),primitive
+2975,fêmea (f),female
+2976,razoável (adj),reasonable
+2977,pata (f),"hoof, paw, foot"
+2978,raramente (adv),"seldom, rarely"
+2979,vocação (f),vocatiojn
+2980,coberto (adj),covered
+2981,veia (f),vein
+2982,ladrão (f),thief
+2983,pavilhão (m),pavilion
+2984,chance (f),chance (Brazil)
+2985,usuário (m),"user, consumer (Brazil)"
+2986,camponês (na),"peasant, fieldworker, rustic"
+2987,fundamento (m),"basis, foundation"
+2988,gozar (v),"to enjoy, take pleasure"
+2989,protestar (v),to protest
+2990,topo (m),top
+2991,essencialmente (adv),essentially
+2992,argumentar (v),to argue
+2993,estádio (m),"stadium, stage"
+2994,cerveja (f),beer
+2995,cana (f),sugar cane
+2996,soviético (adj),Soviet
+2997,rigoroso (adj),rigorous
+2998,cinza (f),ashes (Portugal)
+2999,copo (m),"glass, cup"
+3000,prestensão (f),"pretense, demand"
+3001,rota (f),route
+3002,dependente (adj),dependent
+3003,agricultor (m),farmer
+3004,morador (m),"resident, inhabitant"
+3005,mentira (f),lie
+3006,ocidente (m),west
+3007,anteriormente (adv),previously
+3008,vulgar (adj),"vulgar, common, average"
+3009,articulação (f),"joint, articulation"
+3010,jornada (f),"workday, journey, round (sports)"
+3011,relato (m),"account, report"
+3012,penetrar (v),to penetrate
+3013,calma (f),"peace, calm"
+3014,frango (m),"cooked chicken, young chicken"
+3015,concretizar (v),"to come to pass, bring about"
+3016,riso (m),laughter
+3017,administrar (v),"to manage, administer"
+3018,camisa (f),shirt
+3019,multidão (f),"masses, multitude"
+3020,judicial (adj),judicial
+3021,rosa (na),"rose, pink"
+3022,compensação (f),compensation
+3023,filosófico (adj),philisophical
+3024,nariz (m),nose
+3025,dinâmica (f),"change, dynamics"
+3026,palestra (f),"lecture, discussion"
+3027,milagre (m),miracle
+3028,joelho (m),knee
+3029,informática (f),computer science
+3030,crença (f),belief
+3031,conviver (v),"to spend time with, live with"
+3032,amostra (f),"sample, specimen"
+3033,borracha (f),rubber
+3034,variado (adj),varied
+3035,finalizar (v),"to conclude, wrap up"
+3036,reter (v),to retain
+3037,roteiro (m),"script, itinerary, route"
+3038,valorizar (v),to value
+3039,intermédio (na),"intermediary, intermediate"
+3040,ritual (m),ritual
+3041,planejar (v),to plan (Brazil)
+3042,pecado (m),sin
+3043,satisfeito (adj),satisfied
+3044,divertir (v),"to have fun, entertain"
+3045,setenta,seventy
+3046,geográfico (adj),geographic
+3047,brilho (m),"brightness, shine"
+3048,oh,oh!
+3049,suspeita (f),"suspicion, distrust"
+3050,dourado (adj),"golden, gilded"
+3051,remoto (adj),remote
+3052,tecnológico (adj),technological
+3053,inserir (v),"to insert, include"
+3054,governamental (adj),governmental
+3055,introdução (f),introduction
+3056,poço (m),water well
+3057,equivalente (na),equivalent
+3058,dever (m),duty
+3059,empreendimento (m),"undertaking, venture"
+3060,transacção (f),transaction
+3061,combinação (f),combination
+3062,avançado (adj),advanced
+3063,prisoneiro (m),prisoner
+3064,registo (m),"record, ledger (Portugal)"
+3065,clínica (f),clinic
+3066,protocolo (m),protocol
+3067,reforço (m),reinforcement
+3068,artificial (adj),artificial
+3069,conduta (f),"conduct, behaviour"
+3070,rebanho (m),"flock, herd"
+3071,condutor (m),"driver, director"
+3072,atleta (m),athlete
+3073,emissão (f),emission
+3074,simpatia (f),"sympathy, friendliness"
+3075,mito (m),myth
+3076,circular (v),"to circulate, circle"
+3077,igualdade (f),"equality, parity"
+3078,gravação (f),recording
+3079,mero (adj),mere
+3080,fortemente (adv),strongly
+3081,emenda (f),amendment (Brazil)
+3082,convencional (adj),conventional
+3083,esfera (f),"sphere, area of influence"
+3084,recto (adj),straight
+3085,brincadeira (f),"joke, game, play"
+3086,programação (f),programming
+3087,extrair (v),to extract
+3088,paço (m),"palace, court, official building"
+3089,convir (v),"to be right, just, be fit"
+3090,câmbio (m),exchange (rate)
+3091,doutrina (f),doctrine
+3092,motivar (v),to motivate
+3093,júnior (adj),junior
+3094,prévio (adj),"preliminary, previous"
+3095,incentivo (m),incentive
+3096,importação (f),importing
+3097,dano (m),damage
+3098,habilidade (f),"skill, ability"
+3099,comprovar (v),"to substantiate, prove"
+3100,bairro (m),neighbourhood
+3101,sumo (na),"extreme, juice"
+3102,extinto (adj),"extinct, extinguished"
+3103,óbvio (adj),obvious
+3104,modesto (adj),modest
+3105,isolar (v),to isolate
+3106,originar (v),to originate
+3107,vício (m),"addiction, vice"
+3108,laço (m),"tie, bond, bow"
+3109,lamentar (v),"to be mourn, to be sorry"
+3110,ruído (m),loud and unpleasant noise
+3111,combustível (na),"fuel, combustible"
+3112,necessariamente (adv),necessarily
+3113,trato (m),"dealing, tract"
+3114,automático (adj),automatic
+3115,precisão (f),precision
+3116,porção (f),"part, portion, section"
+3117,titular (na),"title holder, cabinet member"
+3118,vídeo (m),video
+3119,ausente (adj),absent
+3120,mato (m),"thicket, brush, weeds"
+3121,articular (v),to articulate
+3122,morro (m),hill
+3123,altamente (adv),highly
+3124,depoimento (m),"testimony, affidavit"
+3125,estrear (v),"to premier, inaugurate"
+3126,casca (f),"peel, skin, bark"
+3127,frei (m),friar
+3128,salgado (adj),relating to salt
+3129,nervo (m),nerve
+3130,toque (m),touch
+3131,vertente (f),"slope, downgrade, incline"
+3132,fumar (v),to smoke
+3133,duplo (adj),"dual, double"
+3134,convento (m),convent
+3135,teórico (na),"theoretical, theorist"
+3136,delgado (adj),"thin, delicate, fine"
+3137,invenção (f),invention
+3138,historiador (m),historian
+3139,nomear (v),"to appoint, name"
+3140,loucura (f),insanity
+3141,expressar (v),to express
+3142,turma (f),"class, group, team"
+3143,assustar (v),"to frighten, scare"
+3144,urgência (f),urgency
+3145,cheque (m),cheque
+3146,impresso (adj),printed
+3147,duração (f),duration
+3148,fantasma (m),ghost
+3149,pequenino (adj),little (familial) very small
+3150,pessoalmente (adv),personally
+3151,colheita (f),harvest
+3152,guitarra (f),guitar
+3153,aperceber (v),"to realise, perceive (Portugal)"
+3154,ruina (f),ruin
+3155,tortura (f),torture
+3156,medalha (f),medal
+3157,abandono (m),abandonment
+3158,suspensão (f),suspension
+3159,vírus (m),virus
+3160,ideológico (adj),ideological
+3161,utilidade (f),"usefulness, use"
+3162,eficiente (adj),efficient
+3163,ressaltar (v),"to emphasise, point out (Brazil)"
+3164,bacia (f),basin
+3165,finalidade (f),"objective, purpose, end"
+3166,abrigar (v),"to shelter, protect"
+3167,simbólico (adj),symbolic
+3168,comité (m),committee
+3169,contratado (adj),contracted (employees)
+3170,paraíso (m),paradise
+3171,punir (v),to punish
+3172,usado (adj),used
+3173,pá (f),"shovel, scoop"
+3174,abater (v),"to come down, cut down"
+3175,subida (f),"rise, ascent"
+3176,bala (f),"shot, bullet, candy (Brazil)"
+3177,questionar (v),to question
+3178,desastre (m),disaster
+3179,verdaderamente (adv),truly
+3180,separado (adj),separated
+3181,agudo (adj),"sharp, acute"
+3182,cemitério (m),cemetery
+3183,telefónico (adj),telephone
+3184,baile (m),"dance, ball"
+3185,desporto (m),sport (Portugal)
+3186,electricidade (f),electricity
+3187,castigo (m),"punishment, curse"
+3188,descrição (f),description
+3189,isolamento (m),isolation
+3190,demostração (f),demonstration
+3191,integrante (na),"integral, member"
+3192,caderno (m),notebook
+3193,luminoso (adj),"bright, luminous"
+3194,nomeação (f),nomination
+3195,coligação (f),"alliance, federation, union"
+3196,comportar (v),to behave
+3197,excepto (prep),except
+3198,armazém (m),storehouse
+3199,caçador (m),hunter
+3200,poupar (v),"to save, spare"
+3201,iluminação (f),"illumination, lighting"
+3202,fracasso (m),failure
+3203,pressa (f),"hurry, urgency"
+3204,vice-presidente (m),Vice-President
+3205,tempestade (f),"storm, tempest"
+3206,compensar (v),to compensate
+3207,sintoma (m),symptom
+3208,discreto (adj),discrete
+3209,agradecer (v),to thank
+3210,recomendação (f),recommendation
+3211,emergência (f),emergency
+3212,tranquilidade (f),"tranquility, peace"
+3213,caçar (v),to hunt
+3214,substituição (f),substitution
+3215,vital (adj),vital
+3216,repórter (nc),reporter
+3217,fornecedor (m),provider
+3218,cauda (f),tail
+3219,posto (m),"station, post"
+3220,ruptura (f),"rupture, break"
+3221,paciência (f),patience
+3222,firma (f),"firm, business"
+3223,abraçar (v),"to hug, embrace"
+3224,planície (f),"plain, prairie"
+3225,comprador (m),buyer
+3226,polémico (na),controversial
+3227,empresarial (adj),related to a company
+3228,manga (f),"sleeve, mango"
+3229,seda (f),silk
+3230,constantemente (adv),constantly
+3231,ajuste (m),"adjustment, agreement"
+3232,posteriormente (adv),"later, afterwards"
+3233,realista (adj),realist
+3234,perseguição (f),persecution
+3235,fusão (f),"merger, fusion"
+3236,digno (adj),worthy
+3237,defrontar (v),"to face, confront"
+3238,abrigo (m),"shelter, refuge, sanctuary"
+3239,residente (na),resident
+3240,sujo (adj),"dirty, soiled"
+3241,inútil (adj),useless
+3242,cabra (mf),goat (f) guy (m)
+3243,complementar (adj),"complementary, additional"
+3244,proveniente (adj),proceeding or resulting from
+3245,solitário (adj),solitary
+3246,muralha (f),city wall
+3247,lenda (f),"legend, story"
+3248,jazz (m),jazz
+3249,medicamento (m),"medication, medicine"
+3250,auto (m),"legal document, theatrical play"
+3251,pulmão (m),lung
+3252,estreia (f),"debut, premiere"
+3253,catedral (f),cathedral
+3254,estável (adj),stable
+3255,bebé (nc),baby
+3256,misto (na),"mix, mixed"
+3257,desencadear (v),"to unleash, cause"
+3258,estatal (adj),relating to the state
+3259,balano (na),from Bahia (Brazil)
+3260,assinalar (v),to point out
+3261,excelência (f),excellence
+3262,abuso (m),abuse
+3263,física (f),physics
+3264,lembrança (f),"memory, souvenir"
+3265,visitante (na),"visitor, visiting"
+3266,maré (f),"tide, flux"
+3267,abastecimento (m),"supply, provision, ration"
+3268,localização (f),location
+3269,iluminar (v),to illuminate
+3270,leito (m),bed (archaic)
+3271,plataforma (f),platform
+3272,arrumar (v),"to organise, arrange"
+3273,independentemente (adv),independently
+3274,pico (m),"peak, highest point, insect bite"
+3275,castanho (adj),brown
+3276,colocação (f),placement
+3277,asiático (na),Asian
+3278,vaga (f),"vacancy, opening"
+3279,mortal (adj),"mortal, fatal, terminal"
+3280,elaboração (f),"preparation, elaboration"
+3281,depor (v),"to depose, put down, set aside"
+3282,preconceito (m),"prejudice, preconceived notion"
+3283,proibido (adj),"prohibited, forbidden"
+3284,prevenção (f),prevention
+3285,vapor (m),"steam, vapour"
+3286,solidão (f),solitude
+3287,possibilitar (v),to make possible
+3288,relevo (m),"relief, relevance"
+3289,criatura (f),creature
+3290,coordenação (f),coordination
+3291,suicídio (m),suicide
+3292,dispotivo (m),"device, gadget"
+3293,cachorro (m),dog
+3294,bando (m),"group, band, flock of birds"
+3295,moinho (m),mill
+3296,assassino (m),"assassin, murderer"
+3297,gravura (f),"painting, picture"
+3298,trabalhista (na),"Labour party member, characteristic of a work"
+3299,inesperado (adj),unexpected
+3300,foz (f),mouth of a river
+3301,autoria (f),authorship
+3302,fiscalização (f),inspection
+3303,raciocínio (m),reasoning
+3304,diplomático (adj),diplomatic
+3305,vaso (m),"vessel, vase"
+3306,piscina (f),pool
+3307,inscrição (f),"enrollment, inscription"
+3308,calendário (m),calendar
+3309,cinzento (adj),grey
+3310,time (m),team
+3311,angústia (f),"anxiety, anguish"
+3312,baixa (f),reduction
+3313,governante (na),"governor, politican, governing"
+3314,expressivo (adj),expressive
+3315,limitação (f),limitation
+3316,barulho (m),noise
+3317,impressionar (v),to impress
+3318,seleccionar (v),to select
+3319,conversação (f),"talk, conversation"
+3320,sé (f),"see, parochial headquarters"
+3321,fibra (f),fibre
+3322,interrogar (v),"to ask (a question), interrogate"
+3323,renunciar (v),"to resign, renounce"
+3324,outrora (adv),"formerly, anciently"
+3325,desculpa (f),excuse
+3326,vegetal (na),"vegetable, relating to vegetables"
+3327,incrivel (adj),incredible
+3328,alternar (v),"to take turns, alternate"
+3329,enriquecer (v),"to make or become rich, enrich"
+3330,diminuição (f),"decrease, diminishing"
+3331,dose (f),dose
+3332,narrativa (f),narrative
+3333,psicologia (f),psychology
+3334,acompanhamento (m),"follow up, accompaniment"
+3335,eficiência (f),efficiency
+3336,atrasado (adj),"late, behind"
+3337,diagnóstico (na),"diagnosis, diagnostic"
+3338,suficientemente (adv),sufficiently
+3339,ódio (m),hatred
+3340,controlo (m),control (Portugal)
+3341,resultante (adj),"resulting from, a result of"
+3342,arder (v),"to burn, sting"
+3343,palha (f),"straw, hay"
+3344,muçulmano (na),Muslim
+3345,piso (m),"floor, level, story"
+3346,andamento (m),progress
+3347,escasso (adj),scarce
+3348,lata (f),"can, tin"
+3349,expandir (v),to expand
+3350,terminal (m),"terminal, outet"
+3351,respirar (v),to breathe
+3352,montante (m),amount
+3353,persistir (v),to persist
+3354,convencido (adj),convinced
+3355,coincidir (v),"to match up, coincide"
+3356,votação (f),"voting, election"
+3357,estômago (m),stomach
+3358,lã (f),wool
+3359,empenhar (v),"to strive, get involved"
+3360,descendente (nc),descendant
+3361,múltiplo (adj),multiple
+3362,renovação (f),"renovation, renewal"
+3363,oficialmente (adv),officially
+3364,transparente (adj),"clear, transparent"
+3365,soma (f),sum
+3366,irregular (adj),irregular
+3367,cinematográfico (adj),cinematographic
+3368,vendedor (m),"seller, vendor"
+3369,gaúcho (m),South American cowboy; from Rio Grande do Sul (Brazil)
+3370,ilustrar (v),to illustrate
+3371,aparente (adj),apparent
+3372,encomenda (f),"order, package"
+3373,feio (adj),ugly
+3374,barroco (adj),baroque
+3375,imaginário (adj),imaginary
+3376,agitar (v),"to disturb, shake up, trouble"
+3377,dificilmente (adv),"hardly, barely"
+3378,restrito (adj),restricted
+3379,queijo (m),cheese
+3380,ala (f),"wing, branch"
+3381,produtividade (f),productivity
+3382,portador (m),carrier
+3383,desafiar (v),to challenge
+3384,adiar (v),"to put off, procrastinate"
+3385,permanência (f),"stay, permanence"
+3386,estúdio (m),studio
+3387,aviso (m),"warning, notice"
+3388,turco (na),Turk
+3389,apaixonado (adj),"in love with, passionate"
+3390,nativo (na),native
+3391,cura (mf),"cure (f), curate (m)"
+3392,cessar (v),"to cease, end"
+3393,rolar (v),to roll
+3394,leilão (m),auction (Brazil)
+3395,marinho (adj),"of the sea, marine"
+3396,azeite (m),olive oil
+3397,inovação (f),innovation
+3398,cobre (m),copper
+3399,cartaz (m),poster
+3400,apelar (v),to apeal (to)
+3401,directoria (f),directors (Brazil)
+3402,posterior (adj),"later, posterior"
+3403,botão (m),button
+3404,atentado (m),criminal attempt
+3405,circo (m),circus
+3406,cimento (m),cement
+3407,interferir (v),to interfere
+3408,milímetro (m),millimetre
+3409,nuclear (adj),nuclear
+3410,expedição (f),expedition
+3411,intermediário (na),"intermediate, intermediary"
+3412,deficit (m),"deficiency, deficit"
+3413,lentamente (adv),slowly
+3414,dúzia (f),dozen
+3415,duvidar (v),to doubt
+3416,enrolar (v),"to roll up, complicate"
+3417,figurar (v),"to represent, look like"
+3418,esquina (f),corner
+3419,bolo (m),cake
+3420,exílio (m),exile
+3421,caminhão (m),freight lorry (Brazil)
+3422,observador (na),"observer, observant"
+3423,contrair (v),to contract
+3424,consolidar (v),to consolidate
+3425,reitor (m),dean
+3426,molde (m),casting mould
+3427,oitenta (num),eighty
+3428,ideologia (f),ideology
+3429,respiração (f),"respiration, breathing"
+3430,desenvolvido (adj),developed
+3431,abstracto (adj),abstract
+3432,amador (na),"amateur, enthusiast, lover"
+3433,semear (v),to sow (agriculture)
+3434,referente (adj),"pertaining to, relating to"
+3435,felizmente (adv),"fortunately, happily"
+3436,referendo (m),referendum (European Portuguese)
+3437,gordura (f),"fat, grease"
+3438,contradição (f),contradiction
+3439,lavoura (f),"farming, agriculture"
+3440,severo (adj),"harsh, severe"
+3441,perdoar (v),to forgive
+3442,fraqueza (f),weakness
+3443,cirurgia (f),surgery
+3444,guerrilheiro (m),guerilla (military)
+3445,esfregar (v),"to rub, scrub"
+3446,eleitor (m),voter
+3447,atribuição (f),"awarding, assignment"
+3448,escultura (f),sculpture
+3449,orgânico (adj),organic
+3450,recepção (f),reception
+3451,basicamente (adv),basically
+3452,privelgiado (adj),privileged
+3453,potência (f),"power, potency"
+3454,mediante (prep),"through, by means of"
+3455,trágico (adj),tragic
+3456,anónimo (adj),anonymous
+3457,dicionário (m),dictionary
+3458,desgraça (f),disgrace
+3459,participante,participant
+3460,treinamento (m),training (Brazil)
+3461,ingressar (v),"to enlist, enter, be admitted"
+3462,bravo (adj),"mad, angry, wild"
+3463,vista (f),"sight, view"
+3464,dificultar (v),to make difficult
+3465,bilhete (m),"note, ticket, pamphlet"
+3466,colaborador,"collaborator, collaborative"
+3467,linho (m),"flax, linen"
+3468,trajectória (f),trajectory
+3469,barba (f),beard
+3470,prestes (adj),"about to, ready to"
+3471,selo (m),"seal, stamp"
+3472,espada (f),sword
+3473,burgês (adj),bourgeois
+3474,hierarquia (f),hierarchy
+3475,representativo (adj),representative
+3476,lágrima (f),tear
+3477,nave (f),"spaceship, vessel"
+3478,cadáver (m),"corpse, cadaver"
+3479,operador (m),operator
+3480,passivo (adj),"passive, lethargic"
+3481,implantar (v),"to initiate, implant"
+3482,raiva (f),"anger, rabies"
+3483,culpado (na),"guilty, guilty party"
+3484,item (m),item (Brazil)
+3485,prevenir (v),to prevent
+3486,formato (m),"format, form"
+3487,metálico (adj),metallic
+3488,envolvimento (m),involvement
+3489,agressivo (adj),aggressive
+3490,extinção (f),extinction
+3491,dezoito (num),eighteen
+3492,engenho (m),"engine, sugar mill"
+3493,despedir (v),"to say goodbye, to fire (job)"
+3494,ocultar (v),"to conceal, hide"
+3495,cerco (m),"siege, blockade, enclosing"
+3496,montagem (f),"assembly, editing"
+3497,tropical (adj),tropical
+3498,extenso (adj),extensive
+3499,misericórdia (f),mercy
+3500,terrestre (adj),"of the earth, earthly"
+3501,portão (m),gate
+3502,poeira (f),dust
+3503,capitalismo (m),capitalism
+3504,multa (f),fine
+3505,explodir (v),to explode
+3506,urgente (adj),urgent
+3507,vosso (adj),your
+3508,aborto (m),abortion
+3509,faca (f),knife
+3510,concha (f),shell
+3511,marginal (na),"delinquent, lawless, marginal"
+3512,relevante (adj),relevant
+3513,couro (m),leather
+3514,aposta (f),bet
+3515,espontâneo (adj),spontaneous
+3516,gratuito (adj),free of charge
+3517,conservação (f),conservation
+3518,exposto (adj),"displayed, exposed"
+3519,guerrilha (f),guerrila warfare
+3520,imitar (v),to imitate
+3521,diamante (m),diamond
+3522,ocorrência (f),occurrence
+3523,telhado (m),roof
+3524,pescador (na),"fisherman, fishing"
+3525,aparecimento (m),appearance
+3526,desempregado (adj),unemployed
+3527,ordinário (adj),"usual, customary, vulgar"
+3528,anular (v),"to revoke, annul"
+3529,quotidiano (adj),day-to-day
+3530,apropriado (adj),appropriate
+3531,poluição (f),pollution
+3532,dotar (v),"to endow, provide"
+3533,liceu (m),high school
+3534,lagoa (f),large lake
+3535,credor (m),creditor
+3536,abordagem (f),approach
+3537,antena (f),antenna
+3538,capturar (v),to capture
+3539,vingança (f),"vengeance, revenge"
+3540,tapar (v),"to cover, close"
+3541,tábua (f),"board, tablet, plank"
+3542,mel (m),honey
+3543,encargo (m),"responsibility, duty, job"
+3544,condução (f),driving (transportation)
+3545,táctico (na),"tactical, tactician"
+3546,barriga (f),"belly, stomach"
+3547,prosa (f),prose
+3548,percepção (f),perception
+3549,diariamente (adv),daily
+3550,nacionalista (na),nationalist
+3551,investigador (m),"researcher, investigator"
+3552,salvação (f),salvation
+3553,tubo (m),tube
+3554,instância (f),"occurrence, instance"
+3555,endereço (m),address
+3556,frágil (adj),fragile
+3557,eficácia (f),effectiveness
+3558,revestir (v),"to cover, line"
+3559,amoroso (adj),"loving, tender, sweet"
+3560,implantação (f),"implementation, implantation"
+3561,privatização (f),privatisation
+3562,parcial (adj),partial
+3563,monge (m),monk
+3564,grama (mf),"grass (f), gramme (m)"
+3565,temporal (na),"temporal, tempest"
+3566,aproximadamente (adv),approximately
+3567,convidado (na),"guest, invited"
+3568,regulamento (m),regulation
+3569,simpático (adj),"friendly, nice"
+3570,idoso (adj),"eldery, aged"
+3571,mensal (adj),monthly
+3572,ansiedade (f),anxiety
+3573,disponibilidade (f),availability
+3574,povoação (f),settlement (Portugal)
+3575,afastamento (m),"separation, dismissal"
+3576,minério (m),mineral
+3577,biológico (adj),biological
+3578,intimidade (f),"familiarity, intimacy"
+3579,cardeal (m),"cardinal (reigion, point"
+3580,rival (na),rival
+3581,instalado (adj),installed
+3582,comemorar (v),to commemorate
+3583,comprimento (m),length
+3584,roubo (m),"theft, robbery"
+3585,respectivamente (adv),respectively
+3586,banca (f),"news stand, bench, board"
+3587,aceitação (f),acceptance
+3588,ida (f),"(outbound) trip, departure"
+3589,deparar (v),"to run into, come across"
+3590,génio (m),temperament
+3591,denominar (v),"to call, name"
+3592,cobrança (f),money collecting
+3593,editar (v),"to edit, publish"
+3594,esmagar (v),"to crush, smash"
+3595,colono (m),"colonist, coloniser"
+3596,fachada (f),"facade, appearance"
+3597,túnel (m),tunnel
+3598,ousar (v),to dare
+3599,chumbo (m),lead (metal)
+3600,magro (adj),thin
+3601,treino (m),training
+3602,jóia (f),jewel
+3603,vós (pn),you (Portugal)
+3604,popularidade (f),popularity
+3605,satélite (m),satellite
+3606,coordenador (na),"coordinator, coordinating"
+3607,quartel (m),"barracks, quarters"
+3608,desconfiar (v),"to suspect, distrust"
+3609,invés (adv),instead
+3610,derrotar (v),"to defeat, overthrow"
+3611,golo (m),"goal (football, Portugal)"
+3612,fado (m),"Portuguese musical genre, fate (Portugal)"
+3613,sorriso (m),smile
+3614,ilegal (adj),illegal
+3615,vereador (m),city council member
+3616,pertenecente (adj),"pertaining to, belonging to"
+3617,extinguir (v),to extinguish
+3618,calhar (v),"to happen (by accident, Portugal)"
+3619,acender (v),"to light, turn on the lights"
+3620,desprezar (v),"to despise, ignore"
+3621,encomendar (v),"to order, commission"
+3622,complicar (v),to complicate
+3623,unha (f),"fingernail, toenail"
+3624,indiano (na),Indian
+3625,bronze (m),bronze
+3626,navegação (f),navigation
+3627,macaco (m),monkey
+3628,adepto (na),"adept, supporter, fan"
+3629,ocupado (adj),"busy, occupied"
+3630,apreensão (f),"capture, apprehension"
+3631,frota (f),fleet
+3632,fotográfico (adj),photographic
+3633,livrar (v),to free
+3634,protagonista (nc),"protagonist, main character"
+3635,contestar (v),"to contest, appeal"
+3636,demora (f),"delay, wait"
+3637,embarcar (v),to embark
+3638,ignorância (f),ignorance
+3639,cooperativa (f),cooperative
+3640,jurar (v),to swear
+3641,metropolitano (na),"metropolitan, region"
+3642,conforto (m),comfort
+3643,devidamente (adv),"duly, rightfully"
+3644,revisor (na),"proofreader, examining"
+3645,inocente (adj),innocent
+3646,deficiência (f),deficiency
+3647,reprodução (f),reproduction
+3648,telefonar (v),"to call, telephone"
+3649,colo (m),lap
+3650,quadra (f),"block, court (sports)"
+3651,torcer (v),"to twist, root (for a team)"
+3652,mútuo (adj),mutual
+3653,verba (f),"funding, amount (money)"
+3654,monstro (m),monster
+3655,súbito (adj),"sudden, unexpected"
+3656,minoria (f),minority
+3657,elogio (m),"compliment, praise"
+3658,bárbaro (na),"barbaric, barbarian"
+3659,brinquedo (m),toy
+3660,aprofundar (v),"to go into depth, deepen"
+3661,suave (adj),"soft, pleasing, smooth"
+3662,leal (adj),loyal
+3663,perturbar (v),"to disturb, trouble, annoy"
+3664,inconsciente (na),unconscious
+3665,desespero (m),despair
+3666,piorar (v),to get worse
+3667,chapa (f),"(metal) plate, sheet"
+3668,precipitar (v),"to come to a head, rush, act rashly"
+3669,coro (m),"choir, chorus"
+3670,safra (f),harvest (Brazil)
+3671,repressão (f),repression
+3672,mole (adj),"soft, weak"
+3673,adolescência (f),adolesence
+3674,convivência (f),"coexistence, socialising"
+3675,camarada (m),"comrade, friend, guy"
+3676,testar (v),to test
+3677,maduro (adj),"ripe, mature"
+3678,fragmento (m),fragment
+3679,obviamente (adv),obviously
+3680,insuportável (adj),unbearable
+3681,maravilha (f),"wonder, marvel"
+3682,refugiar (v),to take refuge
+3683,borda (f),"bank, edge, margin"
+3684,concorrente (nc),"competitor, contestant"
+3685,indício (m),"hint, sign, trace"
+3686,ridículo (na),ridiculous (thing)
+3687,sanitário (adj),"sanitary, health"
+3688,remeter (v),"to send, remit, forward"
+3689,desligar (v),"to turn off, disconnect"
+3690,pêlo (m),fur
+3691,consenso (m),consensus
+3692,experimental (adj),experimental
+3693,cúpula (f),"dome, cupola"
+3694,diploma (m),diploma
+3695,recado (m),"message, note"
+3696,gerir (v),"to manage, direct, guide"
+3697,pretexto (m),pretext
+3698,software (m),software
+3699,refeição (f),meal
+3700,proclamar (v),to proclaim
+3701,telecomunicações (f),telecommunications
+3702,esquisito (adj),strange
+3703,gota (f),drop (liquid)
+3704,sexta-feira (f),Friday
+3705,diversidade (f),diversity
+3706,samba (m),Samba
+3707,tabaco (m),tobacco (Portugal)
+3708,noventa (num),ninety
+3709,óptimo (na),"excellent, optimal"
+3710,adopção (f),adoption
+3711,ascensão (f),"rise, ascension"
+3712,parto (m),childbirth
+3713,medieval (adj),medieval
+3714,contente (adj),"glad, satisfied, content"
+3715,resumo (m),summary
+3716,variável (adj),"varying, variable"
+3717,confederação (f),confederation
+3718,ironia (f),irony
+3719,liso (adj),"straight, smooth"
+3720,eventualmente (adv),eventually
+3721,lente (f),lens
+3722,habitualmente (adv),"usually, habitually"
+3723,feição (f),"feature, appearance"
+3724,calçada (f),pavement
+3725,óptico (adj),"optic, optical"
+3726,previdência (f),"precaution, welfare (Brazil)"
+3727,defensor (na),"defender, defending"
+3728,determinante (adj),"determining, decisive"
+3729,secar (v),to dry
+3730,espacial (adj),"space, spatial"
+3731,saia (f),skirt
+3732,barragem (f),"dam, barrier"
+3733,genético (adj),genetic
+3734,designação (f),"designation, assignment"
+3735,candidatar (v),to become a candidate
+3736,vanguarda (f),"avant-garde, front line"
+3737,chocar (v),to shock
+3738,provir (v),"to come from, proceed from"
+3739,verbo (m),verb
+3740,balcão (m),"counter, balcony"
+3741,painel (m),panel
+3742,perdido (adj),lost
+3743,brigar (v),"to fight, argue (Brazil)"
+3744,engraçado (adj),funny
+3745,oriundo (adj),originating from
+3746,cercado (na),"enclosure, fenced"
+3747,pulso (m),"pulse, wrist"
+3748,contorno (m),"contour, outline"
+3749,divergência (f),"disagreement, divergence"
+3750,bombeiro (m),fireman
+3751,possivelmente (adv),possibly
+3752,comparecer (v),"to attend, appear at"
+3753,reinar (v),"to rule, reign"
+3754,máscara (f),mask
+3755,dissolver (v),to dissolve
+3756,pânico (m),panic
+3757,bíblia (f),bible
+3758,pinheiro (m),pine tree
+3759,embarcação (f),"boat, ship"
+3760,educativo (adj),educational
+3761,simplicidade (f),simplicity
+3762,paralelamente (adv),"at the same time, concurrently"
+3763,rapidez (f),speed
+3764,hesitar (v),to hesitate (v)
+3765,sintético (adj),synthetic
+3766,elite (f),elite
+3767,vulnerável (adj),vulnerable
+3768,pátio (m),"courtyard, patio, atrium"
+3769,irritar (v),to irritate
+3770,apressar (v),"to hurry, hasten"
+3771,lesão (f),lesion
+3772,avó (f),grandmother
+3773,copiar (v),to copy
+3774,capitalista (na),capitalist
+3775,túmulo (m),tomb
+3776,movimentação (f),movement
+3777,cintura (f),waist
+3778,ligeiramente (adv),"slightly, lightly"
+3779,olímpico (adj),Olympic
+3780,politicamente (adv),politicaly
+3781,juvenil (adj),"youthful, juvenile"
+3782,proibição (f),prohibition
+3783,galo (m),rooster
+3784,induzir (v),"to induce, incite"
+3785,órbita (f),orbit
+3786,sublinhar (v),"to emphasise, underline, stress (Portugal)"
+3787,totalidade (f),"totality, fullness"
+3788,vigilância (f),"surveillance, vigilance"
+3789,geografia (f),geography
+3790,gravidez (f),pregnancy
+3791,bancada (f),"bench, parliamentary group"
+3792,poupança (f),savings
+3793,indiferente (adj),indifferent
+3794,óculos (m),"glasses, spectacles"
+3795,descanso (m),rest (from labour)
+3796,confissão (f),confession
+3797,fundir (v),"to smelt, melt"
+3798,admiração (f),admiration
+3799,rebentar (v),"to burst, explode"
+3800,substiuto (na),substitute
+3801,pesquisador (m),"researcher, investigator"
+3802,temático (adj),thematic
+3803,sacerdote (m),priest
+3804,animação (f),encouragement
+3805,excepcional (adj),exceptional
+3806,engolir (v),to swallow
+3807,garganta (f),throat
+3808,biografia (f),biography
+3809,intuito (m),"motive, design, goal"
+3810,emergir (v),to emerge
+3811,eco (m),echo
+3812,sábio (adj),wise
+3813,retórica (f),rhetoric
+3814,testemunho (m),"witness, testminoy"
+3815,sumir (v),to disappear
+3816,doloroso (adj),"painful, hurtful"
+3817,fabricante (m),"manufacturer, producer"
+3818,errado (adj),wrong
+3819,mencionar (v),to mention
+3820,exemplar (na),"copy, exemplary"
+3821,injustiça (f),"unfairness, injustice"
+3822,institucional (adj),institutional
+3823,localidade (f),"place, location"
+3824,molho (m),sauce
+3825,engano (m),"error, mistake, deceit"
+3826,agulha (f),needle
+3827,turno (m),"round, shift"
+3828,surdo (adj),deaf
+3829,descida (f),"drop, decrease"
+3830,recorde (m),record
+3831,calda (f),syrup
+3832,dotado (adj),"endowed, gifted"
+3833,naval (adj),naval
+3834,proferir (v),"to utter, state, say"
+3835,mármore (m),marble
+3836,especialidade (f),speciality
+3837,gerente (m),manager
+3838,detectar (v),to detect
+3839,picar (v),"to sting, prick, bite"
+3840,infra-estrutura (f),infrastructure
+3841,sindical (adj),relating to a trade union
+3842,trono (m),throne
+3843,accionista (nc),stockholder
+3844,reeleição (f),re-election (Brazil)
+3845,socorro (m),"aid, help, relief"
+3846,turístico (adj),tourist
+3847,agitação (f),"commotion, agitation"
+3848,elegante (adj),elegant
+3849,sucedido (adj),"successful, succeeded"
+3850,magnífico (adj),magnificent
+3851,irregularidade (f),irregularity
+3852,tráfico (m),trafficking
+3853,equilibrado (adj),balanced
+3854,lógico (adj),logical
+3855,decorrente (adj),resulting from
+3856,integral (adj),"full, whole, integral"
+3857,consequentemente (adv),"consequently, as a result"
+3858,intérprete (nc),"performer, interpreter"
+3859,educado (adj),"polite, well-mannered, educated"
+3860,recordação (f),"recollection, souvenir"
+3861,inspector (m),inspector
+3862,institutir (v),to institute
+3863,leque (m),"range, scope, handheld fan"
+3864,filmar (v),to film
+3865,estatístico (na),"statistical, statistician"
+3866,estabelecido (adj),established
+3867,denso (adj),"dense, thick"
+3868,convívio (m),act of living together
+3869,figado (m),liver
+3870,habituado (adj),"used to, accustomed"
+3871,mala (f),"suitcase, luggage"
+3872,repouso (m),"repose, rest"
+3873,batalhão (m),battalion
+3874,dispersar (v),"to disperse, scatter"
+3875,apaixonar (v),to fall in love with
+3876,vegetação (f),vegetation
+3877,procurador (m),"proxy, attorney"
+3878,tristeza (f),sadness
+3879,enfiar (v),to put into or through
+3880,afundar (v),to sink
+3881,exibição (f),"showing, exhibition"
+3882,espantar (v),to surprse
+3883,gigantesco (adj),gigantic
+3884,cordão (m),"cord, string, necklace"
+3885,rezar (v),to say a rote prayer
+3886,exportar (v),to export
+3887,precário (adj),precarious
+3888,tentação (f),temptation
+3889,sino (m),bell
+3890,decorar (v),"to memorise, decorate"
+3891,suspeito (na),"suspect, suspected"
+3892,saldo (m),"balance, remainder"
+3893,síntese (f),synthesis
+3894,malha (f),"knit clothing, net, club"
+3895,coelho (m),rabbit
+3896,soar (v),to sound
+3897,atrapalhar (v),"to get in the way of, frustrate"
+3898,falência (f),"bankruptcy, failure"
+3899,imposição (f),imposition
+3900,recusa (f),refusal
+3901,navegar (v),to navigate
+3902,inspecção (f),inspection
+3903,embaixada (f),embassy
+3904,moço (m),"young man, boy"
+3905,conversão (f),conversion
+3906,ânimo (m),"spirit, courage, excitement"
+3907,acampamento (m),"camp, encampment"
+3908,altar (m),altar
+3909,assento (m),"seat, spot"
+3910,doar (v),"to bequeath, donate"
+3911,coordenar (v),"to manage, coordinate"
+3912,vestuário (m),"clothing, garment"
+3913,desagradável (adj),unpleasant
+3914,treze (num),thirteen
+3915,ácido (m),acid
+3916,saudável (adj),healthy
+3917,lençol (m),sheet
+3918,decadência (f),"decline, decadence"
+3919,uva (f),grape
+3920,retirada (f),"retreat, withdrawal"
+3921,tapete (m),"rug, carpet"
+3922,fiar (v),"to spin cloth, to trust"
+3923,generoso (adj),generous
+3924,penal (adj),penal
+3925,incentivar (v),"to encourage, motivate"
+3926,foguete (m),"firework, rocket, fast train"
+3927,barraca (f),"shack, tent, hut"
+3928,soberania (f),"sovereignty, authority"
+3929,curar (v),"to cure, heal"
+3930,cerrado (adj),closed
+3931,repertório (m),repertoire
+3932,árbitro (m),referee
+3933,maciço (m),"mass, solid, mountain range"
+3934,fatal (adj),fatal
+3935,desesperado (adj),"in despair, without hope"
+3936,terreiro (m),"yard, spacious outdoor area"
+3937,imperial (adj),imperial
+3938,cineasta (nc),film producer
+3939,percentagem (f),percentage
+3940,escalar (v),"to scale, climb"
+3941,ficha (f),"form, card, slip"
+3942,fingir (v),"to pretend, fake"
+3943,ofensiva (f),offensive
+3944,oscilar (v),"to shake, oscillate"
+3945,enxergar (v),"to catch sight of, make out"
+3946,desequilíbrio (m),imbalance
+3947,pop (na),pop
+3948,detrás (adv),behind
+3949,vestígio (m),"remains, vestige"
+3950,vaidade (f),vanity
+3951,pressionar (v),"to pressure, press"
+3952,ballarina (f),ballerina
+3953,fórum (m),"court, forum"
+3954,bicicleta (f),bicycle
+3955,consagrar (v),to be recognised for
+3956,torneio (m),tournament
+3957,realismo (m),realism
+3958,aranha (f),spider
+3959,quinhentos (num),five hundred
+3960,brilhar (v),"to sparkle, shine"
+3961,delegação (f),delegation
+3962,aquando (adv),at the time (of) (Portugal)
+3963,fotografar (v),to photograph
+3964,morder (v),to bite
+3965,bateria (f),"battery, percussion"
+3966,restringir (v),to restrict
+3967,cofre (m),"safe, coffer, chest"
+3968,sudeste (m),Southeast
+3969,lírico (adj),lyric
+3970,invisível (adj),invisible
+3971,místico (na),"mystic, mystical"
+3972,reger (v),"to rule, manage, conduct (music)"
+3973,culpar (v),"to blame, place guilt"
+3974,automaticamente (adv),automatically
+3975,clareza (f),clarity
+3976,elevação (f),"rising, elevation, ascent"
+3977,transparência (f),"clarity, transparency"
+3978,cansar (v),to get tired
+3979,cunhado (m),brother or sister-in-law
+3980,vencimento (m),"expiration, salary"
+3981,liberado (adj),"free, available (Brazil)"
+3982,doação (f),donation
+3983,nascente (na),"source, East, emerging"
+3984,consagrado (adj),consecrated
+3985,ingénuo (adj),"naive, innocent"
+3986,sopa (f),soup
+3987,livraria (f),book shop
+3988,panorama (m),"scene, panorama, view"
+3989,treinador (m),"coach, trainer"
+3990,segunda-feira (f),Monday
+3991,lâmpada (f),"lamp, lightbulb"
+3992,sentado (adj),seated
+3993,turista (m),tourist
+3994,alugar (v),to rent
+3995,ante (prp),before (in front of)
+3996,cheirar (v),to smell
+3997,altitude (f),altitude
+3998,limpo (adj),"clear, clean"
+3999,generalizado (adj),"widespread, generalised"
+4000,seca (f),drought
+4001,escultor (m),sculptor
+4002,parágrafo (m),paragraph (Brazil)
+4003,humilde (adj),humble
+4004,desconfiança (f),distrust
+4005,considerável (adj),considerable
+4006,marcação (f),"measuring, marking"
+4007,galego (na),Galician
+4008,favela (f),"slum, ghetto (Brazil)"
+4009,vingar (v),"to avenge, take revenge"
+4010,farmácia (f),pharmacy
+4011,quintal (m),yard
+4012,agressão (f),aggression
+4013,ônibus (m),bus
+4014,angolano (na),Angolan
+4015,superficial (adj),superficial
+4016,nacionalidade (f),nationality
+4017,instinto (m),instinct
+4018,nítido (adj),"clear, explicit, sharp"
+4019,tia (f),aunt
+4020,autoritário (adj),authoritarian
+4021,contrapartida (f),on the other hand
+4022,continuação (f),continuation
+4023,bandido (m),"bandit, outlaw"
+4024,tráfego (m),traffic
+4025,recomeçar (v),"to resume, restart"
+4026,reinvidcação (f),"demand, formal complaint"
+4027,quantia (f),"sum, portion, amount"
+4028,misterioso (adj),mysterious
+4029,têxtil (f),textile
+4030,subterrâneo (adj),underground
+4031,disfarçar (v),"to disguise, pretend"
+4032,sucessor (m),successor
+4033,apetecer (v),to appeal to (Portugal)
+4034,étnico (adj),ethnic
+4035,noiva (f),"bride, fiancée"
+4036,fundado (adj),"based, founded"
+4037,demónio (m),"devil, demon"
+4038,honesto (adj),honest
+4039,desculpar (v),"to forgive, excuse"
+4040,ultimamente (adv),lately
+4041,degradação (f),degradation
+4042,cruzamento (m),"mixing, intersection"
+4043,acarretar (v),"to cause, provoke"
+4044,verbal (adj),verbal
+4045,nobreza (f),nobility
+4046,pernambucano (na),from Pernambuco (Brazil)
+4047,estatística (f),"statistic, statistics"
+4048,táxi (m),taxi
+4049,preservação (f),preservation
+4050,operacional (adj),"operational, operating"
+4051,manteiga (f),butter
+4052,emocional (adj),emotional
+4053,perdão (f),forgiveness
+4054,rasgar (v),"to tear, rip"
+4055,gene (m),gene
+4056,vertical (adj),vertical
+4057,lenha (f),firewood
+4058,mentalidade (f),mentality
+4059,terrorista (nc),terrorist
+4060,perturbação (f),"disturbance, commotion"
+4061,lote (m),lot
+4062,bem-estar (m),well-being
+4063,cruel (adj),cruel
+4064,rondar (v),"to be approximately, to circle"
+4065,reclamação (f),"complaint, grievance"
+4066,infeliz (adj),unhappy
+4067,ténis (m),tennis shoes
+4068,manso (adj),"meek, tame, gentle"
+4069,confuso (adj),"confused, confusing"
+4070,oposto (na),"opposite, opposing"
+4071,degrau (m),step
+4072,camisola (f),nightgown (Brazil) sweater (Portugal)
+4073,magnético (adj),magnetic
+4074,beijo (m),kiss
+4075,hectare (m),hectare
+4076,revoltar (v),"to revolt, disgust"
+4077,ascender (v),"to go up, ascend"
+4078,interlocutor (m),"spokesperson, speaker"
+4079,centrar (v),"to centre, focus"
+4080,mobilizar (v),to mobilise
+4081,incerteza (f),uncertainty
+4082,testamento (m),"will, testament"
+4083,feroz (adj),"fierce, ferocious"
+4084,comercialização (f),"marketing, commercialisation"
+4085,despejar (v),"to pour, to evict"
+4086,encosta (f),"slope, hillside"
+4087,aprendizagem (f),learning
+4088,aproveitamento (m),act of taking advantage
+4089,escritura (f),"scriptures, legal document"
+4090,pancada (f),"blow, hit"
+4091,cansaço (m),"fatigue, exhaustion"
+4092,racional (adj),rational
+4093,virtual (adj),virtual
+4094,disciplinar (v),to discipline
+4095,fornecimento (m),"supply, furnishing"
+4096,monarquia (f),monarchy
+4097,esforçar (v),"to strive, try hard"
+4098,repartição (f),"office, distribution"
+4099,indirecto (adj),indirect
+4100,quinta-feira (f),Thursday
+4101,fraude (f),fraud
+4102,especificamente (adv),specifically
+4103,júri (m),jury
+4104,sétimo (adj),seventh
+4105,cela (f),cell (building)
+4106,pousar (v),"to land, rest"
+4107,sanção (f),sanction
+4108,empenho (m),"dedication, effort, focus"
+4109,afastado (adj),"cut off, removed, distanced"
+4110,decoração (f),"decoration, embellishment"
+4111,ponderar (v),to ponder
+4112,fogueira (f),bonfire
+4113,exceder (v),to exceed
+4114,mentir (v),to lie
+4115,polémica (f),controversy (Portugal)
+4116,acessível (adj),accessible
+4117,confrontar (v),to confront
+4118,secretário-geral (m),secretary-general
+4119,requisito (m),"requirement, requisite"
+4120,valorização (f),appreciation (in value)
+4121,litro (m),litre
+4122,criativo (adj),creative
+4123,constituinte (na),"constituent, part of, member"
+4124,silencioso (adj),silent
+4125,salarial (adj),relating to salary
+4126,adjunto (na),"assistant, adjunct"
+4127,caridade (f),charity
+4128,carência (f),"lack of, need"
+4129,grávida (adj),pregnant
+4130,sofisticado (adj),sophisticated
+4131,mobiliário (m),furniture
+4132,repetição (f),repetition
+4133,discípulo (m),disciple
+4134,trezentos (num),three hundred
+4135,pianista,pianist
+4136,alastrar (v),to spread
+4137,restaurar (v),to restore
+4138,teia (f),web (spider)
+4139,cova (f),"opening, cave, hole"
+4140,tarifa (f),tarriff
+4141,carregado (adj),"loaded with, carried"
+4142,decretar (v),to decree
+4143,intuição (f),intuition
+4144,imigrante (nc),immigrant
+4145,ditar (v),to dictate
+4146,infecção (f),infection
+4147,sabedoria (f),wisdom
+4148,pinoeiro (na),"pioneer, pioneering"
+4149,banhar (v),to bathe
+4150,tremendo (adj),tremendous
+4151,aparição (f),"apparition, appearance"
+4152,libra (f),pound
+4153,acalmar (v),"to calm down, appease"
+4154,esclarecimento (m),"clarification, explanation"
+4155,proveito (m),"profit, taking advantage"
+4156,comemoração (f),commemoration
+4157,desembarcar (v),"to get out, disembark"
+4158,adeus,"goodbye, farewell, adieu"
+4159,massacre (m),massacre
+4160,retratar (v),to portray
+4161,injusto (adj),"unjust, unfair"
+4162,limitado (adj),limited
+4163,tributário (na),"related to taxes, tributary"
+4164,florestal (adj),relating to the forest
+4165,sociologia (f),sociology
+4166,fidelidade (f),"loyalty, faithfulness"
+4167,contraditório (adj),contradictory
+4168,mineral (na),mineral
+4169,partícula (f),particule
+4170,auxiliar (v),"to help, aid"
+4171,estoque (m),stock (Brazil)
+4172,probabilidade (f),probability
+4173,gol (m),soccer goal (Brazil)
+4174,coral (adj),"coral, choral"
+4175,contratar (v),to contract
+4176,cambial (adj),related to exchange rates
+4177,coxa (f),thigh
+4178,progressivo (adj),progressive
+4179,reivindicar (v),"to demand, ask for"
+4180,narrar (v),to narrate
+4181,obtenção (f),"getting, obtaining"
+4182,eh i,hey
+4183,península (f),peninsula
+4184,actualidade (f),"the present, modern times"
+4185,vibração (f),vibration
+4186,fabrico (m),production (Portugal)
+4187,moderado (adj),moderate
+4188,esportivo (adj),"sporting, sport (Brazil)"
+4189,ênfase (f),emphasis
+4190,contabilidade (f),"bookeeping, accounting"
+4191,cerebral (adj),"cerebral, of the brain"
+4192,marinheiro (m),"sailor, seaman"
+4193,publicamente (adv),publicly
+4194,provedor (m),provider
+4195,reprimir (v),"to repress, control"
+4196,subordinado (adj),"subordinate, subordinated"
+4197,abundante (adj),abundant
+4198,ilustre (adj),illustrious
+4199,socialismo (m),socialism
+4200,atómico (adj),atomic
+4201,delegacia (f),"police station, office (Brazil)"
+4202,assemlhar (v),to be similar to
+4203,desenrolar (v),"to take place, unfold"
+4204,tijolo (m),brick
+4205,sacudir (v),to shake
+4206,parecido (adj),"similar to, resembling"
+4207,propagar (v),"to spread, propagate"
+4208,funcional (adj),functional
+4209,perfeição (f),perfection
+4210,coitado (na),"poor thing, pitiful, wretch"
+4211,habituar (v),to get used to (+se)
+4212,rebeilão (f),rebellion
+4213,pisar (v),to step
+4214,vizinhança (f),neighbourhood
+4215,motivação (f),motivation
+4216,educar (v),to educate
+4217,inveja (f),envy
+4218,equilibrar (v),to balance
+4219,pesquisar (v),"to research, investigate"
+4220,emissora (f),network (TV and radio)
+4221,réu (m),"defendant, accused"
+4222,desbruçar (v),to bend or lean over
+4223,autarquia (f),self-governing unit (Portugal)
+4224,bezerro (m),calf
+4225,despessão (f),depression
+4226,idioma (m),language
+4227,rumor (m),rumour
+4228,gruta (f),"cave, grotto"
+4229,marcante (adj),"memorable, noteworthy"
+4230,espectro (m),"spectrum, spectre"
+4231,plantação (f),plantation
+4232,soberano (adj),sovereign
+4233,cláusula (f),clause (of contract)
+4234,controvérsia (f),controversy
+4235,pedagógico (adj),"pedagogical, teaching"
+4236,descarga (f),"discharge, flush"
+4237,carinho (m),"endearment, tenderness"
+4238,estimativa (f),estimate
+4239,advertir (v),to warn
+4240,borboleta (f),butterfly
+4241,volante (m),steering wheel
+4242,extremidade (f),"end, edge"
+4243,bloqueio (m),"blockade, siege, obstruction"
+4244,promotor (na),"promoting, promoter"
+4245,rabo (m),"tail, buttocks"
+4246,semestre (m),semester
+4247,décimo (na),"units of ten, tenth"
+4248,democrata (na),democrat
+4249,cigano (m),gypsy
+4250,ventre (m),womb
+4251,embalagem (f),"container, wrapping"
+4252,almoçar (v),to eat lunch
+4253,pular (v),"to jump, skip"
+4254,inclinar (v),"to lean, incline"
+4255,lavrador (m),"farmer, peasant"
+4256,biologia (f),biology
+4257,quota (f),"amount, quota"
+4258,estético (adj),"aesthetic, elegant"
+4259,repleto (adj),"full, overrunning"
+4260,cesta (f),"basket, rubbish bin, hoop"
+4261,genro (m),son-in-law
+4262,macio (adj),soft
+4263,clandestino (adj),"illegal, clandestine"
+4264,aspiração (f),"aspiration, desire"
+4265,sereno (adj),"serene, calm, peaceful"
+4266,lume (m),"light, fire (Portugal)"
+4267,injecção (f),injection
+4268,sistemático (adj),systematic
+4269,atrasar (v),"to delay, make late"
+4270,latim (m),Latin
+4271,tenente (m),lieutenant
+4272,santuário (m),sanctuary
+4273,solidário (adj),fully supportive
+4274,cívico (adj),civic
+4275,cano (m),"pipe, tube, gun barrel"
+4276,violão (m),acoustic guitar
+4277,dama (f),"lady, dame"
+4278,sacrificar (v),to sacrifice
+4279,ciúme (m),jealousy
+4280,cómodo (na),"comfort, room, comfortable"
+4281,supermercado (m),supermarket
+4282,lábio (m),lip
+4283,aliar (v),"to join, ally oneself with"
+4284,romancista (m),novelist
+4285,periferia (f),"outskirts, periphery"
+4286,fundamentalmente (adv),"basically, fundamentally"
+4287,coincidência (f),coincidence
+4288,obstante (adv),"notwithstanding, nevertheless"
+4289,alinhar (v),"to align, line up with"
+4290,parâmetro (m),parameter
+4291,corno (m),horn
+4292,variante (f),"variant, variable"
+4293,elenco (m),"troupe, list, index"
+4294,tardar (v),"to delay, be late"
+4295,horrível (adj),horrible
+4296,viajante (nc),traveler
+4297,meio-dia (m),"noon, midday"
+4298,investidor (m),investor
+4299,agenda (f),"agenda, schedule"
+4300,condenação (f),"sentence, condemnation"
+4301,afecto (m),affection
+4302,remuneração (f),"payment, salary"
+4303,auge (m),"apex, climax, pinnacle"
+4304,punição (f),punishment
+4305,muscular (adj),muscular
+4306,selva (f),jungle
+4307,similar (adj),similar
+4308,noivo (m),"fiancé, bridegroom"
+4309,gramática (f),grammar
+4310,varrer (v),to sweep
+4311,veneno (m),"poison, venom"
+4312,longínquo (adj),"far away, distant"
+4313,encerramento (m),closing
+4314,conformar (v),"to accept, conform, adapt"
+4315,higiene (f),hygiene
+4316,comissário (m),"commissioner, superintendent"
+4317,hospitalar (adj),relating to a hospital
+4318,incidir (v),"to focus on, fall upon, occur"
+4319,elementar (adj),elementary
+4320,evidenciar (v),"to become noted for, stand out"
+4321,susto (m),"fright, shock scare"
+4322,temor (m),"fear, apprehension, concern"
+4323,materno (adj),"maternal, motherly"
+4324,genérico (adj),generic
+4325,cidadania (f),citizenship
+4326,regionalização (f),regionalisation (Portugal)
+4327,cautela (f),"caution, care"
+4328,liberar (v),"to release, liberate (Brazil)"
+4329,arredor (m),"outskirts, suburbs (Portugal)"
+4330,sueco (na),Swedish
+4331,regular (v),to regulate
+4332,largura (f),width
+4333,pendente (adj),"waiting for, pending, hanging"
+4334,testa (f),"forehead, forefront"
+4335,renúncia (f),"renunciation, resignation"
+4336,renascimento (m),"renaissance, rebirth"
+4337,visconde (m),Viscount
+4338,suspeitar (v),to suspect
+4339,simulâneo (adj),simultaneous
+4340,beijar (v),to kiss
+4341,favorito (na),"favourite, preferred"
+4342,brigada (f),brigade
+4343,sorrir (v),to smile
+4344,culminar (v),to culminate
+4345,bacalhau (m),cod fish
+4346,alga (f),"algae, seaweed"
+4347,especulação (f),speculation
+4348,alertar (v),"to advise, warn"
+4349,desprezo (m),"contempt, disdain"
+4350,vitorioso (adj),victorious
+4351,ansioso (adj),anxious
+4352,expulsão (f),expulsion
+4353,caos (m),chaos
+4354,baptizar (v),to baptise
+4355,aprecicação (f),appreciation
+4356,avistar (v),"to catch sight of, see in the distance"
+4357,artéria (f),artery
+4358,intitulado (adj),entitled
+4359,imprimir (v),"to preint, mark, influence"
+4360,temporário (adj),temporary
+4361,restauração (f),restoration
+4362,desaparecimento (m),"disappearance, vanishing"
+4363,emigrante (nc),emigrant (Portugal)
+4364,territorial (adj),territorial
+4365,realizador (na),produce (Portugal)
+4366,arrecadação (f),"collection, saving (Brazil)"
+4367,deficiente (adj),deficient
+4368,padrinho (m),"godfather, godparents (pl)"
+4369,elogiar (v),"to praise, complioment"
+4370,casaco (m),coat
+4371,lâmina (f),blade
+4372,alongar (v),"to extend, lengthen"
+4373,doido (na),crazy (person)
+4374,golfo (m),gulf (of water)
+4375,prevalecer (v),to rpevail
+4376,esgoto (m),sewage
+4377,povoado (m),"settlement, small village"
+4378,traição (f),"betrayal, treason"
+4379,plenário (m),general assembly
+4380,encanto (m),"enchantment, fascination"
+4381,sombrio (adj),"sombre, dark, melancholy"
+4382,complexidade (f),complexity
+4383,acerto (m),"success, agreement"
+4384,licitação (f),"biding, auction (Brazil)"
+4385,molhado (adj),wet
+4386,colina (f),hill
+4387,querido (adj),"dear, beloved"
+4388,adormecer (v),to fall asleep
+4389,abundância (f),abundance
+4390,pescar (v),to fish
+4391,recear (v),to fear
+4392,insuficiente (adj),insufficient
+4393,conveniente (adj),convenient
+4394,patamar (m),"level, threshold, degree"
+4395,fortalecer (v),to strengthen
+4396,banana (m/f),banana (f) fool (m)
+4397,furar (v),"to penetrate, make a hole"
+4398,antiguidade (f),"antiquity, ancient times"
+4399,consórcio (m),"consortium, union"
+4400,ecológico (adj),ecological
+4401,signo (m),sign of the zodiac
+4402,sondagem (f),"analysis, poll, investigation"
+4403,resistente (adj),resistant
+4404,repassar (v),"to go back and forth, revise"
+4405,devedor (m),debtor (Brazil)
+4406,assente (adj),"settle, established"
+4407,optimista (nc),optimist
+4408,trilha (f),trail (Brazil)
+4409,incapacidade (f),inability
+4410,inverter (v),"to reverse, invert"
+4411,olhar (m),look
+4412,mexicano (na),Mexican
+4413,agrupamento (m),collection
+4414,diferenciado (adj),different (type of)
+4415,inscrito (adj),"enrolled, inscribed"
+4416,consoante (adv),"according to, in conformity with"
+4417,cubano (na),Cuban
+4418,monopólio (m),monopoly
+4419,espanto (m),"surprise, wonder, fright"
+4420,pilha (f),"battery, pile"
+4421,mesquita (f),mosque
+4422,ampliação (f),"enlargement, amplification"
+4423,farmacêutico (na),"pharmaceutical, pharmacist"
+4424,repercussão (f),repercussion
+4425,fiscalizar (v),"to regulate, inspect, supervise"
+4426,baía (f),"bay, harbour"
+4427,invocar (v),"to invoke, call upon"
+4428,nadar (v),to swim
+4429,soprar (v),to blow
+4430,pauta (f),"agenda, guideline"
+4431,erudito (adj),"educated, scolarly, learned"
+4432,interacção (f),interaction
+4433,fumaça (f),smoke
+4434,matéria-prima (f),raw material
+4435,docente (m),"faculty member, educator"
+4436,ordenado (na),"salary, ordained, ordered"
+4437,seara (f),field of grains (Portugal)
+4438,apostenadoria (f),retirement
+4439,antceder (v),"to precede, take place before"
+4440,magia (f),magic
+4441,tutela (f),"auspices, tutelage"
+4442,outono (m),autumn
+4443,impossibilidade (f),impossibility
+4444,namorar (v),to date steadily
+4445,acostumado (adj),"used to, accustomed to"
+4446,seguido (adj),followed (by)
+4447,caseiro (adj),"household, homemade"
+4448,diplomata (m),diplomat
+4449,flexível (adj),flexible
+4450,utilizador (m),user (Portugal)
+4451,dedicação (f),dedication
+4452,bagagem (f),"luggage, baggage"
+4453,qualificação (f),qualification
+4454,supreendente (adj),"surprising, admirable"
+4455,integrado (adj),"made up of, integrated"
+4456,doer (v),to hurt
+4457,periódico (na),"newspaper, periodic"
+4458,alargamento (m),"expansion, widening (Portugal)"
+4459,madame (f),madam
+4460,gelado (na),"cold, chilled, ice-cream"
+4461,trair (v),to betray
+4462,distrair (v),to distract
+4463,grade (f),"bars, railing"
+4464,cancro (m),cancer (Portugal)
+4465,húmido (adj),"humid, moist"
+4466,corporação (f),corporation
+4467,diferenciar (v),to differentiate
+4468,lazer (m),"leisure, relaxation"
+4469,citação (f),citation
+4470,andar (m),"floor, level, walk"
+4471,resgatar (v),"to rescue, save"
+4472,vibrar (v),to vibrate
+4473,terça-feira (f),Tuesday
+4474,vão (adj),vain
+4475,mania (f),"craze, habit"
+4476,imobiliário (na),relating to real estate
+4477,seita (f),"sect, religion"
+4478,boneca (f),doll
+4479,piedade (f),"compassion, piety, pity"
+4480,diligência (f),diligence
+4481,alumínio (m),aluminium
+4482,solene (adj),"solemn, official, formal"
+4483,elefante (m),elephant
+4484,ofender (v),to offend
+4485,varanda (f),"balcony, porch"
+4486,responsabilizar (v),to take responsibility for
+4487,discordar (v),to disagree
+4488,documentário (na),documentary
+4489,plateia (f),audience
+4490,alívio (m),relief
+4491,fazendeiro (m),farmer
+4492,abelha (f),bee
+4493,aceso (adj),lit
+4494,reconstrução (f),reconstruction
+4495,teor (m),"content, nature of"
+4496,manta (f),"blanket, bedspread"
+4497,judaico (adj),Jewish
+4498,paragem (f),(bus) stop
+4499,refém (nc),hostage
+4500,sentimental (adj),sentimental
+4501,austríaco (na),Austrian
+4502,encostar (v),"to rest, lean, place against"
+4503,portaria (f),reception or information desk
+4504,evocar (v),to evoke
+4505,modernização (f),modernisation
+4506,interferência (f),interference
+4507,exagerado (adj),exaggerated
+4508,gémeo (na),twin
+4509,garota (f),girl
+4510,competitivo (adj),competitive
+4511,cru (adj),raw
+4512,ferver (v),to boil
+4513,cesto (m),basket
+4514,saneamento (m),sanitation
+4515,cais (m),"dock, pier"
+4516,escondido (adj),hidden
+4517,anualmente (adv),"annually, yearly"
+4518,interrupção (f),interruption
+4519,fabricação (f),"manufacturing, production"
+4520,convergência (f),convergence
+4521,contactar (v),to contact
+4522,missionário (m),missionary
+4523,auditório (na),"auditorium, audible"
+4524,ambicioso (adj),ambitious
+4525,comunismo (m),communism
+4526,cardíaco (adj),"cardiac, of the heart"
+4527,hostilidade (f),hostility
+4528,diversão (f),"amusement, diversion"
+4529,moer (v),"to crush, grind"
+4530,partilha (f),"division, distribution"
+4531,puramente (adv),"purely, only"
+4532,enterro (m),burial
+4533,amrago (adj),bitter
+4534,pureza (f),purity
+4535,mídia (f),media (Brazil)
+4536,colar (v),"to glue, stick"
+4537,cacho (m),"bunch, cluster"
+4538,adivinhar (v),"to predict, guess"
+4539,canoa (f),canoe
+4540,moreno (na),"brownm, dark-skinned (person)"
+4541,divórcio (m),divorce
+4542,foro (m),court
+4543,casco (m),"hull, roof"
+4544,cimeira (f),summit (Politics) (Portugal)
+4545,formoso (adj),"beautiful, attractive"
+4546,caminhada (f),"walk, trek"
+4547,banqueiro (m),banker
+4548,colecta (f),"collection, tax, fee"
+4549,besta (f),beast
+4550,noroeste (na),northwest
+4551,vácuo (m),"vacuum, without air"
+4552,amarrar (v),"to bind, tie down"
+4553,jornalístico (adj),journalistic
+4554,complicação (f),complication
+4555,odiar (v),to hate
+4556,exclusão (f),exclusion
+4557,parado (adj),"stopped, parked"
+4558,dobro (m),"twice the amount, double"
+4559,ira (f),"anger, indignation, wrath"
+4560,fidalgo (na),"noble, rich, aristocratic"
+4561,anexo (na),"attached, attachment"
+4562,cólera (f),"anger, irritation"
+4563,ensinamento (m),teaching
+4564,infante (m),"non-heir son of a King, infant"
+4565,débito (m),"debit, debt"
+4566,ronda (f),"round, surveillance"
+4567,consecutivo (adj),consecutive
+4568,cozido (na),"cooked, stew"
+4569,virado (adj),"facing, turned to, aimed at"
+4570,fileira (f),"row, rank"
+4571,submarino (na),"submarine, underwater"
+4572,arame (m),(metal) wire
+4573,flutuar (v),"to float, fluctuate"
+4574,atractivo (na),attractive (quality)
+4575,luva (f),glove
+4576,vinculado (adj),"linked, bound, connected to"
+4577,propício (adj),"favourable, propitious"
+4578,envelhecer (v),to grow old
+4579,dia-a-dia (m),"everyday life, day to day"
+4580,casto (adj),chaste
+4581,cera (f),wax
+4582,reverter (v),"to reverse, revert"
+4583,obscuro (adj),obscure
+4584,continental (adj),continental
+4585,publicitário (na),advertising
+4586,choro (m),weeping
+4587,explosivo (na),explosive
+4588,protector (na),"protector, protective, patron"
+4589,marketing (m),marketing
+4590,sincero (adj),sincere
+4591,sargento (m),sergeant
+4592,oitavo (adj),eighth
+4593,troço (m),"something, stuff, section of road (Portugal)"
+4594,livremente (adv),freely
+4595,difusão (f),"spreading, diffusion"
+4596,defensivo (adj),defensive
+4597,atar (v),"to bind, tie up"
+4598,indiferença (f),indifference
+4599,acervo (m),large collection (Brazil)
+4600,concentrado (adj),concentrated
+4601,distanciar (v),to distance
+4602,credibilidade (f),credibility
+4603,acusado (na),accused
+4604,rolo (m),"scroll, roll"
+4605,usina (f),"plant, factory (Brazil)"
+4606,previamente (adv),previously
+4607,violação (f),violation
+4608,arquipélago (m),archipelago
+4609,especifiar (v),to specify
+4610,pasto (m),"animal feed, pasture, food"
+4611,feixe (m),"shaft, ray (light), bundle"
+4612,discriminação (f),discrimination
+4613,fértil (adj),fertile
+4614,marcador (m),"goal scorer, marker"
+4615,vector (m),vector
+4616,parcialmente (adv),partially
+4617,compacto (adj),compact
+4618,aluguel (m),rent (Brazil)
+4619,remover (v),to remove
+4620,instabilidade (f),instability
+4621,superiordade (f),superiority
+4622,suposto (adj),supposed
+4623,miserável (adj),miserable
+4624,mouro (adj),moor
+4625,cumprimentar (v),to greet
+4626,corente (adj),coherent
+4627,aperfeiçoar (v),to perfect
+4628,unicamente (adv),"solely, only"
+4629,boletim (m),bulletin
+4630,tabuleiro (m),"(game) board, tray"
+4631,didáctico (na),"teaching, didactic"
+4632,assaltar (v),"to rob, assault, mug"
+4633,toca (f),"den, burrow, lair"
+4634,contribuinte (m),"tax payer, contributor"
+4635,consequente (adj),subsequent
+4636,desmentir (v),"to deny, contradict, expose"
+4637,indenização (f),reparation (Brazil)
+4638,intensificar (v),to intensify
+4639,ente (m),"being, person"
+4640,analista (m),analyst
+4641,embaixo (adv),"under, underneath, beneath"
+4642,explícito (adj),explicit
+4643,compartilhar (v),to share
+4644,ibérico (na),Iberian
+4645,inocência (f),innocence
+4646,horizontal (adj),horizontal
+4647,brando (adj),"gentle, tender, soft"
+4648,nó (m),knot
+4649,estrago (m),"damage, destruction"
+4650,espantoso (adj),"shocking, surprising"
+4651,inscrever (v),"to enroll, register"
+4652,frade (m),friar
+4653,antecedente (na),previous (history)
+4654,ginásio (m),"middle school (Brazil), gymnasium"
+4655,vigiar (v),"to keep an eye on, watch over"
+4656,aviação (f),aviation
+4657,galho (m),branch
+4658,suíço (na),Swiss
+4659,inovador (adj),"innovative, innovator"
+4660,brutal (adj),brutal
+4661,ilustração (f),illiustration
+4662,homossexual (na),homosexual
+4663,roxo (adj),"dark red, scarlet"
+4664,difundir (v),"to spread, broadcast"
+4665,recolha (f),"compilation, collection (Portugal)"
+4666,despacho (m),"decree, resolution, decision"
+4667,cortina (f),curtain
+4668,solicitação (f),"request, solicitation"
+4669,agregado (na),"aggregate, mixture"
+4670,inundação (f),flood
+4671,exigente (adj),demanding
+4672,fatia (f),"share, slice, piece"
+4673,espreitar (v),"to peek, pry"
+4674,cota (f),quota
+4675,enquadrar (v),"to fall into, fit into, abide by"
+4676,melodia (f),melody
+4677,porventura (adv),"perhaps, maybe, by chance"
+4678,sufocar (v),to suffocate
+4679,especialização (f),specialisation
+4680,antepassado (m),ancesotr
+4681,equivaler (v),to be equivalent
+4682,englobar (v),to encompass
+4683,grilo (m),cricket
+4684,oportuno (adj),"opportune, timely"
+4685,arrepender (v),"to repent, regret"
+4686,energético (adj),"energy, energetic"
+4687,pendurado (adj),hung
+4688,inclusão (f),inclusion
+4689,berço (m),"crib, cradle, homeland"
+4690,revólver (m),revolver
+4691,pálido (adj),pale
+4692,fecho (m),"bolt, latch, clasp, lock"
+4693,cómico (na),"comic, comedian"
+4694,vivência (f),"life, life experience"
+4695,omissão (f),omission
+4696,empreender (v),to undertake
+4697,adicional (adj),additional
+4698,oxigénio (m),oxygen
+4699,sigilo (m),secrecy
+4700,suor (m),sweat
+4701,espesso (adj),"thick, dense, opaque"
+4702,toalha (f),towel
+4703,incerto (adj),"uncertain, unsure"
+4704,densidade (f),density
+4705,hino (m),"anthem, hymn"
+4706,preceito (m),"precept, order, norm"
+4707,bruxa (f),witch
+4708,sobrepor (v),"to take precedence over, surpass"
+4709,sobrinha (f),neice
+4710,cultivo (m),act of planting
+4711,desvantagem (f),disadvantage
+4712,punho (m),"fist, wrist, cuff"
+4713,bosque (m),grove
+4714,cotação (f),"value, estimate"
+4715,luto (m),mourning
+4716,precedente (m),precedent
+4717,pontapé (m),kick
+4718,varejo (m),retail (trade) (Brazil)
+4719,esquecimento (m),forgetfulness
+4720,aplicado (adj),applied
+4721,documentação (f),documentation
+4722,inauguração (f),inauguration
+4723,satisfatório (adj),satisfactory
+4724,gótico (adj),gothic
+4725,sumário (m),"brief, summary (Brazil)"
+4726,politécnico (na),polytechnic
+4727,nulo (adj),"void, null"
+4728,protestante (na),Protestant
+4729,autárquico (adj),non-govermental (Portugal)
+4730,interrogação (f),"question, interrogation"
+4731,terapia (f),therapy
+4732,temperamento (m),temperament
+4733,arbitragem (f),arbitration
+4734,falecido (adj),deceased
+4735,furioso (adj),"sharp, furious"
+4736,proteina (f),protein
+4737,extra (adj),"extra, added"
+4738,bordado (na),"enmbrodiered, embroidery"
+4739,coseão (f),cohsion
+4740,colonização (f),"colonisation, colonising"
+4741,proporcional (adj),proportional
+4742,psicólogo (m),psychologist
+4743,accionar (v),"to activate, put into action"
+4744,recair (v),"to go back to, revert to"
+4745,equívoco (m),"error, equivocal"
+4746,desconto (m),discount
+4747,espinho (m),thorn
+4748,espinha (m),"spine, fish bone, acne"
+4749,esqueleto (m),skeleton
+4750,metodologia (f),methodology
+4751,teicado (m),keyboard
+4752,condicionado (adj),conditioned
+4753,corrector (m),"broker, agent"
+4754,artilharia (f),artillery
+4755,comunhão (f),communion
+4756,abraço (m),"embrace, hug"
+4757,rim (m),kidney
+4758,fracção (f),"fraction, bit"
+4759,editorial (na),editorial
+4760,resgate (m),"rescue, ransom"
+4761,mercê (f) (a.m. de),at the mercy of
+4762,marechal (m),marshal
+4763,balão (m),balloon
+4764,tremer (v),"to shake, tremble"
+4765,milénio (m),millenium
+4766,reajuste (m),adjustment (income) (Brazil)
+4767,aquecimento,adjustment
+4768,tortuar (v),to torture
+4769,afogar (v),"to drown, flood"
+4770,estragar (v),"to ruin, go bad, spoil"
+4771,alinhado (adj),aliogned
+4772,charuto (m),cigar
+4773,nora (f),daughter-in-law
+4774,apostentado (adj),retired (Brazil)
+4775,consentir (v),"to approve, grant"
+4776,romantismo (m),romanticism
+4777,agrupar (v),to group
+4778,narrativo (adj),narrative
+4779,canhão (m),cannon
+4780,sanguineo (adj),relating to blood
+4781,bandeirante (m),banderiante (frontiersman)
+4782,atlântico (na),Atlantic (Ocean)
+4783,reputação (f),reputation
+4784,saudar (v),"to greet, salute"
+4785,traçado (na),4602
+4786,preliminar (adj),preliminary
+4787,confirmação (f),confirmation
+4788,abdicar (v),to abdicate
+4789,diferir (v),"to differ, be different from"
+4790,escocês (na),Scottish
+4791,curiosamente (adv),curiously
+4792,ídolo (m),idol
+4793,grossiero (adj),"crude, coarse, rude"
+4794,serpente (f),"snake, serpent"
+4795,tomada (f),"seizure, socket"
+4796,terno (na),"suit (Brazil), tender, kindly (Portugal)"
+4797,civilizado (adj),civilised
+4798,anotar (v),"to write down, annotate"
+4799,desdobrar (v),to unfold
+4800,progredir (v),to progress
+4801,montado (adj),"mounted, assembled"
+4802,furtar (v),to steal
+4803,contributo (m),contribution (Portugal)
+4804,precoce (adj),"premature, precocious"
+4805,pardo (adj),"mulatto, off-white"
+4806,poste (m),"pole, vertical post"
+4807,milionário (m),millionaire
+4808,panela (f),"pot, pan"
+4809,hostil (adj),hostile
+4810,sudoeste (m),southwest
+4811,cavalaria (f),cavalry
+4812,bonde (m),streetcar (Brazil)
+4813,exagero (m),exaggeration
+4814,liquidar (v),"to pay off (debt), liquidate"
+4815,rosado (adj),"rosy, pink"
+4816,referido (adj),above-mentioned referred
+4817,brisa (f),breeze
+4818,internado (adj),hospitalised
+4819,convocação (f),"convocation, gathering"
+4820,adjectivo (m),adjective
+4821,trajecto (m),"route, distance, stretch"
+4822,chefiar (v),"to head, lead"
+4823,vocabulário (m),vocabulary
+4824,coerência (f),coherence
+4825,aspirar (v),"to aspire to, inhale"
+4826,multinacional (na),international corporation
+4827,homenagear (v),"to pay homage, to, honour"
+4828,asilo (m),asylum
+4829,ceia (f),"supper, dinner"
+4830,moradia (f),dwelling
+4831,nordestino (na),"northeastern, northeasterner (Brazil)"
+4832,apelido (m),nickname (Brazil) family name (Portugal)
+4833,celeste (adj),heavenly
+4834,abismo (m),abyss
+4835,aprendizado (m),the act of learning (Brazil)
+4836,contestação (f),challenge
+4837,liberação (f),"disbursement, absolving (Brazil)"
+4838,homicídio (m),"murder, homicide"
+4839,terraço (m),"porch, patio, balcony"
+4840,fixação (f),"stability, settlement"
+4841,heróico (adj),heroic
+4842,ensaiar (v),"to practice, rehearse"
+4843,pontual (adj),punctual
+4844,manto (m),"mantle, robe"
+4845,globalização (f),globalisation
+4846,catálogo (m),"index, catalogue"
+4847,socorrer (v),"to aid, relieve"
+4848,colocado (adj),"positioned, place"
+4849,desgaste (m),deterioration
+4850,cantiga (f),"song, ballad"
+4851,recinto (m),"chamber, enclosure"
+4852,qualficiado (adj),qualified
+4853,encaixar (v),"to fit (in or together), belong"
+4854,preceder (v),"to precede, predate"
+4855,ditador (m),dictator
+4856,nominal (adj),nominal
+4857,maturidade (f),maturity
+4858,inquietação (f),"unrest, disturbance"
+4859,cerâmica (f),"pottery, ceramics"
+4860,mecânica (f),mechanics
+4861,sacar (v),"to take out, pull out"
+4862,porta-voz (m),spokesperson
+4863,mão-de-obra (f),"labour, workers"
+4864,distrital (adj),relating to a district (Portugal)
+4865,burocrático (adj),bureaucratic
+4866,extracção (f),extraction
+4867,descobrimento (m),discovery
+4868,complemento (m),"object (grammar), addition"
+4869,desordem (f),"disorder, quarrel, fight"
+4870,ex-presidente (m),ex-President
+4871,influente (adj),influential
+4872,postal (adj),postal
+4873,queima (f),burning
+4874,suprir (v),to supply
+4875,clínico (adj),clinical
+4876,alinhamento (m),"alignment, line-up (Brazil)"
+4877,desembargador (m),judge of a court of appeals
+4878,catástrofe (f),catastrophe
+4879,deslocamento (m),"movement, travel"
+4880,indagar (v),"to inquire, question"
+4881,mobilização (f),mobilisation
+4882,seduzir (v),"to seduce, entice"
+4883,equipado (adj),equipped
+4884,atrever (v),to dare
+4885,regimento (m),regiment
+4886,estranhar (v),"to find strange, to be surprised"
+4887,vulto (m),"notable person, appearance"
+4888,legião (f),legion
+4889,elevador (m),elevator
+4890,afinidade (f),affinity
+4891,corporal (adj),"relating to the body, bodily"
+4892,inerente (adj),inherent
+4893,suscitar (v),"to rouse, excite"
+4894,conciliar (v),"to reconcile, harmonise"
+4895,facção (f),faction
+4896,indignação (f),indignation
+4897,lavagem (f),washing
+4898,tigre (m),tiger
+4899,humidade (f),"humidity, moisture"
+4900,complicidade (f),complicity
+4901,travessia (f),crossing
+4902,gerador (m),generator
+4903,arraial (m),"encampment, fair"
+4904,assessor (m),"assistant, advisor, consultant"
+4905,saca (f),"bag, sack"
+4906,prosperidade (f),prosperity
+4907,simular (v),to simulate
+4908,estacionar (v),to park
+4909,peculiar (adj),peculiar
+4910,competitividade (f),competitiveness
+4911,torcida (f),"fans, fan club"
+4912,predominar (v),"to predominate, prevail"
+4913,concretiazação (f),realisation
+4914,chato (adj),"bothersome, unpleasant, boring"
+4915,insistência (f),insistence
+4916,problemática (f),"issue, problem"
+4917,semanal (adj),weekly
+4918,atributo (m),"attribute, trait"
+4919,educacional (adj),educational
+4920,acrescido (na),"increased, addition"
+4921,tona (f),to the surface (à tona)
+4922,sonda (f),"probe, catheter"
+4923,australiano (na),Australian
+4924,ferimento (m),wound
+4925,câncer (m),cancer (Brazil)
+4926,subúrbio (m),suburbs
+4927,neutro (adj),neutral
+4928,estudioso (na),"studious, scholar, erudite"
+4929,flagrante (adj),flagrant
+4930,pneu (m),tyre (car)
+4931,tostão (m),old coin worth 10 cents
+4932,acta (f),minutes (meeting)
+4933,naturalidade (f),"ease, place of birth"
+4934,rodada (f),"round, rotation (Brazil)"
+4935,procissão (f),procession
+4936,chocolate (m),chocolate
+4937,vice (m),vice (assistant)
+4938,alimentar (adj),relating to food
+4939,robusto (adj),"strong, robust"
+4940,contaminado (adj),contaminated
+4941,detalhado (adj),detailled
+4942,pausa (f),"pause, rest"
+4943,marfim (m),ivory
+4944,rejeição (f),rejection
+4945,acomodar (v),"to make comfortable, accomodate"
+4946,mocidade (f),youth
+4947,fúria (f),"fury, wrath"
+4948,incompleto (adj),incomplete
+4949,implementação (f),implementation
+4950,actualizar (v),"to update, modernise"
+4951,sábado (m),Saturday
+4952,crente (na),"believer, believing"
+4953,preventivo (adj),preventative
+4954,papai (m),Daddy (Brazil)
+4955,meia-noite (f),midnight
+4956,risca (f),"stripe, line"
+4957,sardinha (f),sardine
+4958,espingarda (f),shotgun
+4959,profeta (m),prophet
+4960,emigrar (v),to emigrate
+4961,eleitorado (m),electorate
+4962,progressivamente (adv),"gradually, progressively"
+4963,cavar (v),to dig
+4964,contagem (f),counting
+4965,pesadelo (m),nightmare
+4966,honrar (v),to honour
+4967,susceptível (adj),susceptible
+4968,cereal (m),"grain, cereal"
+4969,renascer (v),to be reborn
+4970,apetite (m),appetite
+4971,sertanejo (na),from Northeastern Brazil
+4972,cartório (m),records office
+4973,privilegiar (v),"to favour, choose"
+4974,fracassar (v),to fail
+4975,sinistro (adj),sinister
+4976,atenuar (v),"to reduce, die down, ease"
+4977,catorze (num),fourteen
+4978,marxista (na),Marxist
+4979,substancial (adj),substantial
+4980,bloquear (v),to block
+4981,refazer (v),to redo
+4982,reafirmar (v),to reaffirm
+4983,flanco (m),flank
+4984,estacionamento (m),parking
+4985,equação (f),equation
+4986,secular (adj),secular
+4987,acostumar (v),to get used to (+se)
+4988,velar (v),"to watch over, care for"
+4989,derramar (v),"to shed, spill"
+4990,encarnado (adj),"incarnate, in the flesh"
+4991,ternura (f),"tenderness, kindness"
+4992,condicionar (v),"to condition, subject"
+4993,fluir (v),to flow
+4994,poça (f),pudle
+4995,irritação (f),irritation
+4996,esvaziar (v),to empty
+4997,giro (m),"(take a) walk, return"
+4998,providenciar (v),to provide
+4999,encostado (adj),"leaning, resting on"
+5000,perpétuo (adj),"perptual, permanent"

@@ -18,6 +18,13 @@ interface EndScreenProps {
   onRestart: () => void;
 }
 
+function labelForLesson(lesson: LessonMeta): string {
+  if (lesson.kind === "review") return "Review";
+  if (lesson.kind === "checkpoint") return "Checkpoint";
+  if (lesson.kind === "vocab") return `Vocabulário ${lesson.number}`;
+  return `Lesson ${lesson.number}`;
+}
+
 export function EndScreen({
   level,
   unit,
@@ -30,9 +37,9 @@ export function EndScreen({
   const accuracy = exerciseCount > 0 ? Math.round((correctCount / exerciseCount) * 100) : 100;
   const nextLesson = unit.lessons.find((item) => item.number > lesson.number);
   const nextAvailable = nextLesson?.status === "available";
-  const nextLabel = nextLesson ? (nextLesson.kind === "review" ? "Review" : `Lesson ${nextLesson.number}`) : null;
+  const nextLabel = nextLesson ? labelForLesson(nextLesson) : null;
   const canDo = lesson.canDo.charAt(0).toLowerCase() + lesson.canDo.slice(1);
-  const lessonLabel = lesson.kind === "review" ? "Review" : `Lesson ${lesson.number}`;
+  const lessonLabel = labelForLesson(lesson);
   const unitHref = `/${level.id}/${unit.id}`;
 
   return (

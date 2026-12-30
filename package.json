@@ -10,6 +10,8 @@
     "typecheck": "tsc --noEmit",
     "audio": "node scripts/generate-audio.mjs",
     "audio:force": "node scripts/generate-audio.mjs --force",
+    "deck": "node scripts/build-deck.mjs",
+    "coverage": "node scripts/sync-coverage.mjs",
     "validate": "node scripts/validate-content.mjs"
   },
   "dependencies": {

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useProgress } from "@/lib/useProgress";
-import { getLevel, levelLessonCount, playableLessons, totalLessonCount } from "@/lib/levels";
+import { getLevel, levelLessonCount, playableLessons, unitsByTrack } from "@/lib/levels";
 import { cx } from "@/lib/cx";
 import { Chip } from "@/components/ui/Chip";
 import { ArrowLeftIcon, BookIcon, CompassIcon, MapIcon } from "@/components/ui/icons";
@@ -12,6 +12,24 @@ import styles from "./Roadmap.module.css";
 interface LevelPageProps {
   levelId: string;
 }
+
+const TRACK_COPY = {
+  grammar: {
+    eyebrow: "A rota principal",
+    title: "Gramática em conversa",
+    note: "Each unit is a stop on the route: a few focused lessons, then one conversation review that recycles everything before it.",
+  },
+  vocab: {
+    eyebrow: "Vocabulário em uso",
+    title: "Vocabulário em uso",
+    note: "Compact word sets with audio, quick practice, and a checkpoint at the end of each unit.",
+  },
+  conversation: {
+    eyebrow: "Conversa natural",
+    title: "Conversa natural",
+    note: "Everyday expressions, reactions, fillers, and functional language for real conversations.",
+  },
+} as const;
 
 export function LevelPage({ levelId }: LevelPageProps) {
   const level = getLevel(levelId);
@@ -99,26 +117,28 @@ export function LevelPage({ levelId }: LevelPageProps) {
           </div>
         )}
 
-        <section aria-labelledby="units-title">
-          <div className={styles.sectionHead}>
-            <div>
-              <p className={styles.eyebrow}>As paradas</p>
-              <h2 id="units-title" className={styles.sectionTitle}>
-                Units in {level.code}
-              </h2>
-            </div>
-            <p className={styles.sectionNote}>
-              Each unit is a stop on the route: a few focused lessons, then one conversation review that recycles
-              everything before it.
-            </p>
-          </div>
+        {unitsByTrack(level).map(({ track, units }) => {
+          const copy = TRACK_COPY[track];
+          return (
+            <section key={track} aria-labelledby={`${track}-units-title`} className={styles.trackSection}>
+              <div className={styles.sectionHead}>
+                <div>
+                  <p className={styles.eyebrow}>{copy.eyebrow}</p>
+                  <h2 id={`${track}-units-title`} className={styles.sectionTitle}>
+                    {copy.title}
+                  </h2>
+                </div>
+                <p className={styles.sectionNote}>{copy.note}</p>
+              </div>
 
-          <div className={styles.unitGrid}>
-            {level.units.map((unit) => (
-              <UnitCard key={unit.id} level={level} unit={unit} />
-            ))}
-          </div>
-        </section>
+              <div className={styles.unitGrid}>
+                {units.map((unit) => (
+                  <UnitCard key={unit.id} level={level} unit={unit} />
+                ))}
+              </div>
+            </section>
+          );
+        })}
 
         <div className={styles.levelBack}>
           <Link href="/" className={styles.backLink}>

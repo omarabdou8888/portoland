@@ -3,6 +3,8 @@
 import type { Step } from "@/lib/types";
 import type { StepResponse } from "./types";
 import { VocabStepView } from "./VocabStepView";
+import { VocabBatchView } from "./VocabBatchView";
+import { ContextView } from "./ContextView";
 import { GrammarStepView } from "./GrammarStepView";
 import { ChoiceStepView } from "./ChoiceStepView";
 import { FillStepView } from "./FillStepView";
@@ -22,6 +24,10 @@ export function StepRenderer({ step, checked, response, onDraft }: StepRendererP
   switch (step.type) {
     case "vocab":
       return <VocabStepView step={step} checked={checked} response={response} onDraft={onDraft} />;
+    case "vocabBatch":
+      return <VocabBatchView step={step} checked={checked} response={response} onDraft={onDraft} />;
+    case "context":
+      return <ContextView step={step} checked={checked} response={response} onDraft={onDraft} />;
     case "grammar":
       return <GrammarStepView step={step} checked={checked} response={response} onDraft={onDraft} />;
     case "choice":

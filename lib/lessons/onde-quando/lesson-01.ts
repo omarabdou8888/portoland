@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [4],
       pt: "em",
       en: "in, on, at",
       example: "Eu estou em casa.",
@@ -12,6 +13,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [2],
       pt: "de",
       en: "of, from",
       example: "Eu sou de São Paulo.",
@@ -26,6 +28,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [7],
       pt: "para",
       en: "to, for",
       example: "Este café é para você.",
@@ -33,6 +36,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [8],
       pt: "por",
       en: "for, through, by",
       example: "Eu faço isso por você.",
@@ -47,6 +51,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [86],
       pt: "sem",
       en: "without",
       example: "Um café sem açúcar.",

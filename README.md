@@ -4,11 +4,13 @@ Brazilian Portuguese for real conversations — an A1–B2 course built around h
 
 This build contains the complete **A1–B2 course** ready to play:
 
-- **A1 · Units 1–4** — primeiro contato, pessoas e rotina, necessidades e perguntas, onde e quando
+- **A1 · Grammar Units 1–4** — primeiro contato, pessoas e rotina, necessidades e perguntas, onde e quando
+- **A1 · Vocabulário em uso A1-V1–V4** — Pessoas e corpo; Bichos, comida e casa; Rotina, cidade e lugares; Palavras que ligam: 22 compact vocabulary lessons (440 new words from the cleaned 5,000-row deck) plus 4 checkpoints
+- **A1 · Conversa natural** — 4 teaching lessons + 1 review for everyday reactions, fillers, opinions, and storytelling chunks
 - **A2 · Units 5–8** — dia a dia e planos, histórias e planos, na rua e nas compras, necessidades e opiniões
 - **B1 · Units 9–13** — planos, desejos e conselhos; hipóteses e condições; falando como brasileiro; pessoas, coisas e histórias; opinião, relato e conexão
 - **B2 · Units 14–17** — nuances do subjuntivo, hipóteses e argumentos, narrar/relatar/retomar, soar natural
-- 87 lessons (70 core + 17 conversation reviews), 1,588 steps, 1,206 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
+- 118 lessons (74 core incl. 4 conversation teaching + 18 reviews + 22 vocabulary + 4 checkpoints), 1,902 steps, 1,688 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
 - Guest progress saved locally, with account sync and spaced review ready to connect through Supabase
 
 ## Run locally
@@ -25,8 +27,10 @@ Other commands:
 ```bash
 npm run typecheck   # TypeScript
 npm run lint        # ESLint (next/core-web-vitals)
-npm run validate    # lesson data + audio manifest/MP3 validation
+npm run validate    # lesson data, audio manifest/MP3, deck + coverage validation
 npm run build       # production build
+npm run deck        # rebuild data/vocabulary/deck.json from the 5,000-row CSV
+npm run coverage    # regenerate coverage.json and coverage-report.md from current lessons
 npm run audio       # collect spoken phrases + synthesize changed MP3s
 npm run audio:force # regenerate every MP3
 ```
@@ -36,7 +40,7 @@ npm run audio:force # regenerate every MP3
 - **Home** — continue card, review status, and the A1–B2 course map
 - **Level pages** — units, outcomes, and progress for A1, A2, B1, B2
 - **Unit pages** — lesson list with live/completed/coming-soon states
-- **Lesson player** — progress bar, back/forward step navigation with answers preserved, Enter-key check/continue shortcuts, 8 data-driven step types, audio playback, answer feedback, and an end screen with confetti and stats
+- **Lesson player** — progress bar, back/forward step navigation with answers preserved, Enter-key check/continue shortcuts, 10 data-driven step types (including silent context dialogues and compact vocabulary batches), audio playback, answer feedback, and an end screen with confetti and stats
 - **Smart review** — account-gated spaced-repetition dashboard, flashcards, grading, and session summary
 - **Accounts** — sign in, sign up, forgot/reset password, account status
 - **Welcome / first-visit gate** — guest or account choice on first visit
@@ -56,27 +60,28 @@ Lessons live in `lib/lessons/<unit-folder>/lesson-<nn>.ts` as typed data, not JS
 ```ts
 export const lesson: Lesson = {
   id: "primeiro-contato-1-1",
-  steps: [ /* vocab | grammar | choice | fill | listen | match | wordbank | type */ ],
+  steps: [ /* vocab | vocabBatch | context | grammar | choice | fill | listen | match | wordbank | type */ ],
 };
 ```
 
-- Lesson metadata is in `unit.ts`; units are registered in `lib/levels.ts`.
+- Lesson metadata is in `unit.ts`; units are registered in `lib/levels.ts`. Units can sit on the `grammar`, `vocab`, or `conversation` track.
 - Portuguese fields use `pt` / `en` (adapted from the reference structure).
-- Spoken content is limited to `vocab.pt`, `vocab.example`, `grammar.examples[].speak`, and `listen.audio`.
+- Spoken content is limited to `vocab.pt`, `vocab.example`, `vocabBatch` headwords, `grammar.examples[].speak`, and `listen.audio`. `context` dialogues are silent by design.
 - A grammar example always has `speak === pt`.
-- `lib/vocab.ts` builds the vocabulary catalog from `vocab` steps, deduped globally by Portuguese spelling (accents kept, so `a` and `à` stay separate cards).
+- `lib/vocab.ts` builds the vocabulary catalog from `vocab` and `vocabBatch` steps; single-word `vocab` steps stay deduped globally by Portuguese spelling (accents kept, so `a` and `à` stay separate cards), while vocabulary-batch cards are keyed by lesson and word form (or an explicit `key` for same-form senses).
+- `data/vocabulary/deck.json` is the cleaned 5,000-row source of truth; `data/vocabulary/coverage.json` and `coverage-report.md` are generated from the lessons, and `scripts/validate-content.mjs` enforces deck ownership and cumulative coverage for levels marked complete in `data/vocabulary/status.json`.
 
 ### Course roadmap
 
-| Level | Units | Core lessons | Review lessons | Total |
-|---|---:|---:|---:|---:|
-| A1 | 4 | 15 | 4 | 19 |
-| A2 | 4 | 18 | 4 | 22 |
-| B1 | 5 | 20 | 5 | 25 |
-| B2 | 4 | 17 | 4 | 21 |
-| **Total** | **17** | **70** | **17** | **87** |
+| Level | Units | Core lessons | Review lessons | Vocabulary lessons | Checkpoints | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| A1 | 9 | 19 | 5 | 22 | 4 | 50 |
+| A2 | 4 | 18 | 4 | 0 | 0 | 22 |
+| B1 | 5 | 20 | 5 | 0 | 0 | 25 |
+| B2 | 4 | 17 | 4 | 0 | 0 | 21 |
+| **Total** | **22** | **74** | **18** | **22** | **4** | **118** |
 
-The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`. All 87 lessons across A1–B2 are playable in this build.
+The 70 grammar core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`; A1 also has 4 conversation teaching lessons. **A1 is complete:** 50 lessons across 9 units, 500/500 A1-band rows mapped (440 new vocabulary rows across A1-V1–V4 plus 54 existing A1 grammar vocab cards), and `data/vocabulary/status.json` marks A1 complete. The `Vocabulário em uso` and `Conversa natural` tracks are rolled out level by level; A2 is next (see `data/vocabulary/coverage-report.md`).
 
 ## Audio pipeline
 
@@ -142,17 +147,21 @@ components/
 lib/
   types.ts               course/lesson/step types + helpers
   levels.ts              full A1–B2 roadmap and lookups
-  lessons/               lesson content registry (full A1–B2: 17 units, 87 lessons)
+  lessons/               lesson content registry (22 units, 118 lessons; A1 complete with 9 units / 50 lessons)
   unitTheme.ts           per-unit stamps and palettes
-  vocab.ts               deduped vocabulary catalog
+  vocab.ts               vocabulary catalog (vocab + vocabBatch cards)
   progress.ts            localStorage progress + optional Supabase sync
   srs.ts                 spaced-repetition scheduler
   reviews.ts             review store + Supabase queue/sync
   useProgress.ts / useReviews.ts / auth.tsx / speech.ts / onboarding.ts
   audio-manifest.json    spoken text -> MP3 URL
+data/vocabulary/          deck.json (5,000 cleaned rows), cleanup-log.json, status.json
+                        coverage.json + coverage-report.md (generated by npm run coverage)
 scripts/
   collect-phrases.mjs / generate-audio.mjs / synthesize-audio.py
-  validate-content.mjs   content + audio consistency checks
+  build-deck.mjs         deterministic CSV cleanup/import
+  sync-coverage.mjs      coverage manifest + per-level report
+  validate-content.mjs   content + audio + deck coverage consistency checks
   audio-voices.json / audio-phrases.json / audio-voice-state.json
 public/
   audio/                 generated Edge-neural MP3 files

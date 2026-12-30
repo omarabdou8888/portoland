@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [3],
       pt: "ser",
       en: "to be (identity, origin, characteristic)",
       example: "Eu sou estudante.",
@@ -12,6 +13,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [53],
       pt: "estar",
       en: "to be (state or location)",
       example: "Eu estou em casa.",
@@ -19,6 +21,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [291],
       pt: "brasileiro",
       en: "Brazilian",
       example: "O Lucas é brasileiro.",

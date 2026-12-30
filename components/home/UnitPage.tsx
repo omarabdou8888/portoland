@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { useProgress } from "@/lib/useProgress";
-import { findUnit, coreLessonCount, totalLessonCount, playableLessons } from "@/lib/levels";
+import { findUnit, coreLessonCount, totalLessonCount, playableLessons, unitTrack } from "@/lib/levels";
 import { getUnitTheme, themeStyle } from "@/lib/unitTheme";
 import { cx } from "@/lib/cx";
 import { Chip } from "@/components/ui/Chip";
@@ -40,6 +40,11 @@ export function UnitPage({ levelId, unitId }: UnitPageProps) {
   const active = unit.status === "available";
   const core = coreLessonCount(unit);
   const total = totalLessonCount(unit);
+  const track = unitTrack(unit);
+  const isVocab = track === "vocab";
+  const isConversation = track === "conversation";
+  const sectionEyebrow = isVocab ? "Vocabulário em uso" : isConversation ? "Conversa natural" : "O caminho";
+  const sectionTitle = isVocab ? "Palavras desta unidade" : isConversation ? "Conversas desta unidade" : "Lessons in this unit";
   const nextLesson =
     unit.lessons.find((lesson) => lesson.status === "available" && !completed.has(lesson.id)) ??
     live[0] ??
@@ -59,17 +64,24 @@ export function UnitPage({ levelId, unitId }: UnitPageProps) {
         <header className={styles.unitHero} style={themeStyle(theme) as CSSProperties}>
           <div className={styles.unitHeroCopy}>
             <div className={styles.levelHeroChips}>
-              <span className={styles.heroChip}>{level.code} · Unit {unit.number}</span>
+              <span className={styles.heroChip}>
+                {level.code} · {isVocab ? "Vocabulário" : isConversation ? "Conversa natural" : `Unit ${unit.number}`}
+              </span>
               <span className={styles.heroChip}>{active ? "Live now" : "Em breve"}</span>
             </div>
             <h1 className={styles.heroTitle}>{unit.title}</h1>
             <p className={styles.heroDescription}>{unit.description}</p>
             <div className={styles.unitHeroMeta}>
               <span>
-                <BookIcon size={17} /> {core} core lessons
+                <BookIcon size={17} /> {core} {isVocab ? "vocabulary" : isConversation ? "conversation" : "core"} lessons
               </span>
+              {isVocab && unit.vocabularyCount ? (
+                <span>
+                  <TargetIcon size={17} /> {unit.vocabularyCount} words
+                </span>
+              ) : null}
               <span>
-                <RepeatIcon size={17} /> 1 conversation review
+                <RepeatIcon size={17} /> {isVocab ? "1 checkpoint" : "1 conversation review"}
               </span>
             </div>
           </div>
@@ -105,9 +117,9 @@ export function UnitPage({ levelId, unitId }: UnitPageProps) {
             <section aria-labelledby="lessons-title">
               <div className={styles.sectionHead}>
                 <div>
-                  <p className={styles.eyebrow}>O caminho</p>
+                  <p className={styles.eyebrow}>{sectionEyebrow}</p>
                   <h2 id="lessons-title" className={styles.sectionTitle}>
-                    Lessons in this unit
+                    {sectionTitle}
                   </h2>
                 </div>
                 <p className={styles.sectionNote}>

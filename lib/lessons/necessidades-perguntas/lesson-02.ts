@@ -12,6 +12,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [67],
       pt: "ir",
       en: "to go",
       example: "Eu vou para casa.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [58],
       pt: "fazer",
       en: "to do, to make",
       example: "Eu faço café.",
@@ -26,6 +28,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [59],
       pt: "poder",
       en: "can, to be able to",
       example: "Eu posso ajudar.",
@@ -40,6 +43,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [71],
       pt: "dizer",
       en: "to say, to tell",
       example: "Eu digo “oi”.",
@@ -47,6 +51,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [87],
       pt: "vir",
       en: "to come",
       example: "Você vem hoje?",
@@ -54,6 +59,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [42],
       pt: "ver",
       en: "to see, to watch",
       example: "A gente vê o filme.",

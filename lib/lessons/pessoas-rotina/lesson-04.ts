@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [60],
       pt: "este",
       en: "this (masculine, near me)",
       example: "Este café está bom.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [63],
       pt: "esse",
       en: "this / that (masculine, near you)",
       example: "Esse livro é novo.",
@@ -33,6 +35,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [76],
       pt: "aquele",
       en: "that (masculine, over there)",
       example: "Aquele café é caro.",
@@ -47,6 +50,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [46],
       pt: "isso",
       en: "that / this (unnamed thing)",
       example: "Isso é bom.",
@@ -54,6 +58,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [152],
       pt: "isto",
       en: "this (unnamed thing, more formal)",
       example: "Isto é um livro.",

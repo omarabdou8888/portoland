@@ -17,8 +17,19 @@ export function LessonCard({ lesson }: LessonCardProps) {
   const { completed, hydrated } = useProgress();
   const available = lesson.status === "available";
   const done = hydrated && completed.has(lesson.id);
-  const review = lesson.kind === "review";
-  const numberLabel = review ? "Review" : `Lesson ${String(lesson.number).padStart(2, "0")}`;
+  const kind = lesson.kind ?? "core";
+  const review = kind === "review";
+  const checkpoint = kind === "checkpoint";
+  const vocab = kind === "vocab";
+  const repeatIcon = review || checkpoint;
+  const blueChip = review || checkpoint;
+  const numberLabel = review
+    ? "Review"
+    : checkpoint
+      ? "Checkpoint"
+      : vocab
+        ? `Vocabulário ${String(lesson.number).padStart(2, "0")}`
+        : `Lesson ${String(lesson.number).padStart(2, "0")}`;
   const stepCount = registry
     .flatMap((entry) => entry.lessons)
     .find((item) => item.id === lesson.id)?.steps.length;
@@ -27,12 +38,12 @@ export function LessonCard({ lesson }: LessonCardProps) {
     return (
       <article className={cx(styles.lessonCard, styles.lessonCardLocked)} aria-label={`${lesson.title} (coming soon)`}>
         <div className={styles.lessonNumber}>
-          <span>{review ? <RepeatIcon size={18} /> : String(lesson.number).padStart(2, "0")}</span>
+          <span>{repeatIcon ? <RepeatIcon size={18} /> : String(lesson.number).padStart(2, "0")}</span>
         </div>
         <div className={styles.lessonMain}>
           <div className={styles.lessonKicker}>
             <span>{numberLabel}</span>
-            <Chip tone={review ? "blue" : "yellow"}>Em breve</Chip>
+            <Chip tone={blueChip ? "blue" : "yellow"}>Em breve</Chip>
           </div>
           <h3 className={styles.lessonTitle}>{lesson.title}</h3>
           <p className={styles.lessonSubtitle}>{lesson.subtitle}</p>
@@ -53,12 +64,14 @@ export function LessonCard({ lesson }: LessonCardProps) {
       aria-label={`${done ? "Practice again" : "Start"} lesson: ${lesson.title}`}
     >
       <div className={styles.lessonNumber}>
-        <span>{done ? <CheckIcon size={22} /> : String(lesson.number).padStart(2, "0")}</span>
+        <span>
+          {done ? <CheckIcon size={22} /> : repeatIcon ? <RepeatIcon size={20} /> : String(lesson.number).padStart(2, "0")}
+        </span>
       </div>
       <div className={styles.lessonMain}>
         <div className={styles.lessonKicker}>
           <span>{numberLabel}</span>
-          {done ? <Chip tone="green">Completed</Chip> : <Chip tone="green">Available now</Chip>}
+          {done ? <Chip tone="green">Completed</Chip> : <Chip tone={blueChip ? "blue" : "green"}>Available now</Chip>}
         </div>
         <h3 className={styles.lessonTitle}>{lesson.title}</h3>
         <p className={styles.lessonSubtitle}>{lesson.subtitle}</p>

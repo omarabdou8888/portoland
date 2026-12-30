@@ -1,0 +1,160 @@
+import type { Lesson } from "@/lib/types";
+
+export const lesson: Lesson = {
+  id: "a1-v4-3-palavras-para-pensar-e-explicar",
+  steps: [
+    {
+      type: "context",
+      eyebrow: "Contexto",
+      title: "Um problema no projeto",
+      intro: "Read the dialogue. Notice the nouns used to explain a problem and give reasons.",
+      lines: [
+        {
+          speaker: "Ana",
+          pt: "Lucas, qual é o problema com o projeto da escola?",
+          en: "Lucas, what is the problem with the school project?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "O problema é a falta de tempo. A causa é simples: temos muitas coisas para fazer.",
+          en: "The problem is the lack of time. The cause is simple: we have many things to do.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Entendi. E qual é a razão para o atraso?",
+          en: "I see. And what is the reason for the delay?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Não há uma razão só. De certa forma, o processo é lento. O fato é que o estado do projeto é bom.",
+          en: "There isn't just one reason. In a way, the process is slow. The fact is that the state of the project is good.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Qual é o ponto principal? E qual é o assunto da reunião?",
+          en: "What is the main point? And what is the subject of the meeting?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "O assunto é a situação do projeto. Por exemplo, o fim do prazo é amanhã. Não há condição para mudar o prazo.",
+          en: "The subject is the situation of the project. For example, the end of the deadline is tomorrow. There is no condition to change the deadline.",
+        },
+        {
+          speaker: "Ana",
+          pt: "E qual é a questão? Há algum caso parecido?",
+          en: "And what is the issue? Is there a similar case?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Sim, há um caso parecido. Nesse caso, a causa foi a falta de acordo entre o grupo. De que maneira podemos resolver? Qual é o tipo de ajuda que você precisa?",
+          en: "Yes, there is a similar case. In that case, the cause was the lack of agreement in the group. In what way can we solve it? What kind of help do you need?",
+        },
+      ],
+      note: "Observe: o problema, a causa, a razão, a questão. These nouns are useful when you explain a situation or give reasons.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Situações e problemas",
+      hint: "O caso is a case or situation; a questão is a question, issue, or matter.",
+      items: [
+        { pt: "o caso", en: "case", partOfSpeech: ["noun"], gender: "m", ranks: [121] },
+        { pt: "o problema", en: "problem", partOfSpeech: ["noun"], gender: "m", ranks: [181] },
+        { pt: "a situação", en: "situation", partOfSpeech: ["noun"], gender: "f", ranks: [282] },
+        { pt: "a questão", en: "question, issue, matter", partOfSpeech: ["noun"], gender: "f", ranks: [283] },
+        { pt: "condição", en: "condition", partOfSpeech: ["noun"], gender: "f", ranks: [330] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Forma, exemplo e motivo",
+      hint: "A razão is a reason; a maneira and o modo are ways of doing something.",
+      items: [
+        { pt: "a forma", en: "form, way", partOfSpeech: ["noun"], gender: "f", ranks: [128] },
+        { pt: "o exemplo", en: "example", partOfSpeech: ["noun"], gender: "m", ranks: [136] },
+        { pt: "a maneira", en: "manner, way", partOfSpeech: ["noun"], gender: "f", ranks: [345] },
+        { pt: "o modo", en: "manner, mode, way", partOfSpeech: ["noun"], gender: "m", ranks: [357] },
+        { pt: "a razão", en: "reason", partOfSpeech: ["noun"], gender: "f", ranks: [358] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Sentido, ponto e fim",
+      hint: "Espécie means “kind”, “type”, or “species”.",
+      items: [
+        { pt: "o sentido", en: "meaning; sense; feeling", partOfSpeech: ["noun"], gender: "m", ranks: [351] },
+        { pt: "o ponto", en: "point, dot, period", partOfSpeech: ["noun"], gender: "m", ranks: [242] },
+        { pt: "o fim", en: "end, purpose", partOfSpeech: ["noun"], gender: "m", ranks: [245] },
+        { pt: "o tipo", en: "type, kind", partOfSpeech: ["noun"], gender: "m", ranks: [275] },
+        { pt: "espécie", en: "kind, type, species", partOfSpeech: ["noun"], gender: "f", ranks: [360] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Palavras de ligação",
+      hint: "A causa appears twice in the deck with the same meaning; here it is one card covering both rows.",
+      items: [
+        { pt: "fato", en: "fact", partOfSpeech: ["noun"], gender: "m", ranks: [240] },
+        { pt: "o estado", en: "state, condition", partOfSpeech: ["noun"], gender: "m", ranks: [126] },
+        { pt: "a causa", en: "cause", partOfSpeech: ["noun"], gender: "f", ranks: [343, 349] },
+        { pt: "o termo", en: "term", partOfSpeech: ["noun"], gender: "m", ranks: [393] },
+        { pt: "a linha", en: "line", partOfSpeech: ["noun"], gender: "f", ranks: [396] },
+        { pt: "a falta", en: "lack", partOfSpeech: ["noun"], gender: "f", ranks: [397] },
+      ],
+    },
+    {
+      type: "fill",
+      title: "Complete a frase sobre o atraso.",
+      hint: "This noun means “reason”.",
+      sentence: "Qual é a ___ para o atraso do projeto?",
+      options: ["razão", "linha", "espécie"],
+      answer: "razão",
+    },
+    {
+      type: "match",
+      title: "Match each word to its meaning.",
+      hint: "Pick a Portuguese item, then its English match.",
+      pairs: [
+        { pt: "o problema", en: "problem" },
+        { pt: "a situação", en: "situation" },
+        { pt: "o exemplo", en: "example" },
+        { pt: "a razão", en: "reason" },
+        { pt: "a causa", en: "cause" },
+        { pt: "o sentido", en: "meaning; sense" },
+      ],
+    },
+    {
+      type: "listen",
+      title: "Listen and choose what you hear.",
+      hint: "Press play as many times as you need.",
+      audio: "Qual é a razão para a falta de tempo no projeto?",
+      options: [
+        "Qual é a razão para a falta de tempo no projeto?",
+        "Qual é o exemplo de falta de tempo na escola?",
+        "Qual é a forma de resolver o problema do grupo?",
+        "Qual é o sentido da pergunta sobre o projeto?",
+      ],
+      answer: "Qual é a razão para a falta de tempo no projeto?",
+    },
+    {
+      type: "vocabBatch",
+      title: "Relembrando",
+      hint: "These connecting words come from the first lesson of this unit.",
+      recycle: true,
+      items: [
+        { pt: "mas", en: "but", partOfSpeech: ["conjunction"] },
+        { pt: "porque", en: "because", partOfSpeech: ["conjunction"] },
+        { pt: "então", en: "then, so", partOfSpeech: ["adverb", "conjunction"] },
+        { pt: "só", en: "only, just", partOfSpeech: ["adverb"] },
+        { pt: "muito", en: "very, much, many", partOfSpeech: ["adverb", "pronoun"] },
+      ],
+    },
+    {
+      type: "wordbank",
+      title: "Use it: build the sentence “The problem is simple and the cause is the lack of time.”",
+      hint: "Start with O problema é simples and connect the two ideas with e.",
+      source: "The problem is simple and the cause is the lack of time.",
+      tokens: ["tempo.", "O", "problema", "é", "simples", "e", "a", "causa", "está", "na", "falta", "de", "razão"],
+      answer: "O problema é simples e a causa está na falta de tempo.",
+    },
+  ],
+};

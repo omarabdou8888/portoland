@@ -6,30 +6,58 @@ export interface VocabCard {
   lessonId: string;
   pt: string;
   en: string;
-  example: string;
-  exampleEn: string;
+  /** Optional: compact vocabulary cards may omit an example sentence. */
+  example?: string;
+  exampleEn?: string;
+  partOfSpeech?: string[];
+  gender?: "m" | "f" | "m/f";
+}
+
+export function vocabCardId(lessonId: string, pt: string, key?: string): string {
+  return `${lessonId}:${key ?? normalizeAnswer(pt).replace(/\s+/g, "-")}`;
 }
 
 function buildVocab(): VocabCard[] {
-  const seen = new Set<string>();
+  const seenPhrase = new Set<string>();
+  const seenCardIds = new Set<string>();
   const cards: VocabCard[] = [];
 
   for (const entry of registry) {
     for (const lesson of entry.lessons) {
       for (const step of lesson.steps) {
-        if (step.type !== "vocab") continue;
-        // Keep accents in the dedupe key so distinct words like "a" and "à" both get cards.
-        const key = step.pt.trim().toLowerCase();
-        if (!key || seen.has(key)) continue;
-        seen.add(key);
-        cards.push({
-          id: `${lesson.id}:${normalizeAnswer(step.pt).replace(/\s+/g, "-")}`,
-          lessonId: lesson.id,
-          pt: step.pt,
-          en: step.en,
-          example: step.example,
-          exampleEn: step.exampleEn,
-        });
+        if (step.type === "vocab") {
+          // Keep accents in the dedupe key so distinct words like "a" and "à" both get cards.
+          const key = step.pt.trim().toLowerCase();
+          if (!key || seenPhrase.has(key)) continue;
+          seenPhrase.add(key);
+          const id = vocabCardId(lesson.id, step.pt);
+          if (seenCardIds.has(id)) continue;
+          seenCardIds.add(id);
+          cards.push({
+            id,
+            lessonId: lesson.id,
+            pt: step.pt,
+            en: step.en,
+            example: step.example,
+            exampleEn: step.exampleEn,
+          });
+        } else if (step.type === "vocabBatch" && !step.recycle) {
+          for (const item of step.items) {
+            const id = vocabCardId(lesson.id, item.pt, item.key);
+            if (seenCardIds.has(id)) continue;
+            seenCardIds.add(id);
+            cards.push({
+              id,
+              lessonId: lesson.id,
+              pt: item.pt,
+              en: item.en,
+              example: item.example,
+              exampleEn: item.exampleEn,
+              partOfSpeech: item.partOfSpeech,
+              gender: item.gender,
+            });
+          }
+        }
       }
     }
   }

@@ -1,0 +1,166 @@
+import type { Lesson } from "@/lib/types";
+
+export const lesson: Lesson = {
+  id: "a1-v4-2-lugar-tempo-e-ligacao",
+  steps: [
+    {
+      type: "context",
+      eyebrow: "Contexto",
+      title: "Procurando o cinema",
+      intro: "Read the dialogue. Notice the words that show place, time, and connection.",
+      lines: [
+        {
+          speaker: "Ana",
+          pt: "Lucas, você sabe onde fica o cinema? Estou aqui perto da praça, mas não encontro o caminho.",
+          en: "Lucas, do you know where the movie theater is? I'm here near the square, but I can't find the way.",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Fica ali, entre o banco e a igreja. Não é longe: é só seguir em frente, até o semáforo.",
+          en: "It's there, between the bank and the church. It's not far: just go straight ahead, up to the traffic light.",
+        },
+        {
+          speaker: "Ana",
+          pt: "E depois? Viro à direita ou à esquerda?",
+          en: "And then? Do I turn right or left?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Vira à direita. O cinema fica bem em frente, ao lado de uma livraria. Não fica dentro do shopping, fica na rua principal.",
+          en: "Turn right. The theater is right in front, next to a bookstore. It's not inside the mall, it's on the main street.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Ah, entendi. E tem algum lugar para comer por aqui? Estou com fome.",
+          en: "Ah, I see. And is there somewhere to eat around here? I'm hungry.",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Tem um café ótimo lá na esquina. Eu passo por ele todos os dias desde as oito, durante o trabalho. Enquanto você espera o filme, você pode comer algo.",
+          en: "There's a great café there on the corner. I go past it every day from eight, during work. While you wait for the movie, you can eat something.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Boa ideia. Você vai ao cinema também? Quanto custa a entrada?",
+          en: "Good idea. Are you going to the movies too? How much is the ticket?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Eu não vou hoje, mas talvez amanhã. A entrada não é cara: custa apenas vinte reais. Nada contra o cinema, mas hoje eu prefiro ficar em casa, embora o filme seja ótimo! Apesar disso, eu vou lá depois.",
+          en: "I'm not going today, but maybe tomorrow. The ticket isn't expensive: it costs only twenty reais. Nothing against the movies, but today I prefer to stay home, although the film is great! Despite that, I'll go there later.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Você pode ir a pé: através da praça, você chega em cinco minutos. Além disso, o caminho é bonito. Até logo!",
+          en: "You can walk: through the square, you arrive in five minutes. Besides, the way is beautiful. See you soon!",
+        },
+      ],
+      note: "Observe: aqui, aí, ali, lá show place; antes, durante, desde, logo, até show time; entre, contra, através, além show relationship.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Aqui, aí, ali e lá",
+      hint: "Aqui is close to the speaker; aí is close to the listener; ali and lá are a little farther away.",
+      items: [
+        { pt: "aqui", en: "here", partOfSpeech: ["adverb"], ranks: [119] },
+        { pt: "aí", en: "there (near the listener)", partOfSpeech: ["adverb"], ranks: [158] },
+        { pt: "ali", en: "there, over there", partOfSpeech: ["adverb"], ranks: [293] },
+        { pt: "lá", en: "there, over there (farther)", partOfSpeech: ["adverb"], ranks: [145] },
+        { pt: "dentro", en: "inside, within", partOfSpeech: ["adverb"], ranks: [179] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Tempo e limite",
+      hint: "Desde means “since” or “from”; logo means “soon” or “right away”.",
+      items: [
+        { pt: "antes", en: "before", partOfSpeech: ["adverb"], ranks: [140] },
+        { pt: "durante", en: "during", partOfSpeech: ["preposition"], ranks: [147] },
+        { pt: "desde", en: "since, from", partOfSpeech: ["preposition"], ranks: [153] },
+        { pt: "logo", en: "soon, right away", partOfSpeech: ["adverb"], ranks: [300] },
+        { pt: "até", en: "until, up to, even", partOfSpeech: ["preposition"], ranks: [43] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Entre, através e além",
+      hint: "Através de means “through”; além de means “beyond” or “in addition to”.",
+      items: [
+        { pt: "entre", en: "between, among", partOfSpeech: ["preposition"], ranks: [52] },
+        { pt: "meio", en: "middle; half; means", partOfSpeech: ["noun", "adverb"], ranks: [118] },
+        { pt: "contra", en: "against", partOfSpeech: ["preposition"], ranks: [155] },
+        { pt: "através", en: "through, by way of", partOfSpeech: ["adverb"], ranks: [289] },
+        { pt: "além", en: "beyond, in addition to", partOfSpeech: ["adverb"], ranks: [185] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Quantidade e ligação",
+      hint: "Embora and apesar introduce a contrast: “although” or “despite”.",
+      items: [
+        { pt: "quanto?", en: "how much?", partOfSpeech: ["pronoun"], ranks: [162] },
+        { pt: "nada", en: "nothing", partOfSpeech: ["pronoun"], ranks: [164] },
+        { pt: "apenas", en: "only, just", partOfSpeech: ["adverb"], ranks: [123] },
+        { pt: "nem", en: "neither, nor, not even", partOfSpeech: ["conjunction"], ranks: [132] },
+        { pt: "enquanto", en: "while", partOfSpeech: ["conjunction"], ranks: [258] },
+        { pt: "embora", en: "although, even though", partOfSpeech: ["conjunction"], ranks: [279] },
+        { pt: "apesar", en: "despite, even though", partOfSpeech: ["preposition"], ranks: [333] },
+      ],
+    },
+    {
+      type: "fill",
+      title: "Complete a frase sobre o cinema.",
+      hint: "The bank is between the school and the church.",
+      sentence: "O banco fica ___ a escola e a igreja.",
+      options: ["entre", "até", "durante"],
+      answer: "entre",
+    },
+    {
+      type: "match",
+      title: "Match each word to its meaning.",
+      hint: "Pick a Portuguese item, then its English match.",
+      pairs: [
+        { pt: "aqui", en: "here" },
+        { pt: "ali", en: "there, over there" },
+        { pt: "antes", en: "before" },
+        { pt: "durante", en: "during" },
+        { pt: "entre", en: "between" },
+        { pt: "enquanto", en: "while" },
+      ],
+    },
+    {
+      type: "listen",
+      title: "Listen and choose what you hear.",
+      hint: "Press play as many times as you need.",
+      audio: "O cinema fica ali, entre o banco e a igreja.",
+      options: [
+        "O cinema fica ali, entre o banco e a igreja.",
+        "O cinema fica aqui, dentro do banco e da igreja.",
+        "O café fica lá, entre a escola e o cinema.",
+        "O banco fica aí, atrás da igreja e do cinema.",
+      ],
+      answer: "O cinema fica ali, entre o banco e a igreja.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Relembrando",
+      hint: "These city words come from the previous vocabulary unit.",
+      recycle: true,
+      items: [
+        { pt: "o centro", en: "center, downtown", partOfSpeech: ["noun"], gender: "m" },
+        { pt: "a igreja", en: "church", partOfSpeech: ["noun"], gender: "f" },
+        { pt: "o caminho", en: "path, way", partOfSpeech: ["noun"], gender: "m" },
+        { pt: "a frente", en: "front", partOfSpeech: ["noun"], gender: "f" },
+        { pt: "a via", en: "road, way", partOfSpeech: ["noun"], gender: "f" },
+      ],
+    },
+    {
+      type: "wordbank",
+      title: "Use it: build the sentence “The theater is there, between the school and the church.”",
+      hint: "Start with O teatro fica ali and use entre a escola e a igreja.",
+      source: "The theater is there, between the school and the church.",
+      tokens: ["igreja.", "O", "teatro", "fica", "ali,", "entre", "a", "escola", "e", "a", "lá"],
+      answer: "O teatro fica ali, entre a escola e a igreja.",
+    },
+  ],
+};

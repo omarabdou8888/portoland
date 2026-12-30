@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [399],
       pt: "comer",
       en: "to eat",
       example: "Eu como bem.",
@@ -26,6 +27,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [317],
       pt: "entender",
       en: "to understand",
       example: "Eu entendo inglês.",
@@ -33,6 +35,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [265],
       pt: "escrever",
       en: "to write",
       example: "Eu escrevo em português.",
@@ -40,6 +43,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [342],
       pt: "abrir",
       en: "to open",
       example: "A loja abre hoje.",

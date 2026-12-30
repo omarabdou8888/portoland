@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [133],
       pt: "hoje",
       en: "today",
       example: "Eu estou em casa hoje.",
@@ -26,6 +27,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [96],
       pt: "sempre",
       en: "always",
       example: "Eu sempre bebo café.",
@@ -33,6 +35,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [177],
       pt: "nunca",
       en: "never",
       example: "Eu nunca bebo leite.",
@@ -47,6 +50,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [70],
       pt: "já",
       en: "already; now",
       example: "Eu já estou em casa.",
@@ -54,6 +58,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [45],
       pt: "ainda",
       en: "still; yet",
       example: "Eu ainda não sei.",

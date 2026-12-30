@@ -1,0 +1,140 @@
+import type { Lesson } from "@/lib/types";
+
+export const lesson: Lesson = {
+  id: "a1-conv-1-reacoes-do-dia-a-dia",
+  steps: [
+    {
+      type: "context",
+      eyebrow: "Conversa natural",
+      title: "Novidades da escola",
+      intro: "Read the dialogue. Notice how Ana and Lucas react to news in short, natural ways.",
+      lines: [
+        {
+          speaker: "Ana",
+          pt: "Lucas, você viu que a escola vai ter uma festa na sexta?",
+          en: "Lucas, did you see that the school is having a party on Friday?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Pois é! Eu soube ontem. Que legal!",
+          en: "Yeah, that's right! I heard yesterday. How cool!",
+        },
+        {
+          speaker: "Ana",
+          pt: "Sério? E você vai?",
+          en: "Really? And are you going?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Vou sim. Você pode levar a música?",
+          en: "Yes, I am. Can you bring the music?",
+        },
+        {
+          speaker: "Ana",
+          pt: "Pode deixar. Eu levo as caixas de som. Mas você soube do ingresso?",
+          en: "Leave it to me. I'll bring the speakers. But did you hear about the ticket?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Não. O que aconteceu?",
+          en: "No. What happened?",
+        },
+        {
+          speaker: "Ana",
+          pt: "A escola aumentou o preço! Que absurdo! A entrada era de graça no ano passado.",
+          en: "The school raised the price! How outrageous! Admission was free last year.",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Pois é. Mas vamos resolver isso juntos. Pode deixar que eu falo com a direção.",
+          en: "Yeah. But let's sort that out together. Leave it to me and I'll talk to the administration.",
+        },
+      ],
+      note: "Register: Pois é, Pode deixar, Que legal!, Sério?, and Que absurdo! are neutral to informal and very common in Brazilian Portuguese. Use them in conversation, not in formal writing.",
+    },
+    {
+      type: "vocab",
+      pt: "Pois é.",
+      en: "Yeah, that's right; that's how it is.",
+      example: "Pois é, a vida é assim.",
+      exampleEn: "Yeah, that's how life is.",
+    },
+    {
+      type: "vocab",
+      pt: "Pode deixar.",
+      en: "Leave it to me; I'll take care of it.",
+      example: "Pode deixar, eu ajudo você.",
+      exampleEn: "Leave it to me, I'll help you.",
+    },
+    {
+      type: "vocab",
+      pt: "Que legal!",
+      en: "How cool! That's great!",
+      example: "Que legal! Você passou no teste!",
+      exampleEn: "How cool! You passed the test!",
+    },
+    {
+      type: "vocab",
+      pt: "Sério?",
+      en: "Really? Seriously?",
+      example: "Sério? Você vai viajar amanhã?",
+      exampleEn: "Really? You're traveling tomorrow?",
+    },
+    {
+      type: "vocab",
+      pt: "Que absurdo!",
+      en: "How outrageous! That's ridiculous!",
+      example: "Que absurdo! O preço está muito alto.",
+      exampleEn: "That's ridiculous! The price is too high.",
+    },
+    {
+      type: "match",
+      title: "Match each reaction to what it expresses.",
+      hint: "Pick a Portuguese expression, then its English match.",
+      pairs: [
+        { pt: "Pois é.", en: "Yeah, that's right." },
+        { pt: "Pode deixar.", en: "Leave it to me." },
+        { pt: "Que legal!", en: "How cool!" },
+        { pt: "Sério?", en: "Really?" },
+        { pt: "Que absurdo!", en: "How outrageous!" },
+      ],
+    },
+    {
+      type: "choice",
+      title: "Which expression means “Leave it to me”?",
+      hint: "You say it when you will take care of something.",
+      options: ["Pode deixar.", "Pois é.", "Que absurdo!"],
+      answer: "Pode deixar.",
+    },
+    {
+      type: "fill",
+      title: "Complete a reação com a expressão certa.",
+      hint: "Ana is happy about good news.",
+      sentence: "___! Você ganhou o prêmio!",
+      options: ["Que legal", "Que absurdo", "Pode deixar"],
+      answer: "Que legal",
+    },
+    {
+      type: "listen",
+      title: "Listen and choose what you hear.",
+      hint: "Press play as many times as you need.",
+      audio: "Pois é, a vida é assim.",
+      options: [
+        "Pois é, a vida é assim.",
+        "Pode deixar, eu ajudo você.",
+        "Que legal! Você passou no teste!",
+        "Que absurdo! O preço está muito alto.",
+      ],
+      answer: "Pois é, a vida é assim.",
+    },
+    {
+      type: "type",
+      title: "Translate into Portuguese: “Really?”",
+      hint: "Use the one-word reaction with an accent.",
+      source: "Really?",
+      placeholder: "S...",
+      answer: "Sério?",
+      accept: ["Sério?", "Sério", "Serio?", "Serio"],
+    },
+  ],
+};

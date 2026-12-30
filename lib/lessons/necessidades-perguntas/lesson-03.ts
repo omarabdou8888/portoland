@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [328],
       pt: "sim",
       en: "yes",
       example: "Sim, por favor.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [39],
       pt: "também",
       en: "also, too",
       example: "Eu também.",

@@ -23,7 +23,14 @@ export function LessonTopBar({ level, unit, lesson, currentStep, totalSteps }: L
           </Link>
           <div className={styles.topBarTitle}>
             <p className={styles.topBarKicker}>
-              {level.code} · Unit {unit.number} · {lesson.kind === "review" ? "Review" : `Lesson ${lesson.number}`}
+              {level.code} · Unit {unit.number} ·{" "}
+              {lesson.kind === "review"
+                ? "Review"
+                : lesson.kind === "checkpoint"
+                  ? "Checkpoint"
+                  : lesson.kind === "vocab"
+                    ? `Vocabulário ${String(lesson.number).padStart(2, "0")}`
+                    : `Lesson ${lesson.number}`}
             </p>
             <p className={styles.topBarLesson}>{lesson.title}</p>
           </div>

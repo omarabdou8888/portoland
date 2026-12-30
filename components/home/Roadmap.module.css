@@ -323,6 +323,11 @@
   line-height: 1.55;
 }
 
+.trackSection + .trackSection {
+  border-top: 1.5px dashed var(--line);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
 /* Unit cards */
 .unitGrid {
   display: grid;

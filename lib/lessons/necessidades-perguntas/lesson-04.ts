@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [95],
       pt: "quem",
       en: "who",
       example: "Quem é ela?",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [84],
       pt: "onde",
       en: "where",
       example: "Onde você mora?",
@@ -26,6 +28,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [40],
       pt: "quando",
       en: "when",
       example: "Quando você vem?",
@@ -33,6 +36,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [55],
       pt: "como",
       en: "how",
       example: "Como você está?",
@@ -47,6 +51,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [97],
       pt: "qual",
       en: "which; what (before a noun)",
       example: "Qual é o seu nome?",

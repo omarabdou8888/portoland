@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [124],
       pt: "falar",
       en: "to speak, to talk",
       example: "Eu falo português.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [243],
       pt: "trabalhar",
       en: "to work",
       example: "Eu trabalho em casa.",
@@ -26,6 +28,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [470],
       pt: "estudar",
       en: "to study",
       example: "A Ana estuda português.",
@@ -54,6 +57,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [268],
       pt: "usar",
       en: "to use",
       example: "A gente usa o livro.",

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [91],
       pt: "meu",
       en: "my (masculine)",
       example: "Meu café está bom.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [54],
       pt: "seu",
       en: "your / his / her (masculine)",
       example: "Seu livro é novo?",
@@ -33,6 +35,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [108],
       pt: "nosso",
       en: "our (masculine)",
       example: "Nosso país é grande.",

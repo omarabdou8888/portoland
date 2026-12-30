@@ -16,8 +16,23 @@ import { unit as nuancesSubjuntivo } from "@/lib/lessons/nuances-subjuntivo/unit
 import { unit as hipotesesArgumentos } from "@/lib/lessons/hipoteses-argumentos/unit";
 import { unit as narrarRelatarRetomar } from "@/lib/lessons/narrar-relatar-retomar/unit";
 import { unit as soarNatural } from "@/lib/lessons/soar-natural/unit";
+import { unit as a1VocabPessoasCorpo } from "@/lib/lessons/a1-v1-pessoas-corpo/unit";
+import { unit as a1VocabBichosComidaCasa } from "@/lib/lessons/a1-v2-bichos-comida-casa/unit";
+import { unit as a1VocabRotinaCidadeLugares } from "@/lib/lessons/a1-v3-rotina-cidade-lugares/unit";
+import { unit as a1VocabPalavrasQueLigam } from "@/lib/lessons/a1-v4-palavras-que-ligam/unit";
+import { unit as a1ConversaNatural } from "@/lib/lessons/a1-conversa-natural/unit";
 
-export const a1Units: Unit[] = [primeiroContato, pessoasRotina, necessidadesPerguntas, ondeQuando];
+export const a1Units: Unit[] = [
+  primeiroContato,
+  pessoasRotina,
+  necessidadesPerguntas,
+  ondeQuando,
+  a1VocabPessoasCorpo,
+  a1VocabBichosComidaCasa,
+  a1VocabRotinaCidadeLugares,
+  a1VocabPalavrasQueLigam,
+  a1ConversaNatural,
+];
 
 export const a2Units: Unit[] = [diaADiaPlanos, historiasPlanos, naRuaCompras, necessidadesOpinioes];
 
@@ -117,13 +132,26 @@ export function findLessonMeta(lessonId: string): { level: Level; unit: Unit; le
 }
 
 export function coreLessonCount(unit: Unit): number {
-  if (unit.status === "available") return unit.lessons.filter((l) => l.kind !== "review").length;
+  if (unit.status === "available") {
+    return unit.lessons.filter((l) => l.kind !== "review" && l.kind !== "checkpoint").length;
+  }
   return unit.plannedCoreLessons ?? 0;
 }
 
 export function totalLessonCount(unit: Unit): number {
   if (unit.status === "available") return unit.lessons.length;
   return (unit.plannedCoreLessons ?? 0) + (unit.plannedReview === false ? 0 : 1);
+}
+
+export function unitTrack(unit: Unit): "grammar" | "vocab" | "conversation" {
+  return unit.track ?? "grammar";
+}
+
+export function unitsByTrack(level: Level): { track: "grammar" | "vocab" | "conversation"; units: Unit[] }[] {
+  const tracks: ("grammar" | "vocab" | "conversation")[] = ["grammar", "vocab", "conversation"];
+  return tracks
+    .map((track) => ({ track, units: level.units.filter((unit) => unitTrack(unit) === track) }))
+    .filter((group) => group.units.length > 0);
 }
 
 export function levelLessonCount(level: Level): number {

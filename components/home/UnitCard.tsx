@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { Level, Unit } from "@/lib/types";
-import { coreLessonCount, totalLessonCount } from "@/lib/levels";
+import { coreLessonCount, totalLessonCount, unitTrack } from "@/lib/levels";
 import { getUnitTheme, themeStyle } from "@/lib/unitTheme";
 import { useProgress } from "@/lib/useProgress";
 import { cx } from "@/lib/cx";
@@ -23,6 +23,20 @@ export function UnitCard({ level, unit }: UnitCardProps) {
   const active = unit.status === "available";
   const core = coreLessonCount(unit);
   const total = totalLessonCount(unit);
+  const track = unitTrack(unit);
+  const isVocab = track === "vocab";
+  const isConversation = track === "conversation";
+  const topLabel = isVocab
+    ? `Vocabulário · ${String(unit.number).padStart(2, "0")}`
+    : isConversation
+      ? "Conversa natural"
+      : `Parada ${String(unit.number).padStart(2, "0")}`;
+  const primaryMeta = isVocab
+    ? `${core} vocabulary lessons${unit.vocabularyCount ? ` · ${unit.vocabularyCount} words` : ""}`
+    : isConversation
+      ? `${core} conversation lessons`
+      : `${core} core lessons`;
+  const endMeta = isVocab ? "+ checkpoint" : "+ review";
 
   return (
     <Link
@@ -32,7 +46,7 @@ export function UnitCard({ level, unit }: UnitCardProps) {
       aria-label={`Unit ${unit.number}: ${unit.title}`}
     >
       <div className={styles.unitTop}>
-        <span className={styles.unitNumber}>Parada {String(unit.number).padStart(2, "0")}</span>
+        <span className={styles.unitNumber}>{topLabel}</span>
         <span className={styles.unitStamp} aria-hidden="true">
           {theme.emoji} {theme.stamp}
         </span>
@@ -47,8 +61,8 @@ export function UnitCard({ level, unit }: UnitCardProps) {
 
       <div className={styles.unitFooter}>
         <div className={styles.unitMeta}>
-          <span>{core} core lessons</span>
-          <span>+ review</span>
+          <span>{primaryMeta}</span>
+          <span>{endMeta}</span>
         </div>
         {active ? (
           <span className={styles.unitStatusLive}>

@@ -5,6 +5,7 @@ export const lesson: Lesson = {
   steps: [
     {
       type: "vocab",
+      ranks: [260],
       pt: "o livro",
       en: "the book",
       example: "O livro é bom.",
@@ -19,6 +20,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [125],
       pt: "o país",
       en: "the country",
       example: "O Brasil é um país grande.",
@@ -26,6 +28,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [131],
       pt: "a cidade",
       en: "the city",
       example: "O Rio é uma cidade bonita.",
@@ -33,6 +36,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [101],
       pt: "o homem",
       en: "the man",
       example: "O homem é simpático.",
@@ -40,6 +44,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [156],
       pt: "a mulher",
       en: "the woman",
       example: "A mulher é simpática.",

@@ -15,6 +15,11 @@ import { unitEntry as nuancesSubjuntivo } from "./nuances-subjuntivo";
 import { unitEntry as hipotesesArgumentos } from "./hipoteses-argumentos";
 import { unitEntry as narrarRelatarRetomar } from "./narrar-relatar-retomar";
 import { unitEntry as soarNatural } from "./soar-natural";
+import { unitEntry as a1VocabPessoasCorpo } from "./a1-v1-pessoas-corpo";
+import { unitEntry as a1VocabBichosComidaCasa } from "./a1-v2-bichos-comida-casa";
+import { unitEntry as a1VocabRotinaCidadeLugares } from "./a1-v3-rotina-cidade-lugares";
+import { unitEntry as a1VocabPalavrasQueLigam } from "./a1-v4-palavras-que-ligam";
+import { unitEntry as a1ConversaNatural } from "./a1-conversa-natural";
 
 export const registry = [
   primeiroContato,
@@ -34,4 +39,9 @@ export const registry = [
   hipotesesArgumentos,
   narrarRelatarRetomar,
   soarNatural,
+  a1VocabPessoasCorpo,
+  a1VocabBichosComidaCasa,
+  a1VocabRotinaCidadeLugares,
+  a1VocabPalavrasQueLigam,
+  a1ConversaNatural,
 ];

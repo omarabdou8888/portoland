@@ -19,6 +19,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [47],
       pt: "grande",
       en: "big, large",
       example: "O país é grande.",
@@ -26,6 +27,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [160],
       pt: "pequeno",
       en: "small",
       example: "O livro é pequeno.",
@@ -33,6 +35,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [85],
       pt: "novo",
       en: "new",
       example: "O carro é novo.",
@@ -40,6 +43,7 @@ export const lesson: Lesson = {
     },
     {
       type: "vocab",
+      ranks: [365],
       pt: "velho",
       en: "old",
       example: "O carro é velho.",

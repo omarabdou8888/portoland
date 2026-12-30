@@ -1,0 +1,156 @@
+import type { Lesson } from "@/lib/types";
+
+export const lesson: Lesson = {
+  id: "a1-v1-6-nuances",
+  steps: [
+    {
+      type: "context",
+      eyebrow: "Contexto",
+      title: "Planejando a viagem",
+      intro: "Read the dialogue. Notice the words for quantity, order, and possibility.",
+      lines: [
+        {
+          speaker: "Ana",
+          pt: "Você tem algum plano para o primeiro dia de viagem?",
+          en: "Do you have any plan for the first day of the trip?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Tenho poucos planos. Qualquer lugar é bom, desde que seja perto do mar.",
+          en: "I have few plans. Any place is fine, as long as it is near the sea.",
+        },
+        {
+          speaker: "Ana",
+          pt: "E no segundo dia?",
+          en: "And on the second day?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "No segundo dia, cada pessoa escolhe um destino diferente. É possível visitar o centro histórico ou ficar na praia.",
+          en: "On the second day, each person chooses a different destination. It is possible to visit the historic center or stay at the beach.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Talvez seja mais difícil à noite, não é?",
+          en: "Maybe it is more difficult at night, right?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "É verdade. Mas nada é impossível — só precisamos de um bom plano!",
+          en: "That's true. But nothing is impossible — we just need a good plan!",
+        },
+      ],
+      note: "Observe: pouco, menos, tal, tão, nenhum, outro, todo, primeiro, segundo, cada, qualquer. Quantifiers and ordinal numbers help you talk about amount and order.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Quantidade",
+      hint: "These words tell you how much or how many.",
+      items: [
+        { pt: "pouco", en: "a little, few, not much", partOfSpeech: ["adjective", "adverb", "pronoun"], ranks: [100] },
+        { pt: "menos", en: "less, fewer", partOfSpeech: ["adverb", "adjective"], ranks: [134] },
+        { pt: "tal", en: "such, so-and-so", partOfSpeech: ["adjective"], ranks: [142] },
+        { pt: "tão", en: "so, as", partOfSpeech: ["adverb"], ranks: [175] },
+        { pt: "nenhum", en: "none, not any", partOfSpeech: ["pronoun", "adjective"], ranks: [273] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Todo e cada um",
+      hint: "Use these words to talk about all, each, and order.",
+      items: [
+        { pt: "outro", en: "other, another", partOfSpeech: ["adjective", "pronoun"], ranks: [64] },
+        { pt: "todo", en: "all, every, whole", partOfSpeech: ["adjective", "pronoun"], ranks: [68] },
+        { pt: "primeiro", en: "first", partOfSpeech: ["adjective", "noun"], ranks: [78] },
+        { pt: "segundo", en: "second; according to", partOfSpeech: ["adjective", "noun"], ranks: [127] },
+        { pt: "cada", en: "each, every", partOfSpeech: ["adjective", "pronoun"], ranks: [129] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Qualquer e possível",
+      hint: "These words help you talk about options and plans.",
+      items: [
+        { pt: "qualquer", en: "any, whichever", partOfSpeech: ["adjective", "pronoun"], ranks: [130] },
+        { pt: "real", en: "real, actual; royal", partOfSpeech: ["adjective"], ranks: [276] },
+        { pt: "possível", en: "possible", partOfSpeech: ["adjective"], ranks: [284] },
+        { pt: "final", en: "final, ending, end", partOfSpeech: ["adjective", "noun"], gender: "m", ranks: [353] },
+        { pt: "plano", en: "plan; flat, smooth", partOfSpeech: ["noun", "adjective"], gender: "m", ranks: [374] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Força e necessidade",
+      hint: "These words describe strength, importance, and difficulty.",
+      items: [
+        { pt: "forte", en: "strong, loud", partOfSpeech: ["adjective"], ranks: [347] },
+        { pt: "santo", en: "saint, holy", partOfSpeech: ["adjective", "noun"], ranks: [382] },
+        { pt: "necessário", en: "necessary", partOfSpeech: ["adjective"], ranks: [389] },
+        { pt: "difícil", en: "difficult, hard", partOfSpeech: ["adjective"], ranks: [463] },
+        { pt: "pessoal", en: "personal; personnel", partOfSpeech: ["adjective"], ranks: [471] },
+      ],
+    },
+    {
+      type: "fill",
+      title: "Complete a frase sobre a viagem.",
+      hint: "This ordinal number comes after primeiro.",
+      sentence: "No ___ dia, cada pessoa escolhe um destino.",
+      options: ["segundo", "qualquer", "nenhum"],
+      answer: "segundo",
+    },
+    {
+      type: "choice",
+      title: "Which word completes “___ pessoa escolhe um destino”?",
+      hint: "We need a word that means “each” and goes with a singular noun.",
+      options: ["Cada", "Nenhum", "Pouco"],
+      answer: "Cada",
+    },
+    {
+      type: "match",
+      title: "Match each word to its meaning.",
+      hint: "Pick a Portuguese item, then its English match.",
+      pairs: [
+        { pt: "pouco", en: "a little, few" },
+        { pt: "outro", en: "other, another" },
+        { pt: "qualquer", en: "any, whichever" },
+        { pt: "possível", en: "possible" },
+        { pt: "necessário", en: "necessary" },
+        { pt: "difícil", en: "difficult" },
+      ],
+    },
+    {
+      type: "listen",
+      title: "Listen and choose what you hear.",
+      hint: "Press play as many times as you need.",
+      audio: "Cada pessoa tem um plano diferente.",
+      options: [
+        "Cada pessoa tem um plano diferente.",
+        "Nenhuma pessoa tem um plano possível.",
+        "Qualquer pessoa precisa de um plano real.",
+        "Outro dia, cada pessoa escolhe um destino.",
+      ],
+      answer: "Cada pessoa tem um plano diferente.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Relembrando",
+      hint: "These adjectives come from the previous lesson.",
+      recycle: true,
+      items: [
+        { pt: "melhor", en: "better, best", partOfSpeech: ["adjective"] },
+        { pt: "último", en: "last, final", partOfSpeech: ["adjective"] },
+        { pt: "importante", en: "important", partOfSpeech: ["adjective"] },
+        { pt: "diferente", en: "different", partOfSpeech: ["adjective"] },
+        { pt: "antigo", en: "ancient, old, former", partOfSpeech: ["adjective"] },
+      ],
+    },
+    {
+      type: "wordbank",
+      title: "Use it: build the sentence “It is possible, but it is difficult.”",
+      hint: "Start with É possível and use mas to contrast.",
+      source: "It is possible, but it is difficult.",
+      tokens: ["difícil.", "É", "possível,", "mas", "é", "fácil", "necessário"],
+      answer: "É possível, mas é difícil.",
+    },
+  ],
+};

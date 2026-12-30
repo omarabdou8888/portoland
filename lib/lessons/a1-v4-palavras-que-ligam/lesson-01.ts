@@ -1,0 +1,156 @@
+import type { Lesson } from "@/lib/types";
+
+export const lesson: Lesson = {
+  id: "a1-v4-1-pecas-da-frase",
+  steps: [
+    {
+      type: "context",
+      eyebrow: "Contexto",
+      title: "Organizando a festa da escola",
+      intro: "Read the dialogue. Notice the small words that connect ideas: e, ou, mas, porque, então, depois.",
+      lines: [
+        {
+          speaker: "Ana",
+          pt: "Oi, Lucas! Você vai à festa da escola amanhã?",
+          en: "Hi, Lucas! Are you going to the school party tomorrow?",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Eu quero muito ir, mas tenho um problema: não sei se posso chegar cedo.",
+          en: "I really want to go, but I have a problem: I don't know if I can arrive early.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Não se preocupe, porque a festa começa às oito e você pode chegar depois.",
+          en: "Don't worry, because the party starts at eight and you can arrive later.",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Então tudo bem. E o que eu levo? Eu só tenho refrigerante aqui.",
+          en: "Then it's fine. And what should I bring? I only have soda here.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Pode trazer refrigerante ou suco, e também algo para comer, se você quiser.",
+          en: "You can bring soda or juice, and also something to eat, if you want.",
+        },
+        {
+          speaker: "Lucas",
+          pt: "Há uma coisa que eu preciso lhe dizer: eu não sei bem o que colocar sobre a música.",
+          en: "There is one thing I need to tell you: I don't really know what to put about the music.",
+        },
+        {
+          speaker: "Ana",
+          pt: "Assim está ótimo! Mesmo uma playlist simples basta. Agora eu preciso ir, mas depois eu lhe mando uma mensagem.",
+          en: "That's great! Even a simple playlist is enough. Now I need to go, but afterwards I'll send you a message.",
+        },
+      ],
+      note: "Observe: e adds information, ou gives a choice, mas shows contrast, porque gives a reason, então shows a result, and depois shows what comes next.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Artigos e ligações básicas",
+      hint: "O and a are the definite articles; e is “and”, ou is “or”, and se is “if”.",
+      items: [
+        { pt: "o, a", en: "the (masculine / feminine definite article)", partOfSpeech: ["article"], gender: "m/f", ranks: [1] },
+        { pt: "e", en: "and", partOfSpeech: ["conjunction"], ranks: [5] },
+        { pt: "que", en: "that, what", partOfSpeech: ["conjunction", "pronoun"], ranks: [6] },
+        { pt: "ou", en: "or", partOfSpeech: ["conjunction"], ranks: [61] },
+        { pt: "se", en: "if", partOfSpeech: ["conjunction"], ranks: [116] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Mas, porque e então",
+      hint: "Mas shows contrast; porque and pois explain a reason; então shows a result.",
+      items: [
+        { pt: "mas", en: "but", partOfSpeech: ["conjunction"], ranks: [57] },
+        { pt: "porque", en: "because", partOfSpeech: ["conjunction"], ranks: [90] },
+        { pt: "pois", en: "for, because", partOfSpeech: ["conjunction"], ranks: [110] },
+        { pt: "então", en: "then, so", partOfSpeech: ["adverb", "conjunction"], ranks: [94] },
+        { pt: "depois", en: "after, afterwards", partOfSpeech: ["adverb"], ranks: [51] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Quantidade e intensidade",
+      hint: "Muito can mean “very” or “a lot”; mais means “more”; só means “only”.",
+      items: [
+        { pt: "muito", en: "very, much, many", partOfSpeech: ["adverb", "pronoun"], ranks: [65] },
+        { pt: "mais", en: "more, most", partOfSpeech: ["adverb", "pronoun"], ranks: [56] },
+        { pt: "algum", en: "some", partOfSpeech: ["pronoun", "adjective"], ranks: [49] },
+        { pt: "tudo", en: "everything, all", partOfSpeech: ["pronoun"], ranks: [103] },
+        { pt: "só", en: "only, just", partOfSpeech: ["adverb"], ranks: [75] },
+        { pt: "mesmo", en: "same; even", partOfSpeech: ["adjective", "adverb"], ranks: [41] },
+      ],
+    },
+    {
+      type: "vocabBatch",
+      title: "Palavras do dia a dia",
+      hint: "Há is the impersonal form of haver and means “there is” or “there are”.",
+      items: [
+        { pt: "sobre", en: "about, over, upon", partOfSpeech: ["preposition"], ranks: [77] },
+        { pt: "assim", en: "like this, so, thus", partOfSpeech: ["adverb"], ranks: [83] },
+        { pt: "bem", en: "well, very", partOfSpeech: ["adverb"], ranks: [89] },
+        { pt: "agora", en: "now", partOfSpeech: ["adverb"], ranks: [105] },
+        { pt: "lhe", en: "to him, to her, to you", partOfSpeech: ["pronoun"], ranks: [106] },
+        { pt: "haver", en: "there is / there are (há); to have", partOfSpeech: ["verb"], ranks: [66] },
+      ],
+    },
+    {
+      type: "fill",
+      title: "Complete a frase com a palavra certa.",
+      hint: "Use the word that shows contrast.",
+      sentence: "Eu quero ir à festa, ___ tenho um problema.",
+      options: ["mas", "ou", "porque"],
+      answer: "mas",
+    },
+    {
+      type: "match",
+      title: "Match each connecting word to its meaning.",
+      hint: "Pick a Portuguese item, then its English match.",
+      pairs: [
+        { pt: "e", en: "and" },
+        { pt: "ou", en: "or" },
+        { pt: "mas", en: "but" },
+        { pt: "porque", en: "because" },
+        { pt: "então", en: "then, so" },
+        { pt: "depois", en: "after, afterwards" },
+      ],
+    },
+    {
+      type: "listen",
+      title: "Listen and choose what you hear.",
+      hint: "Press play as many times as you need.",
+      audio: "Eu quero muito ir, mas não sei se posso chegar cedo.",
+      options: [
+        "Eu quero muito ir, mas não sei se posso chegar cedo.",
+        "Eu quero muito ir, porque não sei se posso chegar cedo.",
+        "Eu não quero ir, mas sei que posso chegar cedo.",
+        "Eu quero ir depois, ou não sei se posso chegar cedo.",
+      ],
+      answer: "Eu quero muito ir, mas não sei se posso chegar cedo.",
+    },
+    {
+      type: "vocabBatch",
+      title: "Relembrando",
+      hint: "These routine verbs come from the previous vocabulary unit.",
+      recycle: true,
+      items: [
+        { pt: "chegar", en: "to arrive", partOfSpeech: ["verb"] },
+        { pt: "sair", en: "to leave, to go out", partOfSpeech: ["verb"] },
+        { pt: "começar", en: "to begin, to start", partOfSpeech: ["verb"] },
+        { pt: "ficar", en: "to stay; to be located", partOfSpeech: ["verb"] },
+        { pt: "voltar", en: "to return, to come back", partOfSpeech: ["verb"] },
+      ],
+    },
+    {
+      type: "wordbank",
+      title: "Use it: build the sentence “I really want to go, but I don't know if I can.”",
+      hint: "Start with Eu quero muito and use mas não sei se posso.",
+      source: "I really want to go, but I don't know if I can.",
+      tokens: ["posso.", "Eu", "quero", "muito", "ir,", "mas", "não", "sei", "se", "então"],
+      answer: "Eu quero muito ir, mas não sei se posso.",
+    },
+  ],
+};
