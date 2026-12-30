@@ -1,8 +1,8 @@
 {
  "source": "data/vocabulary/deck.json",
  "totalRows": 5000,
- "mappedRows": 500,
- "unmappedRows": 4500,
+ "mappedRows": 1000,
+ "unmappedRows": 4000,
  "levels": {
   "A1": {
    "target": 500,
@@ -15,18 +15,18 @@
   },
   "A2": {
    "target": 1000,
-   "completed": false,
-   "cumulativeMapped": 500,
-   "cumulativeRemaining": 500,
+   "completed": true,
+   "cumulativeMapped": 1000,
+   "cumulativeRemaining": 0,
    "bandRows": 500,
-   "bandMapped": 0,
-   "bandRemaining": 500
+   "bandMapped": 500,
+   "bandRemaining": 0
   },
   "B1": {
    "target": 2000,
    "completed": false,
-   "cumulativeMapped": 500,
-   "cumulativeRemaining": 1500,
+   "cumulativeMapped": 1000,
+   "cumulativeRemaining": 1000,
    "bandRows": 1000,
    "bandMapped": 0,
    "bandRemaining": 1000
@@ -34,8 +34,8 @@
   "B2": {
    "target": 5000,
    "completed": false,
-   "cumulativeMapped": 500,
-   "cumulativeRemaining": 4500,
+   "cumulativeMapped": 1000,
+   "cumulativeRemaining": 4000,
    "bandRows": 3000,
    "bandMapped": 0,
    "bandRemaining": 3000
@@ -44,513 +44,12 @@
  "duplicates": {
   "forms": 136,
   "fullyMapped": 3,
-  "partiallyMapped": 15,
-  "unmappedForms": 118
+  "partiallyMapped": 51,
+  "unmappedForms": 82
  },
  "unmappedByLevel": {
   "A1": [],
-  "A2": [
-   501,
-   502,
-   503,
-   504,
-   505,
-   506,
-   507,
-   508,
-   509,
-   510,
-   511,
-   512,
-   513,
-   514,
-   515,
-   516,
-   517,
-   518,
-   519,
-   520,
-   521,
-   522,
-   523,
-   524,
-   525,
-   526,
-   527,
-   528,
-   529,
-   530,
-   531,
-   532,
-   533,
-   534,
-   535,
-   536,
-   537,
-   538,
-   539,
-   540,
-   541,
-   542,
-   543,
-   544,
-   545,
-   546,
-   547,
-   548,
-   549,
-   550,
-   551,
-   552,
-   553,
-   554,
-   555,
-   556,
-   557,
-   558,
-   559,
-   560,
-   561,
-   562,
-   563,
-   564,
-   565,
-   566,
-   567,
-   568,
-   569,
-   570,
-   571,
-   572,
-   573,
-   574,
-   575,
-   576,
-   577,
-   578,
-   579,
-   580,
-   581,
-   582,
-   583,
-   584,
-   585,
-   586,
-   587,
-   588,
-   589,
-   590,
-   591,
-   592,
-   593,
-   594,
-   595,
-   596,
-   597,
-   598,
-   599,
-   600,
-   601,
-   602,
-   603,
-   604,
-   605,
-   606,
-   607,
-   608,
-   609,
-   610,
-   611,
-   612,
-   613,
-   614,
-   615,
-   616,
-   617,
-   618,
-   619,
-   620,
-   621,
-   622,
-   623,
-   624,
-   625,
-   626,
-   627,
-   628,
-   629,
-   630,
-   631,
-   632,
-   633,
-   634,
-   635,
-   636,
-   637,
-   638,
-   639,
-   640,
-   641,
-   642,
-   643,
-   644,
-   645,
-   646,
-   647,
-   648,
-   649,
-   650,
-   651,
-   652,
-   653,
-   654,
-   655,
-   656,
-   657,
-   658,
-   659,
-   660,
-   661,
-   662,
-   663,
-   664,
-   665,
-   666,
-   667,
-   668,
-   669,
-   670,
-   671,
-   672,
-   673,
-   674,
-   675,
-   676,
-   677,
-   678,
-   679,
-   680,
-   681,
-   682,
-   683,
-   684,
-   685,
-   686,
-   687,
-   688,
-   689,
-   690,
-   691,
-   692,
-   693,
-   694,
-   695,
-   696,
-   697,
-   698,
-   699,
-   700,
-   701,
-   702,
-   703,
-   704,
-   705,
-   706,
-   707,
-   708,
-   709,
-   710,
-   711,
-   712,
-   713,
-   714,
-   715,
-   716,
-   717,
-   718,
-   719,
-   720,
-   721,
-   722,
-   723,
-   724,
-   725,
-   726,
-   727,
-   728,
-   729,
-   730,
-   731,
-   732,
-   733,
-   734,
-   735,
-   736,
-   737,
-   738,
-   739,
-   740,
-   741,
-   742,
-   743,
-   744,
-   745,
-   746,
-   747,
-   748,
-   749,
-   750,
-   751,
-   752,
-   753,
-   754,
-   755,
-   756,
-   757,
-   758,
-   759,
-   760,
-   761,
-   762,
-   763,
-   764,
-   765,
-   766,
-   767,
-   768,
-   769,
-   770,
-   771,
-   772,
-   773,
-   774,
-   775,
-   776,
-   777,
-   778,
-   779,
-   780,
-   781,
-   782,
-   783,
-   784,
-   785,
-   786,
-   787,
-   788,
-   789,
-   790,
-   791,
-   792,
-   793,
-   794,
-   795,
-   796,
-   797,
-   798,
-   799,
-   800,
-   801,
-   802,
-   803,
-   804,
-   805,
-   806,
-   807,
-   808,
-   809,
-   810,
-   811,
-   812,
-   813,
-   814,
-   815,
-   816,
-   817,
-   818,
-   819,
-   820,
-   821,
-   822,
-   823,
-   824,
-   825,
-   826,
-   827,
-   828,
-   829,
-   830,
-   831,
-   832,
-   833,
-   834,
-   835,
-   836,
-   837,
-   838,
-   839,
-   840,
-   841,
-   842,
-   843,
-   844,
-   845,
-   846,
-   847,
-   848,
-   849,
-   850,
-   851,
-   852,
-   853,
-   854,
-   855,
-   856,
-   857,
-   858,
-   859,
-   860,
-   861,
-   862,
-   863,
-   864,
-   865,
-   866,
-   867,
-   868,
-   869,
-   870,
-   871,
-   872,
-   873,
-   874,
-   875,
-   876,
-   877,
-   878,
-   879,
-   880,
-   881,
-   882,
-   883,
-   884,
-   885,
-   886,
-   887,
-   888,
-   889,
-   890,
-   891,
-   892,
-   893,
-   894,
-   895,
-   896,
-   897,
-   898,
-   899,
-   900,
-   901,
-   902,
-   903,
-   904,
-   905,
-   906,
-   907,
-   908,
-   909,
-   910,
-   911,
-   912,
-   913,
-   914,
-   915,
-   916,
-   917,
-   918,
-   919,
-   920,
-   921,
-   922,
-   923,
-   924,
-   925,
-   926,
-   927,
-   928,
-   929,
-   930,
-   931,
-   932,
-   933,
-   934,
-   935,
-   936,
-   937,
-   938,
-   939,
-   940,
-   941,
-   942,
-   943,
-   944,
-   945,
-   946,
-   947,
-   948,
-   949,
-   950,
-   951,
-   952,
-   953,
-   954,
-   955,
-   956,
-   957,
-   958,
-   959,
-   960,
-   961,
-   962,
-   963,
-   964,
-   965,
-   966,
-   967,
-   968,
-   969,
-   970,
-   971,
-   972,
-   973,
-   974,
-   975,
-   976,
-   977,
-   978,
-   979,
-   980,
-   981,
-   982,
-   983,
-   984,
-   985,
-   986,
-   987,
-   988,
-   989,
-   990,
-   991,
-   992,
-   993,
-   994,
-   995,
-   996,
-   997,
-   998,
-   999,
-   1000
-  ],
+  "A2": [],
   "B1": [
    1001,
    1002,
@@ -9562,5000 +9061,5000 @@
    "owningLevel": "A2",
    "portuguese": "o passo",
    "english": "step",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "o passo"
   },
   {
    "rank": 502,
    "owningLevel": "A2",
    "portuguese": "a direção",
    "english": "the direction",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "a direção"
   },
   {
    "rank": 503,
    "owningLevel": "A2",
    "portuguese": "a costa",
-   "english": "coast, back (anatomy)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "coast",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "a costa"
   },
   {
    "rank": 504,
    "owningLevel": "A2",
    "portuguese": "portanto",
    "english": "therefore",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "portanto"
   },
   {
    "rank": 505,
    "owningLevel": "A2",
    "portuguese": "aceitar",
    "english": "to accept",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "aceitar"
   },
   {
    "rank": 506,
    "owningLevel": "A2",
    "portuguese": "o mar",
    "english": "the sea",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "o mar"
   },
   {
    "rank": 507,
    "owningLevel": "A2",
    "portuguese": "a atividade",
    "english": "activity",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a atividade"
   },
   {
    "rank": 508,
    "owningLevel": "A2",
    "portuguese": "natural",
    "english": "natural",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "natural"
   },
   {
    "rank": 509,
    "owningLevel": "A2",
    "portuguese": "cima",
-   "english": "top",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "top; upper part (em cima = above)",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "cima"
   },
   {
    "rank": 510,
    "owningLevel": "A2",
    "portuguese": "tirar",
    "english": "to take out, remove",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "tirar"
   },
   {
    "rank": 511,
    "owningLevel": "A2",
    "portuguese": "uma peça",
    "english": "piece, spare part, play",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "uma peça"
   },
   {
    "rank": 512,
    "owningLevel": "A2",
    "portuguese": "uma área",
    "english": "area",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "uma área"
   },
   {
    "rank": 513,
    "owningLevel": "A2",
    "portuguese": "dez",
    "english": "ten",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "dez"
   },
   {
    "rank": 514,
    "owningLevel": "A2",
    "portuguese": "um ministro",
    "english": "minister",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "um ministro"
   },
   {
    "rank": 515,
    "owningLevel": "A2",
    "portuguese": "uma necessidade",
    "english": "necessity",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "uma necessidade"
   },
   {
    "rank": 516,
    "owningLevel": "A2",
    "portuguese": "lançar",
    "english": "to throw, send out",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "lançar"
   },
   {
    "rank": 517,
    "owningLevel": "A2",
    "portuguese": "o norte",
    "english": "north",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "o norte"
   },
   {
    "rank": 518,
    "owningLevel": "A2",
    "portuguese": "andar",
-   "english": "to go, walk, ride",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "to walk, go, ride",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "andar"
   },
   {
    "rank": 519,
    "owningLevel": "A2",
    "portuguese": "um sistema",
    "english": "system",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "um sistema"
   },
   {
    "rank": 520,
    "owningLevel": "A2",
    "portuguese": "correr",
    "english": "to run",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "correr"
   },
   {
    "rank": 521,
    "owningLevel": "A2",
    "portuguese": "o preço",
    "english": "price",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "o preço"
   },
   {
    "rank": 522,
    "owningLevel": "A2",
    "portuguese": "a vontade",
    "english": "desire, will",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "a vontade"
   },
   {
    "rank": 523,
    "owningLevel": "A2",
    "portuguese": "a experiência",
    "english": "experience",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "a experiência"
   },
   {
    "rank": 524,
    "owningLevel": "A2",
    "portuguese": "a maioria",
    "english": "majority",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "a maioria"
   },
   {
    "rank": 525,
    "owningLevel": "A2",
    "portuguese": "acompanhar",
    "english": "to go with, keep company",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "acompanhar"
   },
   {
    "rank": 526,
    "owningLevel": "A2",
    "portuguese": "crescer",
    "english": "to grow",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "crescer"
   },
   {
    "rank": 527,
    "owningLevel": "A2",
    "portuguese": "artista",
    "english": "artist",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "artista"
   },
   {
    "rank": 528,
    "owningLevel": "A2",
    "portuguese": "um curso",
-   "english": "Course, university subject (Major)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "course; university subject (major)",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "um curso"
   },
   {
    "rank": 529,
    "owningLevel": "A2",
-   "portuguese": "o principio",
-   "english": "start, beginning",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "o princípio",
+   "english": "start, beginning; principle",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "o princípio"
   },
   {
    "rank": 530,
    "owningLevel": "A2",
    "portuguese": "a viagem",
    "english": "journey, trip",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "a viagem"
   },
   {
    "rank": 531,
    "owningLevel": "A2",
    "portuguese": "o autor",
    "english": "author",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "o autor"
   },
   {
    "rank": 532,
    "owningLevel": "A2",
    "portuguese": "a senhora",
    "english": "lady",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "a senhora"
   },
   {
    "rank": 533,
    "owningLevel": "A2",
    "portuguese": "a idade",
    "english": "age",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "a idade"
   },
   {
    "rank": 534,
    "owningLevel": "A2",
    "portuguese": "aumentar",
    "english": "to increase, augment",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "aumentar"
   },
   {
    "rank": 535,
    "owningLevel": "A2",
    "portuguese": "o aspecto",
    "english": "aspect",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "o aspecto"
   },
   {
    "rank": 536,
    "owningLevel": "A2",
    "portuguese": "aberto",
    "english": "open",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "aberto"
   },
   {
    "rank": 537,
    "owningLevel": "A2",
    "portuguese": "o conto",
    "english": "short story, monetary value",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "o conto"
   },
   {
    "rank": 538,
    "owningLevel": "A2",
    "portuguese": "a câmara",
    "english": "city council, chamber",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a câmara"
   },
   {
    "rank": 539,
    "owningLevel": "A2",
    "portuguese": "a decisão",
    "english": "decision",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "a decisão"
   },
   {
    "rank": 540,
    "owningLevel": "A2",
    "portuguese": "o médico",
    "english": "doctor",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "o médico"
   },
   {
    "rank": 541,
    "owningLevel": "A2",
    "portuguese": "informação",
    "english": "information",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "informação"
   },
   {
    "rank": 542,
    "owningLevel": "A2",
    "portuguese": "comum",
    "english": "common",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "comum"
   },
   {
    "rank": 543,
    "owningLevel": "A2",
    "portuguese": "capital",
    "english": "investment (masculine); capital city (feminine)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "capital"
   },
   {
    "rank": 544,
    "owningLevel": "A2",
    "portuguese": "sobretudo",
    "english": "above all, mainly",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "sobretudo"
   },
   {
    "rank": 545,
    "owningLevel": "A2",
-   "portuguese": "entanto",
-   "english": "however, even though",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "no entanto",
+   "english": "however",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "no entanto"
   },
   {
    "rank": 546,
    "owningLevel": "A2",
    "portuguese": "superior",
    "english": "higher, greater, superior",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "superior"
   },
   {
    "rank": 547,
    "owningLevel": "A2",
    "portuguese": "gostar",
    "english": "to like",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "gostar"
   },
   {
    "rank": 548,
    "owningLevel": "A2",
    "portuguese": "a saúde",
    "english": "health",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "a saúde"
   },
   {
    "rank": 549,
    "owningLevel": "A2",
    "portuguese": "a cultura",
    "english": "culture",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "a cultura"
   },
   {
    "rank": 550,
    "owningLevel": "A2",
    "portuguese": "escolher",
    "english": "to choose",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "escolher"
   },
   {
    "rank": 551,
    "owningLevel": "A2",
    "portuguese": "capaz",
    "english": "capable",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "capaz"
   },
   {
    "rank": 552,
    "owningLevel": "A2",
    "portuguese": "o conhecimento",
    "english": "knowledge",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "o conhecimento"
   },
   {
    "rank": 553,
    "owningLevel": "A2",
    "portuguese": "a porta",
    "english": "door",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "a porta"
   },
   {
    "rank": 554,
    "owningLevel": "A2",
    "portuguese": "terceiro",
    "english": "third",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "terceiro"
   },
   {
    "rank": 555,
    "owningLevel": "A2",
    "portuguese": "responder",
    "english": "to respond, answer",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "responder"
   },
   {
    "rank": 556,
    "owningLevel": "A2",
    "portuguese": "república",
    "english": "republic",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "república"
   },
   {
    "rank": 557,
    "owningLevel": "A2",
    "portuguese": "pretender",
    "english": "to plan to, to intend",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "pretender"
   },
   {
    "rank": 558,
    "owningLevel": "A2",
    "portuguese": "vender",
    "english": "to sell",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "vender"
   },
   {
    "rank": 559,
    "owningLevel": "A2",
    "portuguese": "a população",
    "english": "the population",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a população"
   },
   {
    "rank": 560,
    "owningLevel": "A2",
    "portuguese": "matar",
    "english": "to kill",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "matar"
   },
   {
    "rank": 561,
    "owningLevel": "A2",
    "portuguese": "o estudo",
    "english": "study",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "o estudo"
   },
   {
    "rank": 562,
    "owningLevel": "A2",
-   "portuguese": "a reposta",
-   "english": "response, reply",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "a resposta",
+   "english": "response, answer",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a resposta"
   },
   {
    "rank": 563,
    "owningLevel": "A2",
    "portuguese": "especial",
    "english": "special",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "especial"
   },
   {
    "rank": 564,
    "owningLevel": "A2",
    "portuguese": "menor",
    "english": "smaller, younger, least",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "unit-07-na-rua-compras",
+   "lessonId": "na-rua-compras-3-2",
+   "cardKey": "vocab"
   },
   {
    "rank": 565,
    "owningLevel": "A2",
    "portuguese": "o sul",
    "english": "south",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "o sul"
   },
   {
    "rank": 566,
    "owningLevel": "A2",
    "portuguese": "negro",
    "english": "black, dark",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "negro"
   },
   {
    "rank": 567,
    "owningLevel": "A2",
    "portuguese": "o cinema",
    "english": "film",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "o cinema"
   },
   {
    "rank": 568,
    "owningLevel": "A2",
    "portuguese": "a pena",
    "english": "penalty, shame",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "a pena"
   },
   {
    "rank": 569,
    "owningLevel": "A2",
    "portuguese": "compreender",
    "english": "to understand, to comprehend",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "compreender"
   },
   {
    "rank": 570,
    "owningLevel": "A2",
    "portuguese": "a cor",
    "english": "color",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "a cor"
   },
   {
    "rank": 571,
    "owningLevel": "A2",
    "portuguese": "milhão",
    "english": "million",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "milhão"
   },
   {
    "rank": 572,
    "owningLevel": "A2",
    "portuguese": "sofrer",
    "english": "to suffer",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "sofrer"
   },
   {
    "rank": 573,
    "owningLevel": "A2",
    "portuguese": "a importância",
    "english": "importance",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "a importância"
   },
   {
    "rank": 574,
    "owningLevel": "A2",
    "portuguese": "estrangeiro",
    "english": "foreigner, stranger, foreign",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "estrangeiro"
   },
   {
    "rank": 575,
    "owningLevel": "A2",
    "portuguese": "produzir",
    "english": "to produce",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "produzir"
   },
   {
    "rank": 576,
    "owningLevel": "A2",
    "portuguese": "o ar",
    "english": "air",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "o ar"
   },
   {
    "rank": 577,
    "owningLevel": "A2",
    "portuguese": "a rede",
    "english": "network, net",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "a rede"
   },
   {
    "rank": 578,
    "owningLevel": "A2",
    "portuguese": "o carro",
    "english": "car, cart, buggy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "o carro"
   },
   {
    "rank": 579,
    "owningLevel": "A2",
    "portuguese": "o efeito",
    "english": "effect",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "o efeito"
   },
   {
    "rank": 580,
    "owningLevel": "A2",
    "portuguese": "igual",
    "english": "equal",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "igual"
   },
   {
    "rank": 581,
    "owningLevel": "A2",
    "portuguese": "a figura",
    "english": "figure, character, chart",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "a figura"
   },
   {
    "rank": 582,
    "owningLevel": "A2",
    "portuguese": "fechar",
    "english": "to shut, close",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "fechar"
   },
   {
    "rank": 583,
    "owningLevel": "A2",
    "portuguese": "interior",
    "english": "interior",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "interior"
   },
   {
    "rank": 584,
    "owningLevel": "A2",
    "portuguese": "dificuldade",
    "english": "difficulty",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "dificuldade"
   },
   {
    "rank": 585,
    "owningLevel": "A2",
    "portuguese": "oito",
    "english": "eight",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "oito"
   },
   {
    "rank": 586,
    "owningLevel": "A2",
    "portuguese": "principalmente",
    "english": "mainly, especially",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "principalmente"
   },
   {
    "rank": 587,
    "owningLevel": "A2",
    "portuguese": "decidir",
    "english": "to decide",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "decidir"
   },
   {
    "rank": 588,
    "owningLevel": "A2",
    "portuguese": "o quadro",
    "english": "painting, panel",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "o quadro"
   },
   {
    "rank": 589,
    "owningLevel": "A2",
    "portuguese": "filme",
    "english": "film, movie",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "filme"
   },
   {
    "rank": 590,
    "owningLevel": "A2",
-   "portuguese": "o espirito",
+   "portuguese": "o espírito",
    "english": "spirit",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "o espírito"
   },
   {
    "rank": 591,
    "owningLevel": "A2",
    "portuguese": "a madeira",
    "english": "wood",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "a madeira"
   },
   {
    "rank": 592,
    "owningLevel": "A2",
    "portuguese": "o elemento",
    "english": "element",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "o elemento"
   },
   {
    "rank": 593,
    "owningLevel": "A2",
    "portuguese": "a base",
    "english": "basis, base, foundation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "a base"
   },
   {
    "rank": 594,
    "owningLevel": "A2",
    "portuguese": "a natureza",
    "english": "nature",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "a natureza"
   },
   {
    "rank": 595,
    "owningLevel": "A2",
    "portuguese": "o período",
    "english": "period",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "o período"
   },
   {
    "rank": 596,
    "owningLevel": "A2",
    "portuguese": "presente",
    "english": "present, present time, gift",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "presente"
   },
   {
    "rank": 597,
    "owningLevel": "A2",
    "portuguese": "cujo",
    "english": "whose",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "cujo"
   },
   {
    "rank": 598,
    "owningLevel": "A2",
    "portuguese": "sete",
    "english": "seven",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "sete"
   },
   {
    "rank": 599,
    "owningLevel": "A2",
    "portuguese": "comprar",
    "english": "to buy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "comprar"
   },
   {
    "rank": 600,
    "owningLevel": "A2",
    "portuguese": "transformar",
    "english": "to transform",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "transformar"
   },
   {
    "rank": 601,
    "owningLevel": "A2",
    "portuguese": "o recurso",
    "english": "resource",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "o recurso"
   },
   {
    "rank": 602,
    "owningLevel": "A2",
    "portuguese": "tu",
-   "english": "you (singular)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "you (informal, regional)",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "tu"
   },
   {
    "rank": 603,
    "owningLevel": "A2",
    "portuguese": "após",
    "english": "after",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "após"
   },
   {
    "rank": 604,
    "owningLevel": "A2",
    "portuguese": "levantar",
    "english": "to raise, stand up",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "levantar"
   },
   {
    "rank": 605,
    "owningLevel": "A2",
    "portuguese": "mandar",
    "english": "to send, command, order",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "mandar"
   },
   {
    "rank": 606,
    "owningLevel": "A2",
    "portuguese": "a filha",
    "english": "daughter",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "a filha"
   },
   {
    "rank": 607,
    "owningLevel": "A2",
    "portuguese": "unido",
    "english": "united",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "unido"
   },
   {
    "rank": 608,
    "owningLevel": "A2",
    "portuguese": "sob",
    "english": "below, under, underneath",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "sob"
   },
   {
    "rank": 609,
    "owningLevel": "A2",
    "portuguese": "o resultado",
    "english": "result",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "o resultado"
   },
   {
    "rank": 610,
    "owningLevel": "A2",
    "portuguese": "referir",
    "english": "to refer to",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "referir"
   },
   {
    "rank": 611,
    "owningLevel": "A2",
    "portuguese": "a pedra",
    "english": "stone",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "a pedra"
   },
   {
    "rank": 612,
    "owningLevel": "A2",
    "portuguese": "preso",
    "english": "captive, imprisoned",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "preso"
   },
   {
    "rank": 613,
    "owningLevel": "A2",
    "portuguese": "reconhecer",
    "english": "to recognize",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "reconhecer"
   },
   {
    "rank": 614,
    "owningLevel": "A2",
    "portuguese": "tamanho",
    "english": "size",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "tamanho"
   },
   {
    "rank": 615,
    "owningLevel": "A2",
    "portuguese": "vestir",
    "english": "to dress",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "vestir"
   },
   {
    "rank": 616,
    "owningLevel": "A2",
    "portuguese": "o comprimento",
    "english": "length",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o comprimento"
   },
   {
    "rank": 617,
    "owningLevel": "A2",
    "portuguese": "o vestuário",
    "english": "clothing, garment",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o vestuário"
   },
   {
    "rank": 618,
    "owningLevel": "A2",
    "portuguese": "o traje",
    "english": "attire, costume",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o traje"
   },
   {
    "rank": 619,
    "owningLevel": "A2",
    "portuguese": "a capa",
    "english": "cloak, cape",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a capa"
   },
   {
    "rank": 620,
    "owningLevel": "A2",
    "portuguese": "o vestido",
    "english": "dress",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o vestido"
   },
   {
    "rank": 621,
    "owningLevel": "A2",
    "portuguese": "o sapato",
    "english": "shoe",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o sapato"
   },
   {
    "rank": 622,
    "owningLevel": "A2",
    "portuguese": "o bolso",
    "english": "pocket",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o bolso"
   },
   {
    "rank": 623,
    "owningLevel": "A2",
    "portuguese": "o chapéu",
    "english": "hat",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o chapéu"
   },
   {
    "rank": 624,
    "owningLevel": "A2",
    "portuguese": "a bota",
    "english": "boot",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a bota"
   },
   {
    "rank": 625,
    "owningLevel": "A2",
    "portuguese": "o anel",
    "english": "ring",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o anel"
   },
   {
    "rank": 626,
    "owningLevel": "A2",
-   "portuguese": "a calças",
-   "english": "trousers",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "as calças",
+   "english": "trousers, pants",
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "as calças"
   },
   {
    "rank": 627,
    "owningLevel": "A2",
    "portuguese": "a camisa",
    "english": "shirt",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a camisa"
   },
   {
    "rank": 628,
    "owningLevel": "A2",
    "portuguese": "o uniforme",
    "english": "uniform",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o uniforme"
   },
   {
    "rank": 629,
    "owningLevel": "A2",
    "portuguese": "o botão",
    "english": "button",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o botão"
   },
   {
    "rank": 630,
    "owningLevel": "A2",
    "portuguese": "a saia",
    "english": "skirt",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a saia"
   },
   {
    "rank": 631,
    "owningLevel": "A2",
    "portuguese": "a camisola",
-   "english": "sweater (PT) Nightgown (BR)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "nightgown (BR); sweater (PT)",
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "a camisola"
   },
   {
    "rank": 632,
    "owningLevel": "A2",
    "portuguese": "o casaco",
    "english": "coat",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o casaco"
   },
   {
    "rank": 633,
    "owningLevel": "A2",
    "portuguese": "a luva",
    "english": "glove",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a luva"
   },
   {
    "rank": 634,
    "owningLevel": "A2",
    "portuguese": "o terno",
    "english": "suit",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o terno"
   },
   {
    "rank": 635,
    "owningLevel": "A2",
    "portuguese": "o manto",
    "english": "robe",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o manto"
   },
   {
    "rank": 636,
    "owningLevel": "A2",
    "portuguese": "a gravata",
    "english": "tie",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "a gravata"
   },
   {
    "rank": 637,
    "owningLevel": "A2",
    "portuguese": "o cinto",
    "english": "belt",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "o cinto"
   },
   {
    "rank": 638,
    "owningLevel": "A2",
    "portuguese": "a blusa",
    "english": "blouse",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "a blusa"
   },
   {
    "rank": 639,
    "owningLevel": "A2",
    "portuguese": "o boné",
    "english": "cap",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-1-roupas-e-acessorios",
+   "cardKey": "o boné"
   },
   {
    "rank": 640,
    "owningLevel": "A2",
    "portuguese": "dirigir",
    "english": "to direct, drive, conduct",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "dirigir"
   },
   {
    "rank": 641,
    "owningLevel": "A2",
    "portuguese": "o programa",
    "english": "program",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "o programa"
   },
   {
    "rank": 642,
    "owningLevel": "A2",
    "portuguese": "tocar",
    "english": "to touch, to play (instrument)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "tocar"
   },
   {
    "rank": 643,
    "owningLevel": "A2",
    "portuguese": "construir",
    "english": "to construct",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "construir"
   },
   {
    "rank": 644,
    "owningLevel": "A2",
    "portuguese": "o diretor",
    "english": "director",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "o diretor"
   },
   {
    "rank": 645,
    "owningLevel": "A2",
    "portuguese": "diverso",
    "english": "diverse, several",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "diverso"
   },
   {
    "rank": 646,
    "owningLevel": "A2",
-   "portuguese": "cerca",
-   "english": "about, near, close by",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "cerca de",
+   "english": "about, approximately",
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "cerca de"
   },
   {
    "rank": 647,
    "owningLevel": "A2",
    "portuguese": "um irmão",
    "english": "brother",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "um irmão"
   },
   {
    "rank": 648,
    "owningLevel": "A2",
    "portuguese": "ninguém",
    "english": "no-one",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "unit-08-necessidades-opinioes",
+   "lessonId": "necessidades-opinioes-4-2",
+   "cardKey": "vocab"
   },
   {
    "rank": 649,
    "owningLevel": "A2",
    "portuguese": "mau",
    "english": "bad, evil",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "mau"
   },
   {
    "rank": 650,
    "owningLevel": "A2",
    "portuguese": "simples",
    "english": "simple",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "simples"
   },
   {
    "rank": 651,
    "owningLevel": "A2",
    "portuguese": "o conselho",
    "english": "advice, counsel, council",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "o conselho"
   },
   {
    "rank": 652,
    "owningLevel": "A2",
    "portuguese": "o amor",
    "english": "love",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "o amor"
   },
   {
    "rank": 653,
    "owningLevel": "A2",
    "portuguese": "a classe",
    "english": "type, class",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a classe"
   },
   {
    "rank": 654,
    "owningLevel": "A2",
-   "portuguese": "o televisão",
+   "portuguese": "a televisão",
    "english": "television",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "a televisão"
   },
   {
    "rank": 655,
    "owningLevel": "A2",
    "portuguese": "afirmar",
    "english": "affirm",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "afirmar"
   },
   {
    "rank": 656,
    "owningLevel": "A2",
    "portuguese": "valer",
    "english": "to be worth",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "valer"
   },
   {
    "rank": 657,
    "owningLevel": "A2",
    "portuguese": "terminar",
    "english": "to end, finish",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "terminar"
   },
   {
    "rank": 658,
    "owningLevel": "A2",
    "portuguese": "uma banda",
    "english": "band",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "uma banda"
   },
   {
    "rank": 659,
    "owningLevel": "A2",
    "portuguese": "carta",
-   "english": "letter (to someone)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "letter",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "carta"
   },
   {
    "rank": 660,
    "owningLevel": "A2",
    "portuguese": "atrás",
    "english": "behind, back, ago",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "atrás"
   },
   {
    "rank": 661,
    "owningLevel": "A2",
    "portuguese": "algo",
    "english": "something",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "unit-08-necessidades-opinioes",
+   "lessonId": "necessidades-opinioes-4-2",
+   "cardKey": "vocab"
   },
   {
    "rank": 662,
    "owningLevel": "A2",
    "portuguese": "a segurança",
    "english": "security, safety",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a segurança"
   },
   {
    "rank": 663,
    "owningLevel": "A2",
    "portuguese": "atingir",
    "english": "to reach, attain",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "atingir"
   },
   {
    "rank": 664,
    "owningLevel": "A2",
    "portuguese": "interessar",
    "english": "to interest, concern",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "interessar"
   },
   {
    "rank": 665,
    "owningLevel": "A2",
    "portuguese": "vinte",
    "english": "twenty",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "vinte"
   },
   {
    "rank": 666,
    "owningLevel": "A2",
    "portuguese": "discutir",
    "english": "to discuss, dispute",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "discutir"
   },
   {
    "rank": 667,
    "owningLevel": "A2",
    "portuguese": "a diferença",
    "english": "the difference",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "a diferença"
   },
   {
    "rank": 668,
    "owningLevel": "A2",
    "portuguese": "a voz",
    "english": "voice",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "a voz"
   },
   {
    "rank": 669,
    "owningLevel": "A2",
    "portuguese": "quarto",
-   "english": "bedroom, room, fourth",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "bedroom; fourth",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "quarto"
   },
   {
    "rank": 670,
    "owningLevel": "A2",
    "portuguese": "perto",
    "english": "close",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "perto"
   },
   {
    "rank": 671,
    "owningLevel": "A2",
    "portuguese": "a companhia",
    "english": "company",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "a companhia"
   },
   {
    "rank": 672,
    "owningLevel": "A2",
    "portuguese": "significar",
    "english": "to mean, signify",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "significar"
   },
   {
    "rank": 673,
    "owningLevel": "A2",
    "portuguese": "a opinião",
    "english": "opinion",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "a opinião"
   },
   {
    "rank": 674,
    "owningLevel": "A2",
    "portuguese": "o objeto",
    "english": "object",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "o objeto"
   },
   {
    "rank": 675,
    "owningLevel": "A2",
    "portuguese": "alguém",
    "english": "someone",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "unit-08-necessidades-opinioes",
+   "lessonId": "necessidades-opinioes-4-2",
+   "cardKey": "vocab"
   },
   {
    "rank": 676,
    "owningLevel": "A2",
    "portuguese": "a luta",
    "english": "fight, struggle, conflict",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "a luta"
   },
   {
    "rank": 677,
    "owningLevel": "A2",
    "portuguese": "o título",
    "english": "title",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "o título"
   },
   {
    "rank": 678,
    "owningLevel": "A2",
    "portuguese": "anterior",
    "english": "previous, anterior",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "anterior"
   },
   {
    "rank": 679,
    "owningLevel": "A2",
    "portuguese": "verde",
    "english": "green",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "verde"
   },
   {
    "rank": 680,
    "owningLevel": "A2",
    "portuguese": "buscar",
    "english": "to look for, to search for",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "buscar"
   },
   {
    "rank": 681,
    "owningLevel": "A2",
    "portuguese": "dúvida",
    "english": "doubt",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "dúvida"
   },
   {
    "rank": 682,
    "owningLevel": "A2",
    "portuguese": "a atenção",
    "english": "attention",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a atenção"
   },
   {
    "rank": 683,
    "owningLevel": "A2",
    "portuguese": "o nível",
    "english": "level",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "o nível"
   },
   {
    "rank": 684,
    "owningLevel": "A2",
    "portuguese": "o início",
    "english": "beginning, start",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "o início"
   },
   {
    "rank": 685,
    "owningLevel": "A2",
    "portuguese": "uma criação",
    "english": "a creation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "uma criação"
   },
   {
    "rank": 686,
    "owningLevel": "A2",
    "portuguese": "a matéria",
    "english": "material, subject matter",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a matéria"
   },
   {
    "rank": 687,
    "owningLevel": "A2",
    "portuguese": "verdadeiro",
    "english": "true",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "verdadeiro"
   },
   {
    "rank": 688,
    "owningLevel": "A2",
    "portuguese": "a graça",
    "english": "thanks, grace",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "a graça"
   },
   {
    "rank": 689,
    "owningLevel": "A2",
    "portuguese": "a justiça",
    "english": "justice",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a justiça"
   },
   {
    "rank": 690,
    "owningLevel": "A2",
    "portuguese": "uma língua",
    "english": "language, tongue",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "uma língua"
   },
   {
    "rank": 691,
    "owningLevel": "A2",
    "portuguese": "vivo",
    "english": "alive",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "vivo"
   },
   {
    "rank": 692,
    "owningLevel": "A2",
    "portuguese": "enorme",
    "english": "enormous",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "enorme"
   },
   {
    "rank": 693,
    "owningLevel": "A2",
    "portuguese": "educação",
    "english": "education",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "educação"
   },
   {
    "rank": 694,
    "owningLevel": "A2",
    "portuguese": "francês",
    "english": "French",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "francês"
   },
   {
    "rank": 695,
    "owningLevel": "A2",
    "portuguese": "a guarda",
    "english": "care, guard",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "a guarda"
   },
   {
    "rank": 696,
    "owningLevel": "A2",
    "portuguese": "o doutor",
    "english": "doctor",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "o doutor"
   },
   {
    "rank": 697,
    "owningLevel": "A2",
    "portuguese": "julgar",
    "english": "to judge",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "julgar"
   },
   {
    "rank": 698,
    "owningLevel": "A2",
    "portuguese": "econômico",
    "english": "economic",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "econômico"
   },
   {
    "rank": 699,
    "owningLevel": "A2",
    "portuguese": "casar",
    "english": "to marry",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "casar"
   },
   {
    "rank": 700,
    "owningLevel": "A2",
    "portuguese": "participar",
    "english": "to participate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "participar"
   },
   {
    "rank": 701,
    "owningLevel": "A2",
    "portuguese": "rico",
    "english": "rich",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "rico"
   },
   {
    "rank": 702,
    "owningLevel": "A2",
    "portuguese": "pobre",
    "english": "poor",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "pobre"
   },
   {
    "rank": 703,
    "owningLevel": "A2",
    "portuguese": "o cabo",
    "english": "cape (geography), cable, end",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "o cabo"
   },
   {
    "rank": 704,
    "owningLevel": "A2",
    "portuguese": "a eleição",
    "english": "election",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a eleição"
   },
   {
    "rank": 705,
    "owningLevel": "A2",
    "portuguese": "o apoio",
    "english": "support",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "o apoio"
   },
   {
    "rank": 706,
    "owningLevel": "A2",
    "portuguese": "inglês",
    "english": "English",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "inglês"
   },
   {
    "rank": 707,
    "owningLevel": "A2",
    "portuguese": "solução",
    "english": "solution",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "solução"
   },
   {
    "rank": 708,
    "owningLevel": "A2",
    "portuguese": "demais",
    "english": "too much",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "demais"
   },
   {
    "rank": 709,
    "owningLevel": "A2",
    "portuguese": "máquina",
    "english": "machine, device",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "máquina"
   },
   {
    "rank": 710,
    "owningLevel": "A2",
    "portuguese": "trabalhador",
    "english": "worker",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "trabalhador"
   },
   {
    "rank": 711,
    "owningLevel": "A2",
    "portuguese": "o produto",
    "english": "product",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "o produto"
   },
   {
    "rank": 712,
    "owningLevel": "A2",
    "portuguese": "envolver",
    "english": "involve",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "envolver"
   },
   {
    "rank": 713,
    "owningLevel": "A2",
    "portuguese": "doença",
    "english": "illness",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "doença"
   },
   {
    "rank": 714,
    "owningLevel": "A2",
    "portuguese": "resto",
    "english": "rest, remaining part",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "resto"
   },
   {
    "rank": 715,
    "owningLevel": "A2",
    "portuguese": "a ciência",
    "english": "science",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "a ciência"
   },
   {
    "rank": 716,
    "owningLevel": "A2",
    "portuguese": "marcar",
    "english": "to mark, set a date",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "marcar"
   },
   {
    "rank": 717,
    "owningLevel": "A2",
    "portuguese": "cumprir",
    "english": "to fulfill, obey",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "cumprir"
   },
   {
    "rank": 718,
    "owningLevel": "A2",
    "portuguese": "contato",
    "english": "contact",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "contato"
   },
   {
    "rank": 719,
    "owningLevel": "A2",
    "portuguese": "realmente",
    "english": "truly, really",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "realmente"
   },
   {
    "rank": 720,
    "owningLevel": "A2",
    "portuguese": "morar",
-   "english": "to live (in or at), dwell",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "to live, reside",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "morar"
   },
   {
    "rank": 721,
    "owningLevel": "A2",
    "portuguese": "rápido",
    "english": "fast, rapid",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "rápido"
   },
   {
    "rank": 722,
    "owningLevel": "A2",
    "portuguese": "literatura",
    "english": "literature",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "literatura"
   },
   {
    "rank": 723,
    "owningLevel": "A2",
    "portuguese": "fácil",
    "english": "easy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "fácil"
   },
   {
    "rank": 724,
    "owningLevel": "A2",
    "portuguese": "atual",
    "english": "current, up to date",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "atual"
   },
   {
    "rank": 725,
    "owningLevel": "A2",
    "portuguese": "morto",
    "english": "dead",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "morto"
   },
   {
    "rank": 726,
    "owningLevel": "A2",
    "portuguese": "exigir",
    "english": "to require, demand",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "exigir"
   },
   {
    "rank": 727,
    "owningLevel": "A2",
    "portuguese": "diante",
-   "english": "from then on, in front of",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "in front of (diante de)",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "diante"
   },
   {
    "rank": 728,
    "owningLevel": "A2",
    "portuguese": "liberdade",
    "english": "liberty, freedom",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "liberdade"
   },
   {
    "rank": 729,
    "owningLevel": "A2",
    "portuguese": "a zona",
    "english": "zone",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "a zona"
   },
   {
    "rank": 730,
    "owningLevel": "A2",
    "portuguese": "terreno",
    "english": "land, terrain, ground",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "terreno"
   },
   {
    "rank": 731,
    "owningLevel": "A2",
    "portuguese": "provocar",
    "english": "to provoke",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "provocar"
   },
   {
    "rank": 732,
    "owningLevel": "A2",
    "portuguese": "garantir",
    "english": "to guarantee",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "garantir"
   },
   {
    "rank": 733,
    "owningLevel": "A2",
    "portuguese": "jogar",
-   "english": "to play (a game) to throw",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "to play (a game); to throw",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "jogar"
   },
   {
    "rank": 734,
    "owningLevel": "A2",
    "portuguese": "modelo",
    "english": "model, example",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "modelo"
   },
   {
    "rank": 735,
    "owningLevel": "A2",
    "portuguese": "assumir",
    "english": "to assume (a role)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "assumir"
   },
   {
    "rank": 736,
    "owningLevel": "A2",
    "portuguese": "oferecer",
    "english": "to offer, give",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "oferecer"
   },
   {
    "rank": 737,
    "owningLevel": "A2",
    "portuguese": "visão",
    "english": "vision, view",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "visão"
   },
   {
    "rank": 738,
    "owningLevel": "A2",
    "portuguese": "preparar",
    "english": "to prepare",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "preparar"
   },
   {
    "rank": 739,
    "owningLevel": "A2",
    "portuguese": "constituir",
    "english": "to constitute",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "constituir"
   },
   {
    "rank": 740,
    "owningLevel": "A2",
    "portuguese": "escritor",
    "english": "writer, author",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "escritor"
   },
   {
    "rank": 741,
    "owningLevel": "A2",
    "portuguese": "a estrada",
    "english": "highway, road",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "a estrada"
   },
   {
    "rank": 742,
    "owningLevel": "A2",
    "portuguese": "construção",
    "english": "construction",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "construção"
   },
   {
    "rank": 743,
    "owningLevel": "A2",
    "portuguese": "polícia",
-   "english": "police force (f.); police officer (m./f.)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "police force; police officer",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "polícia"
   },
   {
    "rank": 744,
    "owningLevel": "A2",
    "portuguese": "mudança",
    "english": "change",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "mudança"
   },
   {
    "rank": 745,
    "owningLevel": "A2",
    "portuguese": "aprender",
    "english": "to learn",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "aprender"
   },
   {
    "rank": 746,
    "owningLevel": "A2",
    "portuguese": "mínimo",
    "english": "minimum, least",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "mínimo"
   },
   {
    "rank": 747,
    "owningLevel": "A2",
    "portuguese": "fugir",
    "english": "to flee, to run away",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "fugir"
   },
   {
    "rank": 748,
    "owningLevel": "A2",
    "portuguese": "motivo",
    "english": "reason, motive",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "motivo"
   },
   {
    "rank": 749,
    "owningLevel": "A2",
    "portuguese": "o som",
    "english": "sound",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "o som"
   },
   {
    "rank": 750,
    "owningLevel": "A2",
    "portuguese": "obrigar",
    "english": "to force, obligate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "obrigar"
   },
   {
    "rank": 751,
    "owningLevel": "A2",
    "portuguese": "publicar",
    "english": "to publish",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "publicar"
   },
   {
    "rank": 752,
    "owningLevel": "A2",
    "portuguese": "o sol",
    "english": "sun",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "o sol"
   },
   {
    "rank": 753,
    "owningLevel": "A2",
    "portuguese": "o comércio",
    "english": "commerce, trade",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "o comércio"
   },
   {
    "rank": 754,
    "owningLevel": "A2",
    "portuguese": "bater",
    "english": "to hit, beat",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "bater"
   },
   {
    "rank": 755,
    "owningLevel": "A2",
    "portuguese": "aproveitar",
    "english": "to make good use of, to use",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "aproveitar"
   },
   {
    "rank": 756,
    "owningLevel": "A2",
    "portuguese": "depender",
    "english": "to depend",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "depender"
   },
   {
    "rank": 757,
    "owningLevel": "A2",
    "portuguese": "parar",
    "english": "to stop",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "parar"
   },
   {
    "rank": 758,
    "owningLevel": "A2",
-   "portuguese": "metro",
-   "english": "meter, subway",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "o metro",
+   "english": "meter",
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "o metro"
   },
   {
    "rank": 759,
    "owningLevel": "A2",
    "portuguese": "material",
    "english": "material",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "material"
   },
   {
    "rank": 760,
    "owningLevel": "A2",
    "portuguese": "a revista",
    "english": "magazine, periodical",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "a revista"
   },
   {
    "rank": 761,
    "owningLevel": "A2",
    "portuguese": "ocupar",
    "english": "to occupy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "ocupar"
   },
   {
    "rank": 762,
    "owningLevel": "A2",
    "portuguese": "central",
-   "english": "central, station, office",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "central; station, office",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "central"
   },
   {
    "rank": 763,
    "owningLevel": "A2",
    "portuguese": "curto",
    "english": "short",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "curto"
   },
   {
    "rank": 764,
    "owningLevel": "A2",
    "portuguese": "prova",
    "english": "proof, test, evidence",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "prova"
   },
   {
    "rank": 765,
    "owningLevel": "A2",
    "portuguese": "memória",
    "english": "memory",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "memória"
   },
   {
    "rank": 766,
    "owningLevel": "A2",
    "portuguese": "acima",
    "english": "above",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "acima"
   },
   {
    "rank": 767,
    "owningLevel": "A2",
    "portuguese": "crítica",
    "english": "criticism",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "crítica"
   },
   {
    "rank": 768,
    "owningLevel": "A2",
    "portuguese": "sinal",
    "english": "sign, signal",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "sinal"
   },
   {
    "rank": 769,
    "owningLevel": "A2",
    "portuguese": "medo",
    "english": "fear",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "medo"
   },
   {
    "rank": 770,
    "owningLevel": "A2",
    "portuguese": "profissional",
    "english": "professional",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "profissional"
   },
   {
    "rank": 771,
    "owningLevel": "A2",
    "portuguese": "objetivo",
    "english": "objective",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "objetivo"
   },
   {
    "rank": 772,
    "owningLevel": "A2",
    "portuguese": "inteiro",
    "english": "entire",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "inteiro"
   },
   {
    "rank": 773,
    "owningLevel": "A2",
    "portuguese": "venda",
    "english": "sale",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "venda"
   },
   {
    "rank": 774,
    "owningLevel": "A2",
    "portuguese": "sucesso",
    "english": "success",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "sucesso"
   },
   {
    "rank": 775,
    "owningLevel": "A2",
    "portuguese": "carreira",
    "english": "career, race",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "carreira"
   },
   {
    "rank": 776,
    "owningLevel": "A2",
    "portuguese": "assistir",
    "english": "to watch, help, attend",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "assistir"
   },
   {
    "rank": 777,
    "owningLevel": "A2",
    "portuguese": "esquerda",
    "english": "left (direction)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "esquerda"
   },
   {
    "rank": 778,
    "owningLevel": "A2",
    "portuguese": "cortar",
    "english": "to cut",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "cortar"
   },
   {
    "rank": 779,
    "owningLevel": "A2",
    "portuguese": "influência",
-   "english": "influence (noun)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "influence",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "influência"
   },
   {
    "rank": 780,
    "owningLevel": "A2",
    "portuguese": "pertencer",
    "english": "to belong to",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "pertencer"
   },
   {
    "rank": 781,
    "owningLevel": "A2",
    "portuguese": "personagem",
-   "english": "character (literature)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "character (in a story, film, etc.)",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "personagem"
   },
   {
    "rank": 782,
    "owningLevel": "A2",
    "portuguese": "obter",
    "english": "to get, obtain",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "obter"
   },
   {
    "rank": 783,
    "owningLevel": "A2",
    "portuguese": "apoiar",
    "english": "to support, uphold, sustain",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "apoiar"
   },
   {
    "rank": 784,
    "owningLevel": "A2",
    "portuguese": "funcionar",
    "english": "to function",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "funcionar"
   },
   {
    "rank": 785,
    "owningLevel": "A2",
    "portuguese": "prática",
    "english": "practice",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "prática"
   },
   {
    "rank": 786,
    "owningLevel": "A2",
    "portuguese": "formação",
    "english": "formation, graduation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "formação"
   },
   {
    "rank": 787,
    "owningLevel": "A2",
    "portuguese": "europeu",
    "english": "European",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "europeu"
   },
   {
    "rank": 788,
    "owningLevel": "A2",
    "portuguese": "conforme",
    "english": "according to",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "conforme"
   },
   {
    "rank": 789,
    "owningLevel": "A2",
    "portuguese": "preocupação",
    "english": "worry, preoccupation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "preocupação"
   },
   {
    "rank": 790,
    "owningLevel": "A2",
    "portuguese": "estabelecer",
    "english": "to establish",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "estabelecer"
   },
   {
    "rank": 791,
    "owningLevel": "A2",
    "portuguese": "produção",
    "english": "production",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "produção"
   },
   {
    "rank": 792,
    "owningLevel": "A2",
    "portuguese": "conjunto",
    "english": "set, combination, group",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "conjunto"
   },
   {
    "rank": 793,
    "owningLevel": "A2",
    "portuguese": "esforço",
    "english": "effort",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "esforço"
   },
   {
    "rank": 794,
    "owningLevel": "A2",
    "portuguese": "massa",
    "english": "mass, dough",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "massa"
   },
   {
    "rank": 795,
    "owningLevel": "A2",
    "portuguese": "comissão",
    "english": "commission",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "comissão"
   },
   {
    "rank": 796,
    "owningLevel": "A2",
    "portuguese": "porém",
    "english": "however, though",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "porém"
   },
   {
    "rank": 797,
    "owningLevel": "A2",
    "portuguese": "subir",
    "english": "to go up, climb",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "subir"
   },
   {
    "rank": 798,
    "owningLevel": "A2",
    "portuguese": "popular",
    "english": "popular",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-5-palavras-para-descrever-e-comparar",
+   "cardKey": "popular"
   },
   {
    "rank": 799,
    "owningLevel": "A2",
    "portuguese": "desenvolver",
    "english": "to develop",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "desenvolver"
   },
   {
    "rank": 800,
    "owningLevel": "A2",
    "portuguese": "rei",
    "english": "king",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "rei"
   },
   {
    "rank": 801,
    "owningLevel": "A2",
    "portuguese": "prestar",
    "english": "to render, to be useful",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "prestar"
   },
   {
    "rank": 802,
    "owningLevel": "A2",
    "portuguese": "dividir",
    "english": "to divide",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "dividir"
   },
   {
    "rank": 803,
    "owningLevel": "A2",
    "portuguese": "erro",
    "english": "error, mistake",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "erro"
   },
   {
    "rank": 804,
    "owningLevel": "A2",
    "portuguese": "gênero",
    "english": "kind, type, genus",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "gênero"
   },
   {
    "rank": 805,
    "owningLevel": "A2",
    "portuguese": "favor",
    "english": "favor",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "favor"
   },
   {
    "rank": 806,
    "owningLevel": "A2",
    "portuguese": "oficial",
    "english": "official",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "oficial"
   },
   {
    "rank": 807,
    "owningLevel": "A2",
    "portuguese": "administração",
    "english": "administration",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "administração"
   },
   {
    "rank": 808,
    "owningLevel": "A2",
    "portuguese": "reunir",
    "english": "to gather",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "reunir"
   },
   {
    "rank": 809,
    "owningLevel": "A2",
    "portuguese": "cento",
    "english": "percent",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "cento"
   },
   {
    "rank": 810,
    "owningLevel": "A2",
    "portuguese": "letra",
    "english": "letter, handwriting, lyrics",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "letra"
   },
   {
    "rank": 811,
    "owningLevel": "A2",
    "portuguese": "série",
    "english": "series",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "série"
   },
   {
    "rank": 812,
    "owningLevel": "A2",
    "portuguese": "expressão",
    "english": "expression",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "expressão"
   },
   {
    "rank": 813,
    "owningLevel": "A2",
    "portuguese": "supor",
    "english": "to suppose",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "supor"
   },
   {
    "rank": 814,
    "owningLevel": "A2",
    "portuguese": "vila",
    "english": "small town, village",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "vila"
   },
   {
    "rank": 815,
    "owningLevel": "A2",
    "portuguese": "determinar",
    "english": "to determine",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "determinar"
   },
   {
    "rank": 816,
    "owningLevel": "A2",
    "portuguese": "completamente",
    "english": "completely",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "completamente"
   },
   {
    "rank": 817,
    "owningLevel": "A2",
    "portuguese": "energia",
    "english": "energy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "energia"
   },
   {
    "rank": 818,
    "owningLevel": "A2",
    "portuguese": "presença",
    "english": "presence",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "presença"
   },
   {
    "rank": 819,
    "owningLevel": "A2",
    "portuguese": "árvore",
    "english": "tree",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "árvore"
   },
   {
    "rank": 820,
    "owningLevel": "A2",
    "portuguese": "fase",
    "english": "phase",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "fase"
   },
   {
    "rank": 821,
    "owningLevel": "A2",
    "portuguese": "encontro",
    "english": "encounter, meeting, date",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "encontro"
   },
   {
    "rank": 822,
    "owningLevel": "A2",
    "portuguese": "deputado",
    "english": "representative, deputy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "deputado"
   },
   {
    "rank": 823,
    "owningLevel": "A2",
    "portuguese": "emprego",
    "english": "job, work, employment",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "emprego"
   },
   {
    "rank": 824,
    "owningLevel": "A2",
    "portuguese": "particular",
    "english": "private, particular",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "particular"
   },
   {
    "rank": 825,
    "owningLevel": "A2",
    "portuguese": "risco",
    "english": "risk",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "risco"
   },
   {
    "rank": 826,
    "owningLevel": "A2",
    "portuguese": "belo",
    "english": "beautiful",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "belo"
   },
   {
    "rank": 827,
    "owningLevel": "A2",
    "portuguese": "destino",
    "english": "destination",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "destino"
   },
   {
    "rank": 828,
    "owningLevel": "A2",
    "portuguese": "porto",
    "english": "port",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "porto"
   },
   {
    "rank": 829,
    "owningLevel": "A2",
    "portuguese": "passageiro",
    "english": "passenger",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "passageiro"
   },
   {
    "rank": 830,
    "owningLevel": "A2",
    "portuguese": "voo",
    "english": "flight",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "voo"
   },
   {
    "rank": 831,
    "owningLevel": "A2",
    "portuguese": "mapa",
    "english": "map",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "mapa"
   },
   {
    "rank": 832,
    "owningLevel": "A2",
    "portuguese": "avenida",
    "english": "avenue",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "avenida"
   },
   {
    "rank": 833,
    "owningLevel": "A2",
    "portuguese": "pista",
    "english": "runway, lane, field, rink",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "pista"
   },
   {
    "rank": 834,
    "owningLevel": "A2",
    "portuguese": "trânsito",
    "english": "traffic",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "trânsito"
   },
   {
    "rank": 835,
    "owningLevel": "A2",
    "portuguese": "piloto",
    "english": "pilot",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "piloto"
   },
   {
    "rank": 836,
    "owningLevel": "A2",
    "portuguese": "aeroporto",
    "english": "airport",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "aeroporto"
   },
   {
    "rank": 837,
    "owningLevel": "A2",
    "portuguese": "motorista",
    "english": "driver",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "motorista"
   },
   {
    "rank": 838,
    "owningLevel": "A2",
    "portuguese": "rota",
    "english": "route",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "rota"
   },
   {
    "rank": 839,
    "owningLevel": "A2",
    "portuguese": "expedição",
    "english": "expedition",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "expedição"
   },
   {
    "rank": 840,
    "owningLevel": "A2",
    "portuguese": "trajetória",
    "english": "path, trajectory",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "trajetória"
   },
   {
    "rank": 841,
    "owningLevel": "A2",
    "portuguese": "ida",
    "english": "departure, outbound trip",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "ida"
   },
   {
    "rank": 842,
    "owningLevel": "A2",
    "portuguese": "túnel",
    "english": "tunnel",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "túnel"
   },
   {
    "rank": 843,
    "owningLevel": "A2",
    "portuguese": "navegação",
    "english": "navigation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "navegação"
   },
   {
    "rank": 844,
    "owningLevel": "A2",
    "portuguese": "embarcação",
    "english": "vessel, ship",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "embarcação"
   },
   {
    "rank": 845,
    "owningLevel": "A2",
    "portuguese": "tráfego",
    "english": "traffic",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "tráfego"
   },
   {
    "rank": 846,
    "owningLevel": "A2",
    "portuguese": "cruzamento",
    "english": "crossing, intersection",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "cruzamento"
   },
   {
    "rank": 847,
    "owningLevel": "A2",
    "portuguese": "viajante",
    "english": "traveler",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "viajante"
   },
   {
    "rank": 848,
    "owningLevel": "A2",
    "portuguese": "trilha",
    "english": "path, trail",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-5-viagem-aeroporto-e-rotas",
+   "cardKey": "trilha"
   },
   {
    "rank": 849,
    "owningLevel": "A2",
    "portuguese": "aviação",
    "english": "aviation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "aviação"
   },
   {
    "rank": 850,
    "owningLevel": "A2",
    "portuguese": "rodoviário",
    "english": "highway, road (adjective)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "rodoviário"
   },
   {
    "rank": 851,
    "owningLevel": "A2",
    "portuguese": "automóvel",
    "english": "car, automobile",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "automóvel"
   },
   {
    "rank": 852,
    "owningLevel": "A2",
    "portuguese": "navio",
    "english": "large ship",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "navio"
   },
   {
    "rank": 853,
    "owningLevel": "A2",
    "portuguese": "barco",
    "english": "small ship",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "barco"
   },
   {
    "rank": 854,
    "owningLevel": "A2",
    "portuguese": "avião",
    "english": "airplane",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "avião"
   },
   {
    "rank": 855,
    "owningLevel": "A2",
    "portuguese": "veículo",
    "english": "vehicle",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "veículo"
   },
   {
    "rank": 856,
    "owningLevel": "A2",
    "portuguese": "trem",
-   "english": "train (BR)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "train",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "trem"
   },
   {
    "rank": 857,
    "owningLevel": "A2",
    "portuguese": "caminhão",
-   "english": "lorry",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "truck",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "caminhão"
   },
   {
    "rank": 858,
    "owningLevel": "A2",
    "portuguese": "foguete",
-   "english": "rocket, fast train",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "rocket",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "foguete"
   },
   {
    "rank": 859,
    "owningLevel": "A2",
    "portuguese": "bicicleta",
    "english": "bicycle",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "bicicleta"
   },
   {
    "rank": 860,
    "owningLevel": "A2",
    "portuguese": "ônibus",
-   "english": "Bus (BP)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "bus",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "ônibus"
   },
   {
    "rank": 861,
    "owningLevel": "A2",
    "portuguese": "táxi",
    "english": "taxi",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "táxi"
   },
   {
    "rank": 862,
    "owningLevel": "A2",
    "portuguese": "canoa",
    "english": "canoe",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "canoa"
   },
   {
    "rank": 863,
    "owningLevel": "A2",
    "portuguese": "submarino",
    "english": "submarine",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "submarino"
   },
   {
    "rank": 864,
    "owningLevel": "A2",
    "portuguese": "helicóptero",
    "english": "helicopter",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "helicóptero"
   },
   {
    "rank": 865,
    "owningLevel": "A2",
    "portuguese": "bonde",
-   "english": "tram (BP)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "tram, streetcar (BR)",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-4-meios-de-transporte",
+   "cardKey": "bonde"
   },
   {
    "rank": 866,
    "owningLevel": "A2",
    "portuguese": "cena",
    "english": "scene",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "cena"
   },
   {
    "rank": 867,
    "owningLevel": "A2",
    "portuguese": "consciência",
    "english": "conscience, awareness",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "consciência"
   },
   {
    "rank": 868,
    "owningLevel": "A2",
    "portuguese": "geração",
    "english": "generation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "geração"
   },
   {
    "rank": 869,
    "owningLevel": "A2",
    "portuguese": "crime",
    "english": "crime",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "crime"
   },
   {
    "rank": 870,
    "owningLevel": "A2",
    "portuguese": "somente",
    "english": "only, solely",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "somente"
   },
   {
    "rank": 871,
    "owningLevel": "A2",
    "portuguese": "verificar",
    "english": "to verify, to check",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "verificar"
   },
   {
    "rank": 872,
    "owningLevel": "A2",
    "portuguese": "preferir",
    "english": "to prefer",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "preferir"
   },
   {
    "rank": 873,
    "owningLevel": "A2",
    "portuguese": "crise",
    "english": "crisis",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "crise"
   },
   {
    "rank": 874,
    "owningLevel": "A2",
    "portuguese": "ora",
    "english": "now, presently; well then",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "ora"
   },
   {
    "rank": 875,
    "owningLevel": "A2",
    "portuguese": "entregar",
    "english": "to deliver, give",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "entregar"
   },
   {
    "rank": 876,
    "owningLevel": "A2",
    "portuguese": "moderno",
    "english": "modern",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "moderno"
   },
   {
    "rank": 877,
    "owningLevel": "A2",
    "portuguese": "regra",
    "english": "rule",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "regra"
   },
   {
    "rank": 878,
    "owningLevel": "A2",
    "portuguese": "revelar",
    "english": "to reveal, develop (photos)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "revelar"
   },
   {
    "rank": 879,
    "owningLevel": "A2",
    "portuguese": "desejar",
    "english": "to desire, wish",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "desejar"
   },
   {
    "rank": 880,
    "owningLevel": "A2",
    "portuguese": "exatamente",
    "english": "exactly",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "exatamente"
   },
   {
    "rank": 881,
    "owningLevel": "A2",
    "portuguese": "fonte",
    "english": "source, fountain",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "fonte"
   },
   {
    "rank": 882,
    "owningLevel": "A2",
    "portuguese": "repetir",
    "english": "to repeat",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "repetir"
   },
   {
    "rank": 883,
    "owningLevel": "A2",
    "portuguese": "largo",
    "english": "wide, large, broad",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "largo"
   },
   {
    "rank": 884,
    "owningLevel": "A2",
    "portuguese": "estilo",
    "english": "style",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "estilo"
   },
   {
    "rank": 885,
    "owningLevel": "A2",
    "portuguese": "imaginar",
    "english": "to imagine",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "imaginar"
   },
   {
    "rank": 886,
    "owningLevel": "A2",
    "portuguese": "responsabilidade",
    "english": "responsibility",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "responsabilidade"
   },
   {
    "rank": 887,
    "owningLevel": "A2",
    "portuguese": "economia",
    "english": "economy",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "economia"
   },
   {
    "rank": 888,
    "owningLevel": "A2",
    "portuguese": "vale",
-   "english": "valley, receipt",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "voucher (BR); valley",
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "vale"
   },
   {
    "rank": 889,
    "owningLevel": "A2",
    "portuguese": "avançar",
    "english": "to advance",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "avançar"
   },
   {
    "rank": 890,
    "owningLevel": "A2",
    "portuguese": "observar",
    "english": "to observe",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "observar"
   },
   {
    "rank": 891,
    "owningLevel": "A2",
    "portuguese": "carne",
    "english": "meat, flesh",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "carne"
   },
   {
    "rank": 892,
    "owningLevel": "A2",
    "portuguese": "origem",
    "english": "origin, root",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "origem"
   },
   {
    "rank": 893,
    "owningLevel": "A2",
    "portuguese": "atitude",
    "english": "attitude",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "atitude"
   },
   {
    "rank": 894,
    "owningLevel": "A2",
    "portuguese": "indivíduo",
    "english": "individual",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "indivíduo"
   },
   {
    "rank": 895,
    "owningLevel": "A2",
    "portuguese": "inclusive",
    "english": "including, even",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "inclusive"
   },
   {
    "rank": 896,
    "owningLevel": "A2",
    "portuguese": "sala",
    "english": "room",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "sala"
   },
   {
    "rank": 897,
    "owningLevel": "A2",
    "portuguese": "cheio",
    "english": "full",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "cheio"
   },
   {
    "rank": 898,
    "owningLevel": "A2",
    "portuguese": "preto",
    "english": "black",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "preto"
   },
   {
    "rank": 899,
    "owningLevel": "A2",
    "portuguese": "reduzir",
    "english": "to reduce",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-5-verbos-do-trabalho-e-da-criacao",
+   "cardKey": "reduzir"
   },
   {
    "rank": 900,
    "owningLevel": "A2",
    "portuguese": "defesa",
    "english": "defense",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "defesa"
   },
   {
    "rank": 901,
    "owningLevel": "A2",
    "portuguese": "propor",
    "english": "to propose",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "propor"
   },
   {
    "rank": 902,
    "owningLevel": "A2",
    "portuguese": "civil",
    "english": "civil",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "civil"
   },
   {
    "rank": 903,
    "owningLevel": "A2",
    "portuguese": "comunicação",
    "english": "communication",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "comunicação"
   },
   {
    "rank": 904,
    "owningLevel": "A2",
    "portuguese": "resultar",
    "english": "to result",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-4-verbos-do-dia-a-dia",
+   "cardKey": "resultar"
   },
   {
    "rank": 905,
    "owningLevel": "A2",
    "portuguese": "texto",
    "english": "text",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "texto"
   },
   {
    "rank": 906,
    "owningLevel": "A2",
    "portuguese": "oportunidade",
    "english": "opportunity",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "oportunidade"
   },
   {
    "rank": 907,
    "owningLevel": "A2",
    "portuguese": "proposta",
    "english": "proposal",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "proposta"
   },
   {
    "rank": 908,
    "owningLevel": "A2",
    "portuguese": "manhã",
    "english": "morning",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "manhã"
   },
   {
    "rank": 909,
    "owningLevel": "A2",
    "portuguese": "peso",
    "english": "weight",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "peso"
   },
   {
    "rank": 910,
    "owningLevel": "A2",
    "portuguese": "entrada",
    "english": "entrance, entryway",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "entrada"
   },
   {
    "rank": 911,
    "owningLevel": "A2",
    "portuguese": "existência",
    "english": "existence",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "existência"
   },
   {
    "rank": 912,
    "owningLevel": "A2",
    "portuguese": "moeda",
    "english": "currency, coin",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "moeda"
   },
   {
    "rank": 913,
    "owningLevel": "A2",
    "portuguese": "total",
    "english": "total",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "total"
   },
   {
    "rank": 914,
    "owningLevel": "A2",
    "portuguese": "clube",
    "english": "club",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "clube"
   },
   {
    "rank": 915,
    "owningLevel": "A2",
    "portuguese": "ferro",
    "english": "iron",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "ferro"
   },
   {
    "rank": 916,
    "owningLevel": "A2",
    "portuguese": "romance",
    "english": "novel, romance",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "romance"
   },
   {
    "rank": 917,
    "owningLevel": "A2",
    "portuguese": "autoridade",
    "english": "authority",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "autoridade"
   },
   {
    "rank": 918,
    "owningLevel": "A2",
    "portuguese": "sentimento",
    "english": "feeling",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "sentimento"
   },
   {
    "rank": 919,
    "owningLevel": "A2",
    "portuguese": "grave",
    "english": "grave, serious",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "grave"
   },
   {
    "rank": 920,
    "owningLevel": "A2",
    "portuguese": "vitória",
    "english": "victory",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "vitória"
   },
   {
    "rank": 921,
    "owningLevel": "A2",
    "portuguese": "reunião",
    "english": "meeting, reunion",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "reunião"
   },
   {
    "rank": 922,
    "owningLevel": "A2",
    "portuguese": "marido",
    "english": "husband",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "marido"
   },
   {
    "rank": 923,
    "owningLevel": "A2",
    "portuguese": "interessante",
    "english": "interesting",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "interessante"
   },
   {
    "rank": 924,
    "owningLevel": "A2",
    "portuguese": "admitir",
    "english": "to admit",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "admitir"
   },
   {
    "rank": 925,
    "owningLevel": "A2",
    "portuguese": "sério",
    "english": "serious",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "sério"
   },
   {
    "rank": 926,
    "owningLevel": "A2",
    "portuguese": "operação",
    "english": "operation",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "operação"
   },
   {
    "rank": 927,
    "owningLevel": "A2",
    "portuguese": "indicar",
    "english": "to indicate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "indicar"
   },
   {
    "rank": 928,
    "owningLevel": "A2",
    "portuguese": "máximo",
    "english": "maximum",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "máximo"
   },
   {
    "rank": 929,
    "owningLevel": "A2",
    "portuguese": "normal",
    "english": "normal, norm",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "normal"
   },
   {
    "rank": 930,
    "owningLevel": "A2",
    "portuguese": "juntar",
    "english": "to join, to gather together",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "juntar"
   },
   {
    "rank": 931,
    "owningLevel": "A2",
    "portuguese": "impedir",
    "english": "to impede, prevent",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "impedir"
   },
   {
    "rank": 932,
    "owningLevel": "A2",
    "portuguese": "ilha",
    "english": "island",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "ilha"
   },
   {
    "rank": 933,
    "owningLevel": "A2",
    "portuguese": "espetáculo",
    "english": "show, spectacular",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "espetáculo"
   },
   {
    "rank": 934,
    "owningLevel": "A2",
    "portuguese": "possuir",
    "english": "to have, possess",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "possuir"
   },
   {
    "rank": 935,
    "owningLevel": "A2",
    "portuguese": "dado",
-   "english": "datum, given",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "data point; given",
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "dado"
   },
   {
    "rank": 936,
    "owningLevel": "A2",
    "portuguese": "certeza",
    "english": "certainty",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "certeza"
   },
   {
    "rank": 937,
    "owningLevel": "A2",
-   "portuguese": "torno",
-   "english": "turn, surroundings (in 'em torno de' = around)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "portuguese": "em torno de",
+   "english": "around",
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "em torno de"
   },
   {
    "rank": 938,
    "owningLevel": "A2",
    "portuguese": "frio",
    "english": "cold",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "frio"
   },
   {
    "rank": 939,
    "owningLevel": "A2",
    "portuguese": "histórico",
    "english": "historical",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "histórico"
   },
   {
    "rank": 940,
    "owningLevel": "A2",
    "portuguese": "faltar",
    "english": "to lack, miss, not be present",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "faltar"
   },
   {
    "rank": 941,
    "owningLevel": "A2",
    "portuguese": "iniciar",
    "english": "to initiate, begin",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "iniciar"
   },
   {
    "rank": 942,
    "owningLevel": "A2",
    "portuguese": "dedicar",
    "english": "to dedicate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "dedicar"
   },
   {
    "rank": 943,
    "owningLevel": "A2",
    "portuguese": "aliás",
    "english": "or rather, besides",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-6-palavras-para-conectar-e-explicar",
+   "cardKey": "aliás"
   },
   {
    "rank": 944,
    "owningLevel": "A2",
    "portuguese": "universidade",
    "english": "university",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-1-estudo-e-universidade",
+   "cardKey": "universidade"
   },
   {
    "rank": 945,
    "owningLevel": "A2",
    "portuguese": "intenção",
    "english": "intention",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-2-emocoes-desejos-e-intencoes",
+   "cardKey": "intenção"
   },
   {
    "rank": 946,
    "owningLevel": "A2",
    "portuguese": "discurso",
    "english": "speech, discourse",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-6-comunicacao-e-vida-profissional",
+   "cardKey": "discurso"
   },
   {
    "rank": 947,
    "owningLevel": "A2",
    "portuguese": "trinta",
    "english": "thirty",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "trinta"
   },
   {
    "rank": 948,
    "owningLevel": "A2",
    "portuguese": "apontar",
    "english": "to point out, indicate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "apontar"
   },
   {
    "rank": 949,
    "owningLevel": "A2",
    "portuguese": "passagem",
    "english": "ticket, fare, way, passage",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "passagem"
   },
   {
    "rank": 950,
    "owningLevel": "A2",
    "portuguese": "tema",
    "english": "theme, topic, subject",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "tema"
   },
   {
    "rank": 951,
    "owningLevel": "A2",
    "portuguese": "abandonar",
    "english": "to leave, abandon",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "abandonar"
   },
   {
    "rank": 952,
    "owningLevel": "A2",
    "portuguese": "notar",
    "english": "to note, notice",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "notar"
   },
   {
    "rank": 953,
    "owningLevel": "A2",
    "portuguese": "doente",
-   "english": "sick (person)",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "sick, ill",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "doente"
   },
   {
    "rank": 954,
    "owningLevel": "A2",
    "portuguese": "concluir",
    "english": "to conclude",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "concluir"
   },
   {
    "rank": 955,
    "owningLevel": "A2",
    "portuguese": "leite",
    "english": "milk",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "leite"
   },
   {
    "rank": 956,
    "owningLevel": "A2",
    "portuguese": "paz",
    "english": "peace",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "paz"
   },
   {
    "rank": 957,
    "owningLevel": "A2",
    "portuguese": "margem",
    "english": "margin, border, riverbank",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "margem"
   },
   {
    "rank": 958,
    "owningLevel": "A2",
    "portuguese": "ambos",
    "english": "both",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "ambos"
   },
   {
    "rank": 959,
    "owningLevel": "A2",
    "portuguese": "retirar",
    "english": "to remove",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "retirar"
   },
   {
    "rank": 960,
    "owningLevel": "A2",
    "portuguese": "pronto",
    "english": "ready",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-2-cores-tamanho-e-descricoes",
+   "cardKey": "pronto"
   },
   {
    "rank": 961,
    "owningLevel": "A2",
    "portuguese": "vencer",
    "english": "to win, triumph",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "vencer"
   },
   {
    "rank": 962,
    "owningLevel": "A2",
    "portuguese": "discussão",
    "english": "discussion, debate",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "discussão"
   },
   {
    "rank": 963,
    "owningLevel": "A2",
    "portuguese": "hospital",
    "english": "hospital",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-1-saude-corpo-e-bem-estar",
+   "cardKey": "hospital"
   },
   {
    "rank": 964,
    "owningLevel": "A2",
    "portuguese": "instrumento",
    "english": "instrument",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "instrumento"
   },
   {
    "rank": 965,
    "owningLevel": "A2",
    "portuguese": "minuto",
    "english": "minute",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "minuto"
   },
   {
    "rank": 966,
    "owningLevel": "A2",
    "portuguese": "monte",
    "english": "mount, mound, a lot of",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-4-comida-numeros-e-quantidades",
+   "cardKey": "monte"
   },
   {
    "rank": 967,
    "owningLevel": "A2",
    "portuguese": "campanha",
    "english": "campaign",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "campanha"
   },
   {
    "rank": 968,
    "owningLevel": "A2",
    "portuguese": "incluir",
    "english": "to include",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "incluir"
   },
   {
    "rank": 969,
    "owningLevel": "A2",
    "portuguese": "prever",
    "english": "to foresee",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-7-palavras-para-a-vida-em-sociedade",
+   "cardKey": "prever"
   },
   {
    "rank": 970,
    "owningLevel": "A2",
    "portuguese": "tarefa",
    "english": "assignment, task, homework",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "tarefa"
   },
   {
    "rank": 971,
    "owningLevel": "A2",
    "portuguese": "indústria",
    "english": "industry",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "indústria"
   },
   {
    "rank": 972,
    "owningLevel": "A2",
    "portuguese": "viajar",
    "english": "to travel",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "viajar"
   },
   {
    "rank": 973,
    "owningLevel": "A2",
    "portuguese": "reforma",
    "english": "reform",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-2-cidade-servicos-e-cidadania",
+   "cardKey": "reforma"
   },
   {
    "rank": 974,
    "owningLevel": "A2",
    "portuguese": "vento",
-   "english": "window",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "wind",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-6-movimento-natureza-e-tempo",
+   "cardKey": "vento"
   },
   {
    "rank": 975,
    "owningLevel": "A2",
    "portuguese": "especializar",
    "english": "to specialize in something",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "especializar"
   },
   {
    "rank": 976,
    "owningLevel": "A2",
    "portuguese": "saída",
    "english": "exit",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-3-direcoes-mapa-e-localizacao",
+   "cardKey": "saída"
   },
   {
    "rank": 977,
    "owningLevel": "A2",
    "portuguese": "esquecer",
    "english": "to forget",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "esquecer"
   },
   {
    "rank": 978,
    "owningLevel": "A2",
    "portuguese": "adquirir",
    "english": "to acquire",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v3-compras-comida-quantidades",
+   "lessonId": "a2-v3-3-compras-precos-e-pagamento",
+   "cardKey": "adquirir"
   },
   {
    "rank": 979,
    "owningLevel": "A2",
    "portuguese": "pergunta",
    "english": "question",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-2-sala-de-aula-e-aprendizagem",
+   "cardKey": "pergunta"
   },
   {
    "rank": 980,
    "owningLevel": "A2",
    "portuguese": "organização",
    "english": "organization",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-4-empresa-carreira-e-economia",
+   "cardKey": "organização"
   },
   {
    "rank": 981,
    "owningLevel": "A2",
    "portuguese": "poeta",
    "english": "poet",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "poeta"
   },
   {
    "rank": 982,
    "owningLevel": "A2",
    "portuguese": "cargo",
    "english": "position, responsibility",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "cargo"
   },
   {
    "rank": 983,
    "owningLevel": "A2",
    "portuguese": "capacidade",
    "english": "capacity",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "capacidade"
   },
   {
    "rank": 984,
    "owningLevel": "A2",
    "portuguese": "cantar",
    "english": "to sing",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-7-cultura-midia-e-lazer",
+   "cardKey": "cantar"
   },
   {
    "rank": 985,
    "owningLevel": "A2",
    "portuguese": "chefe",
    "english": "chief, boss",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v1-trabalho-estudo-profissoes",
+   "lessonId": "a2-v1-3-profissoes-e-cargos",
+   "cardKey": "chefe"
   },
   {
    "rank": 986,
    "owningLevel": "A2",
    "portuguese": "familiar",
-   "english": "relating to the family, family member",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "family (adjective); family member",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "familiar"
   },
   {
    "rank": 987,
    "owningLevel": "A2",
    "portuguese": "casamento",
    "english": "marriage, wedding",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "casamento"
   },
   {
    "rank": 988,
    "owningLevel": "A2",
    "portuguese": "casal",
    "english": "married couple",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "casal"
   },
   {
    "rank": 989,
    "owningLevel": "A2",
    "portuguese": "lar",
    "english": "home",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v2-casa-cidade-servicos",
+   "lessonId": "a2-v2-1-casa-objetos-e-materiais",
+   "cardKey": "lar"
   },
   {
    "rank": 990,
    "owningLevel": "A2",
    "portuguese": "adoção",
    "english": "adoption",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "adoção"
   },
   {
    "rank": 991,
    "owningLevel": "A2",
    "portuguese": "divórcio",
    "english": "divorce",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "divórcio"
   },
   {
    "rank": 992,
    "owningLevel": "A2",
    "portuguese": "filho",
-   "english": "son, children",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "son",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "filho"
   },
   {
    "rank": 993,
    "owningLevel": "A2",
    "portuguese": "pai",
-   "english": "father, parents",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "father",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "pai"
   },
   {
    "rank": 994,
    "owningLevel": "A2",
    "portuguese": "irmã",
    "english": "sister",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "irmã"
   },
   {
    "rank": 995,
    "owningLevel": "A2",
    "portuguese": "neto",
-   "english": "grandson, grandchildren",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "english": "grandson",
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "neto"
   },
   {
    "rank": 996,
    "owningLevel": "A2",
    "portuguese": "parente",
    "english": "relative, extended family member",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "parente"
   },
   {
    "rank": 997,
    "owningLevel": "A2",
    "portuguese": "esposa",
    "english": "wife",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "esposa"
   },
   {
    "rank": 998,
    "owningLevel": "A2",
    "portuguese": "tio",
    "english": "uncle",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "tio"
   },
   {
    "rank": 999,
    "owningLevel": "A2",
    "portuguese": "avô",
    "english": "grandfather",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "avô"
   },
   {
    "rank": 1000,
    "owningLevel": "A2",
    "portuguese": "sobrinho",
    "english": "nephew",
-   "status": "unmapped",
-   "unitId": null,
-   "lessonId": null,
-   "cardKey": null
+   "status": "mapped",
+   "unitId": "a2-v4-saude-viagem-relacoes",
+   "lessonId": "a2-v4-3-familia-e-relacoes",
+   "cardKey": "sobrinho"
   },
   {
    "rank": 1001,

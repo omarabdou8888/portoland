@@ -49,6 +49,11 @@ export const THEMES: Record<string, UnitTheme> = {
   "a1-v3-rotina-cidade-lugares": { ...blue, emoji: "🏙️", stamp: "Cidade" },
   "a1-v4-palavras-que-ligam": { ...green, emoji: "🔗", stamp: "Ligações" },
   "a1-conversa-natural": { ...yellow, emoji: "💬", stamp: "Conversa" },
+  "a2-v1-trabalho-estudo-profissoes": { ...yellow, emoji: "💼", stamp: "Trabalho" },
+  "a2-v2-casa-cidade-servicos": { ...blue, emoji: "🏘️", stamp: "Cidade" },
+  "a2-v3-compras-comida-quantidades": { ...green, emoji: "🛒", stamp: "Compras" },
+  "a2-v4-saude-viagem-relacoes": { ...yellow, emoji: "🧳", stamp: "Viagem" },
+  "a2-conversa-natural": { ...blue, emoji: "💬", stamp: "Conversa" },
 };
 
 const fallback: UnitTheme = { ...blue, emoji: "🇧🇷", stamp: "Português" };

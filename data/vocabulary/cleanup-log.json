@@ -1,7 +1,7 @@
 {
  "totalRows": 5000,
- "changedRows": 4225,
- "changes": 4397,
+ "changedRows": 4247,
+ "changes": 4435,
  "entries": [
   {
    "rank": 1,
@@ -865,6 +865,19 @@
    "notes": []
   },
   {
+   "rank": 503,
+   "portuguese": "a costa",
+   "english": "coast",
+   "changes": [
+    {
+     "field": "english",
+     "before": "coast, back (anatomy)",
+     "after": "coast"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 507,
    "portuguese": "a atividade",
    "english": "activity",
@@ -878,6 +891,19 @@
    "notes": []
   },
   {
+   "rank": 509,
+   "portuguese": "cima",
+   "english": "top; upper part (em cima = above)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "top",
+     "after": "top; upper part (em cima = above)"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 510,
    "portuguese": "tirar",
    "english": "to take out, remove",
@@ -886,6 +912,19 @@
      "field": "portuguese",
      "before": "tirar (v)",
      "after": "tirar"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 518,
+   "portuguese": "andar",
+   "english": "to walk, go, ride",
+   "changes": [
+    {
+     "field": "english",
+     "before": "to go, walk, ride",
+     "after": "to walk, go, ride"
     }
    ],
    "notes": []
@@ -925,6 +964,37 @@
      "field": "portuguese",
      "before": "crescer (v)",
      "after": "crescer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 528,
+   "portuguese": "um curso",
+   "english": "course; university subject (major)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "Course, university subject (Major)",
+     "after": "course; university subject (major)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 529,
+   "portuguese": "o princípio",
+   "english": "start, beginning; principle",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "o principio",
+     "after": "o princípio"
+    },
+    {
+     "field": "english",
+     "before": "start, beginning",
+     "after": "start, beginning; principle"
     }
    ],
    "notes": []
@@ -987,6 +1057,26 @@
    "notes": []
   },
   {
+   "rank": 545,
+   "portuguese": "no entanto",
+   "english": "however",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "entanto",
+     "after": "no entanto"
+    },
+    {
+     "field": "english",
+     "before": "however, even though",
+     "after": "however"
+    }
+   ],
+   "notes": [
+    "Source listed \"entanto\", which is not used alone; taught as the connector \"no entanto\"."
+   ]
+  },
+  {
    "rank": 550,
    "portuguese": "escolher",
    "english": "to choose",
@@ -1021,6 +1111,24 @@
      "field": "portuguese",
      "before": "matar (v)",
      "after": "matar"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 562,
+   "portuguese": "a resposta",
+   "english": "response, answer",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "a reposta",
+     "after": "a resposta"
+    },
+    {
+     "field": "english",
+     "before": "response, reply",
+     "after": "response, answer"
     }
    ],
    "notes": []
@@ -1065,6 +1173,19 @@
    "notes": []
   },
   {
+   "rank": 590,
+   "portuguese": "o espírito",
+   "english": "spirit",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "o espirito",
+     "after": "o espírito"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 599,
    "portuguese": "comprar",
    "english": "to buy",
@@ -1076,6 +1197,21 @@
     }
    ],
    "notes": []
+  },
+  {
+   "rank": 602,
+   "portuguese": "tu",
+   "english": "you (informal, regional)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "you (singular)",
+     "after": "you (informal, regional)"
+    }
+   ],
+   "notes": [
+    "Informal second-person pronoun; in Brazil it is regional and often used with third-person verb forms."
+   ]
   },
   {
    "rank": 612,
@@ -1117,6 +1253,39 @@
    "notes": []
   },
   {
+   "rank": 626,
+   "portuguese": "as calças",
+   "english": "trousers, pants",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "a calças",
+     "after": "as calças"
+    },
+    {
+     "field": "english",
+     "before": "trousers",
+     "after": "trousers, pants"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 631,
+   "portuguese": "a camisola",
+   "english": "nightgown (BR); sweater (PT)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "sweater (PT) Nightgown (BR)",
+     "after": "nightgown (BR); sweater (PT)"
+    }
+   ],
+   "notes": [
+    "Regional difference: in Brazil camisola is a nightgown; in Portugal it can mean a sweater."
+   ]
+  },
+  {
    "rank": 641,
    "portuguese": "o programa",
    "english": "program",
@@ -1143,6 +1312,26 @@
    "notes": []
   },
   {
+   "rank": 646,
+   "portuguese": "cerca de",
+   "english": "about, approximately",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "cerca",
+     "after": "cerca de"
+    },
+    {
+     "field": "english",
+     "before": "about, near, close by",
+     "after": "about, approximately"
+    }
+   ],
+   "notes": [
+    "Taught as the quantity phrase \"cerca de\" (about, approximately); cerca alone means \"fence\"."
+   ]
+  },
+  {
    "rank": 649,
    "portuguese": "mau",
    "english": "bad, evil",
@@ -1156,6 +1345,32 @@
    "notes": []
   },
   {
+   "rank": 654,
+   "portuguese": "a televisão",
+   "english": "television",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "o televisão",
+     "after": "a televisão"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 659,
+   "portuguese": "carta",
+   "english": "letter",
+   "changes": [
+    {
+     "field": "english",
+     "before": "letter (to someone)",
+     "after": "letter"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 666,
    "portuguese": "discutir",
    "english": "to discuss, dispute",
@@ -1164,6 +1379,19 @@
      "field": "portuguese",
      "before": "discutir (v)",
      "after": "discutir"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 669,
+   "portuguese": "quarto",
+   "english": "bedroom; fourth",
+   "changes": [
+    {
+     "field": "english",
+     "before": "bedroom, room, fourth",
+     "after": "bedroom; fourth"
     }
    ],
    "notes": []
@@ -1551,6 +1779,19 @@
    "notes": []
   },
   {
+   "rank": 720,
+   "portuguese": "morar",
+   "english": "to live, reside",
+   "changes": [
+    {
+     "field": "english",
+     "before": "to live (in or at), dwell",
+     "after": "to live, reside"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 721,
    "portuguese": "rápido",
    "english": "fast, rapid",
@@ -1621,6 +1862,21 @@
    "notes": []
   },
   {
+   "rank": 727,
+   "portuguese": "diante",
+   "english": "in front of (diante de)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "from then on, in front of",
+     "after": "in front of (diante de)"
+    }
+   ],
+   "notes": [
+    "Source also listed \"from then on\", which belongs to \"daí em diante\"."
+   ]
+  },
+  {
    "rank": 728,
    "portuguese": "liberdade",
    "english": "liberty, freedom",
@@ -1655,6 +1911,19 @@
      "field": "portuguese",
      "before": "provocar (v)",
      "after": "provocar"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 733,
+   "portuguese": "jogar",
+   "english": "to play (a game); to throw",
+   "changes": [
+    {
+     "field": "english",
+     "before": "to play (a game) to throw",
+     "after": "to play (a game); to throw"
     }
    ],
    "notes": []
@@ -1727,7 +1996,7 @@
   {
    "rank": 743,
    "portuguese": "polícia",
-   "english": "police force (f.); police officer (m./f.)",
+   "english": "police force; police officer",
    "changes": [
     {
      "field": "portuguese",
@@ -1737,7 +2006,7 @@
     {
      "field": "english",
      "before": "M Officer, F force",
-     "after": "police force (f.); police officer (m./f.)"
+     "after": "police force; police officer"
     }
    ],
    "notes": []
@@ -1835,21 +2104,23 @@
   },
   {
    "rank": 758,
-   "portuguese": "metro",
-   "english": "meter, subway",
+   "portuguese": "o metro",
+   "english": "meter",
    "changes": [
     {
      "field": "portuguese",
      "before": "metro (m)",
-     "after": "metro"
+     "after": "o metro"
     },
     {
      "field": "english",
      "before": "metre, subway",
-     "after": "meter, subway"
+     "after": "meter"
     }
    ],
-   "notes": []
+   "notes": [
+    "Subway is o metrô (different stressed vowel)."
+   ]
   },
   {
    "rank": 759,
@@ -1886,6 +2157,19 @@
      "field": "portuguese",
      "before": "ocupar (v)",
      "after": "ocupar"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 762,
+   "portuguese": "central",
+   "english": "central; station, office",
+   "changes": [
+    {
+     "field": "english",
+     "before": "central, station, office",
+     "after": "central; station, office"
     }
    ],
    "notes": []
@@ -2093,7 +2377,7 @@
   {
    "rank": 779,
    "portuguese": "influência",
-   "english": "influence (noun)",
+   "english": "influence",
    "changes": [
     {
      "field": "portuguese",
@@ -2103,7 +2387,20 @@
     {
      "field": "english",
      "before": "influence (n)",
-     "after": "influence (noun)"
+     "after": "influence"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 781,
+   "portuguese": "personagem",
+   "english": "character (in a story, film, etc.)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "character (literature)",
+     "after": "character (in a story, film, etc.)"
     }
    ],
    "notes": []
@@ -3064,12 +3361,17 @@
   {
    "rank": 856,
    "portuguese": "trem",
-   "english": "train (BR)",
+   "english": "train",
    "changes": [
     {
      "field": "portuguese",
      "before": "trem (m)",
      "after": "trem"
+    },
+    {
+     "field": "english",
+     "before": "train (BR)",
+     "after": "train"
     }
    ],
    "notes": []
@@ -3077,12 +3379,17 @@
   {
    "rank": 857,
    "portuguese": "caminhão",
-   "english": "lorry",
+   "english": "truck",
    "changes": [
     {
      "field": "portuguese",
      "before": "caminhão (m)",
      "after": "caminhão"
+    },
+    {
+     "field": "english",
+     "before": "lorry",
+     "after": "truck"
     }
    ],
    "notes": []
@@ -3090,12 +3397,17 @@
   {
    "rank": 858,
    "portuguese": "foguete",
-   "english": "rocket, fast train",
+   "english": "rocket",
    "changes": [
     {
      "field": "portuguese",
      "before": "foguete (m)",
      "after": "foguete"
+    },
+    {
+     "field": "english",
+     "before": "rocket, fast train",
+     "after": "rocket"
     }
    ],
    "notes": []
@@ -3116,12 +3428,17 @@
   {
    "rank": 860,
    "portuguese": "ônibus",
-   "english": "Bus (BP)",
+   "english": "bus",
    "changes": [
     {
      "field": "portuguese",
      "before": "ônibus (m)",
      "after": "ônibus"
+    },
+    {
+     "field": "english",
+     "before": "Bus (BP)",
+     "after": "bus"
     }
    ],
    "notes": []
@@ -3181,12 +3498,17 @@
   {
    "rank": 865,
    "portuguese": "bonde",
-   "english": "tram (BP)",
+   "english": "tram, streetcar (BR)",
    "changes": [
     {
      "field": "portuguese",
      "before": "bonde (m)",
      "after": "bonde"
+    },
+    {
+     "field": "english",
+     "before": "tram (BP)",
+     "after": "tram, streetcar (BR)"
     }
    ],
    "notes": []
@@ -3446,15 +3768,22 @@
   {
    "rank": 888,
    "portuguese": "vale",
-   "english": "valley, receipt",
+   "english": "voucher (BR); valley",
    "changes": [
     {
      "field": "portuguese",
      "before": "vale (m)",
      "after": "vale"
+    },
+    {
+     "field": "english",
+     "before": "valley, receipt",
+     "after": "voucher (BR); valley"
     }
    ],
-   "notes": []
+   "notes": [
+    "In Brazil a vale is a voucher or allowance; receipt is recibo."
+   ]
   },
   {
    "rank": 890,
@@ -3995,6 +4324,19 @@
    "notes": []
   },
   {
+   "rank": 935,
+   "portuguese": "dado",
+   "english": "data point; given",
+   "changes": [
+    {
+     "field": "english",
+     "before": "datum, given",
+     "after": "data point; given"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 936,
    "portuguese": "certeza",
    "english": "certainty",
@@ -4009,22 +4351,22 @@
   },
   {
    "rank": 937,
-   "portuguese": "torno",
-   "english": "turn, surroundings (in 'em torno de' = around)",
+   "portuguese": "em torno de",
+   "english": "around",
    "changes": [
     {
      "field": "portuguese",
      "before": "torno (prep) \"em torno de\"",
-     "after": "torno"
+     "after": "em torno de"
     },
     {
      "field": "english",
      "before": "around, about, surrounding",
-     "after": "turn, surroundings (in 'em torno de' = around)"
+     "after": "around"
     }
    ],
    "notes": [
-    "Source tag (prep) belongs to the phrase \"em torno de\"; torno itself is a noun."
+    "Taught as the phrase \"em torno de\" (around); source listed the noun torno with a (prep) tag."
    ]
   },
   {
@@ -4173,12 +4515,17 @@
   {
    "rank": 953,
    "portuguese": "doente",
-   "english": "sick (person)",
+   "english": "sick, ill",
    "changes": [
     {
      "field": "portuguese",
      "before": "doente (adj)",
      "after": "doente"
+    },
+    {
+     "field": "english",
+     "before": "sick (person)",
+     "after": "sick, ill"
     }
    ],
    "notes": []
@@ -4438,12 +4785,17 @@
   {
    "rank": 974,
    "portuguese": "vento",
-   "english": "window",
+   "english": "wind",
    "changes": [
     {
      "field": "portuguese",
      "before": "vento (m)",
      "after": "vento"
+    },
+    {
+     "field": "english",
+     "before": "window",
+     "after": "wind"
     }
    ],
    "notes": []
@@ -4607,6 +4959,19 @@
    "notes": []
   },
   {
+   "rank": 986,
+   "portuguese": "familiar",
+   "english": "family (adjective); family member",
+   "changes": [
+    {
+     "field": "english",
+     "before": "relating to the family, family member",
+     "after": "family (adjective); family member"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 987,
    "portuguese": "casamento",
    "english": "marriage, wedding",
@@ -4674,12 +5039,17 @@
   {
    "rank": 992,
    "portuguese": "filho",
-   "english": "son, children",
+   "english": "son",
    "changes": [
     {
      "field": "portuguese",
      "before": "filho (m)",
      "after": "filho"
+    },
+    {
+     "field": "english",
+     "before": "son, children",
+     "after": "son"
     }
    ],
    "notes": []
@@ -4687,12 +5057,17 @@
   {
    "rank": 993,
    "portuguese": "pai",
-   "english": "father, parents",
+   "english": "father",
    "changes": [
     {
      "field": "portuguese",
      "before": "pai (m)",
      "after": "pai"
+    },
+    {
+     "field": "english",
+     "before": "father, parents",
+     "after": "father"
     }
    ],
    "notes": []
@@ -4713,12 +5088,17 @@
   {
    "rank": 995,
    "portuguese": "neto",
-   "english": "grandson, grandchildren",
+   "english": "grandson",
    "changes": [
     {
      "field": "portuguese",
      "before": "neto (m)",
      "after": "neto"
+    },
+    {
+     "field": "english",
+     "before": "grandson, grandchildren",
+     "after": "grandson"
     }
    ],
    "notes": []

@@ -20,6 +20,11 @@ import { unitEntry as a1VocabBichosComidaCasa } from "./a1-v2-bichos-comida-casa
 import { unitEntry as a1VocabRotinaCidadeLugares } from "./a1-v3-rotina-cidade-lugares";
 import { unitEntry as a1VocabPalavrasQueLigam } from "./a1-v4-palavras-que-ligam";
 import { unitEntry as a1ConversaNatural } from "./a1-conversa-natural";
+import { unitEntry as a2VocabTrabalhoEstudo } from "./a2-v1-trabalho-estudo-profissoes";
+import { unitEntry as a2VocabCasaCidadeServicos } from "./a2-v2-casa-cidade-servicos";
+import { unitEntry as a2VocabComprasComidaQuantidades } from "./a2-v3-compras-comida-quantidades";
+import { unitEntry as a2VocabSaudeViagemRelacoes } from "./a2-v4-saude-viagem-relacoes";
+import { unitEntry as a2ConversaNatural } from "./a2-conversa-natural";
 
 export const registry = [
   primeiroContato,
@@ -44,4 +49,9 @@ export const registry = [
   a1VocabRotinaCidadeLugares,
   a1VocabPalavrasQueLigam,
   a1ConversaNatural,
+  a2VocabTrabalhoEstudo,
+  a2VocabCasaCidadeServicos,
+  a2VocabComprasComidaQuantidades,
+  a2VocabSaudeViagemRelacoes,
+  a2ConversaNatural,
 ];

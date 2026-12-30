@@ -5576,19 +5576,29 @@
   {
    "rank": 503,
    "portuguese": "a costa",
-   "english": "coast, back (anatomy)",
+   "english": "coast",
    "partOfSpeech": [
     "noun"
    ],
    "article": "a",
    "gender": "f",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "coast, back (anatomy)",
+     "after": "coast"
+    }
+   ]
   },
   {
    "rank": 504,
    "portuguese": "portanto",
    "english": "therefore",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "conjunction",
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -5597,7 +5607,9 @@
    "rank": 505,
    "portuguese": "aceitar",
    "english": "to accept",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -5635,7 +5647,9 @@
    "rank": 508,
    "portuguese": "natural",
    "english": "natural",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -5643,11 +5657,21 @@
   {
    "rank": 509,
    "portuguese": "cima",
-   "english": "top",
-   "partOfSpeech": [],
+   "english": "top; upper part (em cima = above)",
+   "partOfSpeech": [
+    "noun",
+    "adverb"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "f",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "top",
+     "after": "top; upper part (em cima = above)"
+    }
+   ]
   },
   {
    "rank": 510,
@@ -5693,7 +5717,9 @@
    "rank": 513,
    "portuguese": "dez",
    "english": "ten",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -5724,7 +5750,9 @@
    "rank": 516,
    "portuguese": "lançar",
    "english": "to throw, send out",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -5743,11 +5771,20 @@
   {
    "rank": 518,
    "portuguese": "andar",
-   "english": "to go, walk, ride",
-   "partOfSpeech": [],
+   "english": "to walk, go, ride",
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "to go, walk, ride",
+     "after": "to walk, go, ride"
+    }
+   ]
   },
   {
    "rank": 519,
@@ -5862,32 +5899,53 @@
    "rank": 527,
    "portuguese": "artista",
    "english": "artist",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "A2"
   },
   {
    "rank": 528,
    "portuguese": "um curso",
-   "english": "Course, university subject (Major)",
+   "english": "course; university subject (major)",
    "partOfSpeech": [
     "noun"
    ],
    "article": "um",
    "gender": "m",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "Course, university subject (Major)",
+     "after": "course; university subject (major)"
+    }
+   ]
   },
   {
    "rank": 529,
-   "portuguese": "o principio",
-   "english": "start, beginning",
+   "portuguese": "o princípio",
+   "english": "start, beginning; principle",
    "partOfSpeech": [
     "noun"
    ],
    "article": "o",
    "gender": "m",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "o principio",
+     "after": "o princípio"
+    },
+    {
+     "field": "english",
+     "before": "start, beginning",
+     "after": "start, beginning; principle"
+    }
+   ]
   },
   {
    "rank": 530,
@@ -5937,7 +5995,9 @@
    "rank": 534,
    "portuguese": "aumentar",
    "english": "to increase, augment",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6078,25 +6138,47 @@
    "rank": 544,
    "portuguese": "sobretudo",
    "english": "above all, mainly",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
   },
   {
    "rank": 545,
-   "portuguese": "entanto",
-   "english": "however, even though",
-   "partOfSpeech": [],
+   "portuguese": "no entanto",
+   "english": "however",
+   "partOfSpeech": [
+    "conjunction",
+    "adverb"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "notes": [
+    "Source listed \"entanto\", which is not used alone; taught as the connector \"no entanto\"."
+   ],
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "entanto",
+     "after": "no entanto"
+    },
+    {
+     "field": "english",
+     "before": "however, even though",
+     "after": "however"
+    }
+   ]
   },
   {
    "rank": 546,
    "portuguese": "superior",
    "english": "higher, greater, superior",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6105,7 +6187,9 @@
    "rank": 547,
    "portuguese": "gostar",
    "english": "to like",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6194,7 +6278,10 @@
    "rank": 554,
    "portuguese": "terceiro",
    "english": "third",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral",
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6203,7 +6290,9 @@
    "rank": 555,
    "portuguese": "responder",
    "english": "to respond, answer",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6212,16 +6301,20 @@
    "rank": 556,
    "portuguese": "república",
    "english": "republic",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "A2"
   },
   {
    "rank": 557,
    "portuguese": "pretender",
    "english": "to plan to, to intend",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6230,7 +6323,9 @@
    "rank": 558,
    "portuguese": "vender",
    "english": "to sell",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6277,20 +6372,34 @@
   },
   {
    "rank": 562,
-   "portuguese": "a reposta",
-   "english": "response, reply",
+   "portuguese": "a resposta",
+   "english": "response, answer",
    "partOfSpeech": [
     "noun"
    ],
    "article": "a",
    "gender": "f",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "a reposta",
+     "after": "a resposta"
+    },
+    {
+     "field": "english",
+     "before": "response, reply",
+     "after": "response, answer"
+    }
+   ]
   },
   {
    "rank": 563,
    "portuguese": "especial",
    "english": "special",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6299,7 +6408,9 @@
    "rank": 564,
    "portuguese": "menor",
    "english": "smaller, younger, least",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6319,9 +6430,12 @@
    "rank": 566,
    "portuguese": "negro",
    "english": "black, dark",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -6350,7 +6464,9 @@
    "rank": 569,
    "portuguese": "compreender",
    "english": "to understand, to comprehend",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6377,9 +6493,12 @@
    "rank": 571,
    "portuguese": "milhão",
    "english": "million",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -6415,9 +6534,12 @@
    "rank": 574,
    "portuguese": "estrangeiro",
    "english": "foreigner, stranger, foreign",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -6486,7 +6608,9 @@
    "rank": 580,
    "portuguese": "igual",
    "english": "equal",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6506,7 +6630,9 @@
    "rank": 582,
    "portuguese": "fechar",
    "english": "to shut, close",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6515,25 +6641,32 @@
    "rank": 583,
    "portuguese": "interior",
    "english": "interior",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
    "rank": 584,
    "portuguese": "dificuldade",
    "english": "difficulty",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "A2"
   },
   {
    "rank": 585,
    "portuguese": "oito",
    "english": "eight",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6542,7 +6675,9 @@
    "rank": 586,
    "portuguese": "principalmente",
    "english": "mainly, especially",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6551,7 +6686,9 @@
    "rank": 587,
    "portuguese": "decidir",
    "english": "to decide",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6571,21 +6708,30 @@
    "rank": 589,
    "portuguese": "filme",
    "english": "film, movie",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
    "rank": 590,
-   "portuguese": "o espirito",
+   "portuguese": "o espírito",
    "english": "spirit",
    "partOfSpeech": [
     "noun"
    ],
    "article": "o",
    "gender": "m",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "o espirito",
+     "after": "o espírito"
+    }
+   ]
   },
   {
    "rank": 591,
@@ -6646,16 +6792,21 @@
    "rank": 596,
    "portuguese": "presente",
    "english": "present, present time, gift",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
    "rank": 597,
    "portuguese": "cujo",
    "english": "whose",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "pronoun"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6664,7 +6815,9 @@
    "rank": 598,
    "portuguese": "sete",
    "english": "seven",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6691,7 +6844,9 @@
    "rank": 600,
    "portuguese": "transformar",
    "english": "to transform",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6710,17 +6865,31 @@
   {
    "rank": 602,
    "portuguese": "tu",
-   "english": "you (singular)",
-   "partOfSpeech": [],
+   "english": "you (informal, regional)",
+   "partOfSpeech": [
+    "pronoun"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "notes": [
+    "Informal second-person pronoun; in Brazil it is regional and often used with third-person verb forms."
+   ],
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "you (singular)",
+     "after": "you (informal, regional)"
+    }
+   ]
   },
   {
    "rank": 603,
    "portuguese": "após",
    "english": "after",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "preposition"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6729,7 +6898,9 @@
    "rank": 604,
    "portuguese": "levantar",
    "english": "to raise, stand up",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6738,7 +6909,9 @@
    "rank": 605,
    "portuguese": "mandar",
    "english": "to send, command, order",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6758,7 +6931,9 @@
    "rank": 607,
    "portuguese": "unido",
    "english": "united",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6767,7 +6942,9 @@
    "rank": 608,
    "portuguese": "sob",
    "english": "below, under, underneath",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "preposition"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6787,7 +6964,9 @@
    "rank": 610,
    "portuguese": "referir",
    "english": "to refer to",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -6825,7 +7004,9 @@
    "rank": 613,
    "portuguese": "reconhecer",
    "english": "to recognize",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2",
@@ -6841,9 +7022,11 @@
    "rank": 614,
    "portuguese": "tamanho",
    "english": "size",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -6976,14 +7159,26 @@
   },
   {
    "rank": 626,
-   "portuguese": "a calças",
-   "english": "trousers",
+   "portuguese": "as calças",
+   "english": "trousers, pants",
    "partOfSpeech": [
     "noun"
    ],
-   "article": "a",
+   "article": "as",
    "gender": "f",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "a calças",
+     "after": "as calças"
+    },
+    {
+     "field": "english",
+     "before": "trousers",
+     "after": "trousers, pants"
+    }
+   ]
   },
   {
    "rank": 627,
@@ -7032,13 +7227,23 @@
   {
    "rank": 631,
    "portuguese": "a camisola",
-   "english": "sweater (PT) Nightgown (BR)",
+   "english": "nightgown (BR); sweater (PT)",
    "partOfSpeech": [
     "noun"
    ],
    "article": "a",
    "gender": "f",
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "notes": [
+    "Regional difference: in Brazil camisola is a nightgown; in Portugal it can mean a sweater."
+   ],
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "sweater (PT) Nightgown (BR)",
+     "after": "nightgown (BR); sweater (PT)"
+    }
+   ]
   },
   {
    "rank": 632,
@@ -7132,7 +7337,9 @@
    "rank": 640,
    "portuguese": "dirigir",
    "english": "to direct, drive, conduct",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7159,7 +7366,9 @@
    "rank": 642,
    "portuguese": "tocar",
    "english": "to touch, to play (instrument)",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7168,7 +7377,9 @@
    "rank": 643,
    "portuguese": "construir",
    "english": "to construct",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7195,19 +7406,38 @@
    "rank": 645,
    "portuguese": "diverso",
    "english": "diverse, several",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
   },
   {
    "rank": 646,
-   "portuguese": "cerca",
-   "english": "about, near, close by",
-   "partOfSpeech": [],
+   "portuguese": "cerca de",
+   "english": "about, approximately",
+   "partOfSpeech": [
+    "preposition"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "notes": [
+    "Taught as the quantity phrase \"cerca de\" (about, approximately); cerca alone means \"fence\"."
+   ],
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "cerca",
+     "after": "cerca de"
+    },
+    {
+     "field": "english",
+     "before": "about, near, close by",
+     "after": "about, approximately"
+    }
+   ]
   },
   {
    "rank": 647,
@@ -7224,7 +7454,9 @@
    "rank": 648,
    "portuguese": "ninguém",
    "english": "no-one",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "pronoun"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7251,7 +7483,9 @@
    "rank": 650,
    "portuguese": "simples",
    "english": "simple",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7291,20 +7525,29 @@
   },
   {
    "rank": 654,
-   "portuguese": "o televisão",
+   "portuguese": "a televisão",
    "english": "television",
    "partOfSpeech": [
     "noun"
    ],
-   "article": "o",
-   "gender": "m",
-   "owningLevel": "A2"
+   "article": "a",
+   "gender": "f",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "o televisão",
+     "after": "a televisão"
+    }
+   ]
   },
   {
    "rank": 655,
    "portuguese": "afirmar",
    "english": "affirm",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7313,7 +7556,9 @@
    "rank": 656,
    "portuguese": "valer",
    "english": "to be worth",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7322,7 +7567,9 @@
    "rank": 657,
    "portuguese": "terminar",
    "english": "to end, finish",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7341,17 +7588,28 @@
   {
    "rank": 659,
    "portuguese": "carta",
-   "english": "letter (to someone)",
-   "partOfSpeech": [],
+   "english": "letter",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "f",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "letter (to someone)",
+     "after": "letter"
+    }
+   ]
   },
   {
    "rank": 660,
    "portuguese": "atrás",
    "english": "behind, back, ago",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7360,7 +7618,9 @@
    "rank": 661,
    "portuguese": "algo",
    "english": "something",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "pronoun"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7380,7 +7640,9 @@
    "rank": 663,
    "portuguese": "atingir",
    "english": "to reach, attain",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7389,7 +7651,9 @@
    "rank": 664,
    "portuguese": "interessar",
    "english": "to interest, concern",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7398,7 +7662,9 @@
    "rank": 665,
    "portuguese": "vinte",
    "english": "twenty",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7446,17 +7712,29 @@
   {
    "rank": 669,
    "portuguese": "quarto",
-   "english": "bedroom, room, fourth",
-   "partOfSpeech": [],
+   "english": "bedroom; fourth",
+   "partOfSpeech": [
+    "noun",
+    "numeral"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "m",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "bedroom, room, fourth",
+     "after": "bedroom; fourth"
+    }
+   ]
   },
   {
    "rank": 670,
    "portuguese": "perto",
    "english": "close",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7476,7 +7754,9 @@
    "rank": 672,
    "portuguese": "significar",
    "english": "to mean, signify",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7514,7 +7794,9 @@
    "rank": 675,
    "portuguese": "alguém",
    "english": "someone",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "pronoun"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7588,7 +7870,9 @@
    "rank": 680,
    "portuguese": "buscar",
    "english": "to look for, to search for",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -7989,9 +8273,12 @@
    "rank": 706,
    "portuguese": "inglês",
    "english": "English",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -8081,7 +8368,9 @@
    "rank": 712,
    "portuguese": "envolver",
    "english": "involve",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8155,7 +8444,9 @@
    "rank": 717,
    "portuguese": "cumprir",
    "english": "to fulfill, obey",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8199,11 +8490,20 @@
   {
    "rank": 720,
    "portuguese": "morar",
-   "english": "to live (in or at), dwell",
-   "partOfSpeech": [],
+   "english": "to live, reside",
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "to live (in or at), dwell",
+     "after": "to live, reside"
+    }
+   ]
   },
   {
    "rank": 721,
@@ -8304,7 +8604,9 @@
    "rank": 726,
    "portuguese": "exigir",
    "english": "to require, demand",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8312,11 +8614,24 @@
   {
    "rank": 727,
    "portuguese": "diante",
-   "english": "from then on, in front of",
-   "partOfSpeech": [],
+   "english": "in front of (diante de)",
+   "partOfSpeech": [
+    "adverb",
+    "preposition"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "notes": [
+    "Source also listed \"from then on\", which belongs to \"daí em diante\"."
+   ],
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "from then on, in front of",
+     "after": "in front of (diante de)"
+    }
+   ]
   },
   {
    "rank": 728,
@@ -8387,7 +8702,9 @@
    "rank": 732,
    "portuguese": "garantir",
    "english": "to guarantee",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8395,11 +8712,20 @@
   {
    "rank": 733,
    "portuguese": "jogar",
-   "english": "to play (a game) to throw",
-   "partOfSpeech": [],
+   "english": "to play (a game); to throw",
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "to play (a game) to throw",
+     "after": "to play (a game); to throw"
+    }
+   ]
   },
   {
    "rank": 734,
@@ -8423,7 +8749,9 @@
    "rank": 735,
    "portuguese": "assumir",
    "english": "to assume (a role)",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8432,7 +8760,9 @@
    "rank": 736,
    "portuguese": "oferecer",
    "english": "to offer, give",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2",
@@ -8466,7 +8796,9 @@
    "rank": 738,
    "portuguese": "preparar",
    "english": "to prepare",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8475,7 +8807,9 @@
    "rank": 739,
    "portuguese": "constituir",
    "english": "to constitute",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8530,7 +8864,7 @@
   {
    "rank": 743,
    "portuguese": "polícia",
-   "english": "police force (f.); police officer (m./f.)",
+   "english": "police force; police officer",
    "partOfSpeech": [
     "noun"
    ],
@@ -8546,7 +8880,7 @@
     {
      "field": "english",
      "before": "M Officer, F force",
-     "after": "police force (f.); police officer (m./f.)"
+     "after": "police force; police officer"
     }
    ]
   },
@@ -8572,7 +8906,9 @@
    "rank": 745,
    "portuguese": "aprender",
    "english": "to learn",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8599,7 +8935,9 @@
    "rank": 747,
    "portuguese": "fugir",
    "english": "to flee, to run away",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8637,7 +8975,9 @@
    "rank": 750,
    "portuguese": "obrigar",
    "english": "to force, obligate",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8704,7 +9044,9 @@
    "rank": 755,
    "portuguese": "aproveitar",
    "english": "to make good use of, to use",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -8747,24 +9089,27 @@
   },
   {
    "rank": 758,
-   "portuguese": "metro",
-   "english": "meter, subway",
+   "portuguese": "o metro",
+   "english": "meter",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "o",
    "gender": "m",
    "owningLevel": "A2",
+   "notes": [
+    "Subway is o metrô (different stressed vowel)."
+   ],
    "cleanup": [
     {
      "field": "portuguese",
      "before": "metro (m)",
-     "after": "metro"
+     "after": "o metro"
     },
     {
      "field": "english",
      "before": "metre, subway",
-     "after": "meter, subway"
+     "after": "meter"
     }
    ]
   },
@@ -8825,11 +9170,21 @@
   {
    "rank": 762,
    "portuguese": "central",
-   "english": "central, station, office",
-   "partOfSpeech": [],
+   "english": "central; station, office",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "A2"
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "central, station, office",
+     "after": "central; station, office"
+    }
+   ]
   },
   {
    "rank": 763,
@@ -8966,9 +9321,12 @@
    "rank": 770,
    "portuguese": "profissional",
    "english": "professional",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "A2"
   },
   {
@@ -9118,7 +9476,7 @@
   {
    "rank": 779,
    "portuguese": "influência",
-   "english": "influence (noun)",
+   "english": "influence",
    "partOfSpeech": [
     "noun"
    ],
@@ -9134,7 +9492,7 @@
     {
      "field": "english",
      "before": "influence (n)",
-     "after": "influence (noun)"
+     "after": "influence"
     }
    ]
   },
@@ -9142,7 +9500,9 @@
    "rank": 780,
    "portuguese": "pertencer",
    "english": "to belong to",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -9150,11 +9510,20 @@
   {
    "rank": 781,
    "portuguese": "personagem",
-   "english": "character (literature)",
-   "partOfSpeech": [],
+   "english": "character (in a story, film, etc.)",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "m/f",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "character (literature)",
+     "after": "character (in a story, film, etc.)"
+    }
+   ]
   },
   {
    "rank": 782,
@@ -9466,7 +9835,9 @@
    "rank": 799,
    "portuguese": "desenvolver",
    "english": "to develop",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -9511,7 +9882,9 @@
    "rank": 802,
    "portuguese": "dividir",
    "english": "to divide",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -10491,7 +10864,7 @@
   {
    "rank": 856,
    "portuguese": "trem",
-   "english": "train (BR)",
+   "english": "train",
    "partOfSpeech": [
     "noun"
    ],
@@ -10503,13 +10876,18 @@
      "field": "portuguese",
      "before": "trem (m)",
      "after": "trem"
+    },
+    {
+     "field": "english",
+     "before": "train (BR)",
+     "after": "train"
     }
    ]
   },
   {
    "rank": 857,
    "portuguese": "caminhão",
-   "english": "lorry",
+   "english": "truck",
    "partOfSpeech": [
     "noun"
    ],
@@ -10521,13 +10899,18 @@
      "field": "portuguese",
      "before": "caminhão (m)",
      "after": "caminhão"
+    },
+    {
+     "field": "english",
+     "before": "lorry",
+     "after": "truck"
     }
    ]
   },
   {
    "rank": 858,
    "portuguese": "foguete",
-   "english": "rocket, fast train",
+   "english": "rocket",
    "partOfSpeech": [
     "noun"
    ],
@@ -10539,6 +10922,11 @@
      "field": "portuguese",
      "before": "foguete (m)",
      "after": "foguete"
+    },
+    {
+     "field": "english",
+     "before": "rocket, fast train",
+     "after": "rocket"
     }
    ]
   },
@@ -10563,7 +10951,7 @@
   {
    "rank": 860,
    "portuguese": "ônibus",
-   "english": "Bus (BP)",
+   "english": "bus",
    "partOfSpeech": [
     "noun"
    ],
@@ -10575,6 +10963,11 @@
      "field": "portuguese",
      "before": "ônibus (m)",
      "after": "ônibus"
+    },
+    {
+     "field": "english",
+     "before": "Bus (BP)",
+     "after": "bus"
     }
    ]
   },
@@ -10653,7 +11046,7 @@
   {
    "rank": 865,
    "portuguese": "bonde",
-   "english": "tram (BP)",
+   "english": "tram, streetcar (BR)",
    "partOfSpeech": [
     "noun"
    ],
@@ -10665,6 +11058,11 @@
      "field": "portuguese",
      "before": "bonde (m)",
      "after": "bonde"
+    },
+    {
+     "field": "english",
+     "before": "tram (BP)",
+     "after": "tram, streetcar (BR)"
     }
    ]
   },
@@ -10762,7 +11160,9 @@
    "rank": 871,
    "portuguese": "verificar",
    "english": "to verify, to check",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -10771,7 +11171,9 @@
    "rank": 872,
    "portuguese": "preferir",
    "english": "to prefer",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -10822,7 +11224,9 @@
    "rank": 875,
    "portuguese": "entregar",
    "english": "to deliver, give",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -11046,18 +11450,26 @@
   {
    "rank": 888,
    "portuguese": "vale",
-   "english": "valley, receipt",
+   "english": "voucher (BR); valley",
    "partOfSpeech": [
     "noun"
    ],
    "article": null,
    "gender": "m",
    "owningLevel": "A2",
+   "notes": [
+    "In Brazil a vale is a voucher or allowance; receipt is recibo."
+   ],
    "cleanup": [
     {
      "field": "portuguese",
      "before": "vale (m)",
      "after": "vale"
+    },
+    {
+     "field": "english",
+     "before": "valley, receipt",
+     "after": "voucher (BR); valley"
     }
    ]
   },
@@ -11065,7 +11477,9 @@
    "rank": 889,
    "portuguese": "avançar",
    "english": "to advance",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -11236,7 +11650,9 @@
    "rank": 899,
    "portuguese": "reduzir",
    "english": "to reduce",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -11484,9 +11900,12 @@
    "rank": 913,
    "portuguese": "total",
    "english": "total",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -11745,16 +12164,22 @@
    "rank": 928,
    "portuguese": "máximo",
    "english": "maximum",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
    "rank": 929,
    "portuguese": "normal",
    "english": "normal, norm",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -11852,11 +12277,21 @@
   {
    "rank": 935,
    "portuguese": "dado",
-   "english": "datum, given",
-   "partOfSpeech": [],
+   "english": "data point; given",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "m",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "datum, given",
+     "after": "data point; given"
+    }
+   ]
   },
   {
    "rank": 936,
@@ -11878,27 +12313,27 @@
   },
   {
    "rank": 937,
-   "portuguese": "torno",
-   "english": "turn, surroundings (in 'em torno de' = around)",
+   "portuguese": "em torno de",
+   "english": "around",
    "partOfSpeech": [
-    "noun"
+    "preposition"
    ],
    "article": null,
-   "gender": "m",
+   "gender": null,
    "owningLevel": "A2",
    "notes": [
-    "Source tag (prep) belongs to the phrase \"em torno de\"; torno itself is a noun."
+    "Taught as the phrase \"em torno de\" (around); source listed the noun torno with a (prep) tag."
    ],
    "cleanup": [
     {
      "field": "portuguese",
      "before": "torno (prep) \"em torno de\"",
-     "after": "torno"
+     "after": "em torno de"
     },
     {
      "field": "english",
      "before": "around, about, surrounding",
-     "after": "turn, surroundings (in 'em torno de' = around)"
+     "after": "around"
     }
    ]
   },
@@ -11906,9 +12341,12 @@
    "rank": 938,
    "portuguese": "frio",
    "english": "cold",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "A2"
   },
   {
@@ -11951,7 +12389,9 @@
    "rank": 941,
    "portuguese": "iniciar",
    "english": "to initiate, begin",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -11978,7 +12418,9 @@
    "rank": 943,
    "portuguese": "aliás",
    "english": "or rather, besides",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -12041,7 +12483,9 @@
    "rank": 947,
    "portuguese": "trinta",
    "english": "thirty",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -12139,7 +12583,7 @@
   {
    "rank": 953,
    "portuguese": "doente",
-   "english": "sick (person)",
+   "english": "sick, ill",
    "partOfSpeech": [
     "adjective"
    ],
@@ -12151,6 +12595,11 @@
      "field": "portuguese",
      "before": "doente (adj)",
      "after": "doente"
+    },
+    {
+     "field": "english",
+     "before": "sick (person)",
+     "after": "sick, ill"
     }
    ]
   },
@@ -12248,7 +12697,9 @@
    "rank": 959,
    "portuguese": "retirar",
    "english": "to remove",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "A2"
@@ -12513,7 +12964,7 @@
   {
    "rank": 974,
    "portuguese": "vento",
-   "english": "window",
+   "english": "wind",
    "partOfSpeech": [
     "noun"
    ],
@@ -12525,6 +12976,11 @@
      "field": "portuguese",
      "before": "vento (m)",
      "after": "vento"
+    },
+    {
+     "field": "english",
+     "before": "window",
+     "after": "wind"
     }
    ]
   },
@@ -12744,11 +13200,21 @@
   {
    "rank": 986,
    "portuguese": "familiar",
-   "english": "relating to the family, family member",
-   "partOfSpeech": [],
+   "english": "family (adjective); family member",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "A2"
+   "gender": "m/f",
+   "owningLevel": "A2",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "relating to the family, family member",
+     "after": "family (adjective); family member"
+    }
+   ]
   },
   {
    "rank": 987,
@@ -12843,7 +13309,7 @@
   {
    "rank": 992,
    "portuguese": "filho",
-   "english": "son, children",
+   "english": "son",
    "partOfSpeech": [
     "noun"
    ],
@@ -12855,13 +13321,18 @@
      "field": "portuguese",
      "before": "filho (m)",
      "after": "filho"
+    },
+    {
+     "field": "english",
+     "before": "son, children",
+     "after": "son"
     }
    ]
   },
   {
    "rank": 993,
    "portuguese": "pai",
-   "english": "father, parents",
+   "english": "father",
    "partOfSpeech": [
     "noun"
    ],
@@ -12873,6 +13344,11 @@
      "field": "portuguese",
      "before": "pai (m)",
      "after": "pai"
+    },
+    {
+     "field": "english",
+     "before": "father, parents",
+     "after": "father"
     }
    ]
   },
@@ -12897,7 +13373,7 @@
   {
    "rank": 995,
    "portuguese": "neto",
-   "english": "grandson, grandchildren",
+   "english": "grandson",
    "partOfSpeech": [
     "noun"
    ],
@@ -12909,6 +13385,11 @@
      "field": "portuguese",
      "before": "neto (m)",
      "after": "neto"
+    },
+    {
+     "field": "english",
+     "before": "grandson, grandchildren",
+     "after": "grandson"
     }
    ]
   },

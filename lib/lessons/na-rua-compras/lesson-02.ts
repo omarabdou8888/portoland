@@ -50,7 +50,8 @@ export const lesson: Lesson = {
       "pt": "menor",
       "en": "smaller / younger",
       "example": "O preço aqui é menor.",
-      "exampleEn": "The price here is lower."
+      "exampleEn": "The price here is lower.",
+      "ranks": [564]
     },
     {
       "type": "vocab",

@@ -8,21 +8,24 @@ export const lesson: Lesson = {
       "pt": "alguém",
       "en": "someone / anyone",
       "example": "Alguém quer café?",
-      "exampleEn": "Does anyone want coffee?"
+      "exampleEn": "Does anyone want coffee?",
+      "ranks": [675]
     },
     {
       "type": "vocab",
       "pt": "ninguém",
       "en": "nobody / no one",
       "example": "Ninguém sabe a resposta.",
-      "exampleEn": "Nobody knows the answer."
+      "exampleEn": "Nobody knows the answer.",
+      "ranks": [648]
     },
     {
       "type": "vocab",
       "pt": "algo",
       "en": "something / anything",
       "example": "Quero algo doce.",
-      "exampleEn": "I want something sweet."
+      "exampleEn": "I want something sweet.",
+      "ranks": [661]
     },
     {
       "type": "vocab",

@@ -8,9 +8,11 @@ This build contains the complete **A1–B2 course** ready to play:
 - **A1 · Vocabulário em uso A1-V1–V4** — Pessoas e corpo; Bichos, comida e casa; Rotina, cidade e lugares; Palavras que ligam: 22 compact vocabulary lessons (440 new words from the cleaned 5,000-row deck) plus 4 checkpoints
 - **A1 · Conversa natural** — 4 teaching lessons + 1 review for everyday reactions, fillers, opinions, and storytelling chunks
 - **A2 · Units 5–8** — dia a dia e planos, histórias e planos, na rua e nas compras, necessidades e opiniões
+- **A2 · Vocabulário em uso A2-V1–V4** — Trabalho, estudo e profissões; Casa, cidade e serviços; Compras, comida e quantidades; Saúde, viagem e relações: 24 compact vocabulary lessons (496 new words from the cleaned 5,000-row deck) plus 4 checkpoints
+- **A2 · Conversa natural** — 4 teaching lessons + 1 review for verb constructions, collocations, informal reactions, disagreement, clarification, and storytelling
 - **B1 · Units 9–13** — planos, desejos e conselhos; hipóteses e condições; falando como brasileiro; pessoas, coisas e histórias; opinião, relato e conexão
 - **B2 · Units 14–17** — nuances do subjuntivo, hipóteses e argumentos, narrar/relatar/retomar, soar natural
-- 118 lessons (74 core incl. 4 conversation teaching + 18 reviews + 22 vocabulary + 4 checkpoints), 1,902 steps, 1,688 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
+- 151 lessons (78 core incl. 8 conversation teaching + 19 reviews + 46 vocabulary + 8 checkpoints), 2,230 steps, 2,246 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
 - Guest progress saved locally, with account sync and spaced review ready to connect through Supabase
 
 ## Run locally
@@ -76,12 +78,12 @@ export const lesson: Lesson = {
 | Level | Units | Core lessons | Review lessons | Vocabulary lessons | Checkpoints | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | A1 | 9 | 19 | 5 | 22 | 4 | 50 |
-| A2 | 4 | 18 | 4 | 0 | 0 | 22 |
+| A2 | 9 | 22 | 5 | 24 | 4 | 55 |
 | B1 | 5 | 20 | 5 | 0 | 0 | 25 |
 | B2 | 4 | 17 | 4 | 0 | 0 | 21 |
-| **Total** | **22** | **74** | **18** | **22** | **4** | **118** |
+| **Total** | **27** | **78** | **19** | **46** | **8** | **151** |
 
-The 70 grammar core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`; A1 also has 4 conversation teaching lessons. **A1 is complete:** 50 lessons across 9 units, 500/500 A1-band rows mapped (440 new vocabulary rows across A1-V1–V4 plus 54 existing A1 grammar vocab cards), and `data/vocabulary/status.json` marks A1 complete. The `Vocabulário em uso` and `Conversa natural` tracks are rolled out level by level; A2 is next (see `data/vocabulary/coverage-report.md`).
+The 70 grammar core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`; A1 and A2 each also have 4 conversation teaching lessons. **A1 and A2 are complete:** A2 has 55 lessons across 9 units, 1,000/1,000 cumulative rows mapped (496 new A2 vocabulary rows across A2-V1–V4 plus 4 existing A2 grammar vocab cards), and `data/vocabulary/status.json` marks A1 and A2 complete. The `Vocabulário em uso` and `Conversa natural` tracks are rolled out level by level; B1 is next (see `data/vocabulary/coverage-report.md`).
 
 ## Audio pipeline
 
@@ -147,7 +149,7 @@ components/
 lib/
   types.ts               course/lesson/step types + helpers
   levels.ts              full A1–B2 roadmap and lookups
-  lessons/               lesson content registry (22 units, 118 lessons; A1 complete with 9 units / 50 lessons)
+  lessons/               lesson content registry (27 units, 151 lessons; A1 and A2 complete with 9 units each)
   unitTheme.ts           per-unit stamps and palettes
   vocab.ts               vocabulary catalog (vocab + vocabBatch cards)
   progress.ts            localStorage progress + optional Supabase sync

@@ -2,7 +2,7 @@
 
 Source of truth for the vocabulary expansion and conversation-language revamp.
 
-**Status:** A1 complete — 50 lessons, 9 units, 500/500 A1-band rows mapped (440 new vocabulary rows + 54 existing A1 grammar cards). Awaiting approval to start A2.  
+**Status:** A1 and A2 complete — 1,000/1,000 cumulative rows mapped (A1 50 lessons; A2 55 lessons). B1 is next.  
 **Last updated:** 2026-12-30
 
 ---
@@ -284,6 +284,8 @@ Lesson load: 20 entries per lesson. A1-V4 covers 86 entries across its 4 lessons
 
 ### A2 — cover 1,000 cumulative entries
 
+> **Implemented 2026-12-30:** see `A2-plan.md` and `data/vocabulary/a2-plan.json`. Final shape: 6/7/4/7 teaching lessons (124/145/84/143 rows), a seventh A2-V2 lesson “Cultura, mídia e lazer”, A2-V3 refocused as “Compras, comida e quantidades”, and 4 existing A2 grammar cards tagged (496 new rows).
+
 **Gap:** about 471 new deck entries.
 
 **Grammar path:** unchanged — 4 units, 18 topics, 18 core lessons + 4 reviews (22 lessons).
@@ -461,7 +463,8 @@ For each level (A1 → A2 → B1 → B2):
 | 2026-12-30 | Plan | Complete | `Project-revamp.md` created; awaiting approval to start Phase 0 / A1 |
 | 2026-12-30 | Phase 0 — Foundation | Complete | Cleaned 5,000-row deck + cleanup log; vocabulary/checkpoint kinds + track-aware UI; `context` and `vocabBatch` steps; coverage validator + report; 54 existing A1 vocab cards mapped to deck ranks |
 | 2026-12-30 | A1 revamp | Complete | 50 lessons across 9 units: 19 grammar (15 core + 4 reviews), 26 vocabulary (22 lessons + 4 checkpoints), 5 Conversa natural (4 teaching + 1 review). A1 band 500/500 mapped: A1-V1 120, A1-V2 120, A1-V3 120, A1-V4 86 (including the six absorbed connector ranks), plus 54 existing A1 grammar vocab cards. Audio, validation, typecheck, lint, build, and browser QA pass. |
-| | A2 revamp | Not started | Awaiting approval to start |
+| 2026-12-30 | A2 planning | Draft ready | `A2-plan.md` + `data/vocabulary/a2-plan.json`: 500 A2 rows assigned (496 new vocabulary rows across 24 teaching lessons + 4 checkpoints, plus 4 existing grammar cards); 6/7/4/7 lesson split; cleanup list, conversation unit, audio estimate, and open decisions documented. Awaiting approval. |
+| 2026-12-30 | A2 revamp | Complete | 55 lessons across 9 units: 22 grammar (18 core + 4 reviews), 28 vocabulary (24 lessons + 4 checkpoints), 5 Conversa natural (4 teaching + 1 review). A2 band 500/500 mapped: A2-V1 124, A2-V2 145, A2-V3 84, A2-V4 143 (496 new vocabulary rows), plus 4 existing A2 grammar vocab cards. Audio (558 new clips), validation, typecheck, lint, build, and page QA pass. |
 | | B1 revamp | Not started | |
 | | B2 revamp | Not started | |
 
@@ -474,6 +477,20 @@ For each level (A1 → A2 → B1 → B2):
 - Manual browser check: A1 level page shows three tracks (Gramática em conversa, Vocabulário em uso with all four units, Conversa natural with Conversa natural A1); V3, V4, and Conversa natural unit pages list all lessons; A1-V4 lesson 1, A1-V4 checkpoint, and Conversa natural lesson 1 (context → vocab chunk with two audio buttons) load without console errors.
 - A1-V3 "Rotina, cidade e lugares": 6 vocabulary lessons + checkpoint (120 rows). A1-V4 "Palavras que ligam": 4 vocabulary lessons + checkpoint (86 rows; `a causa` ranks 343 and 349 merged onto one card, all other rows one card each). Conversa natural A1: 5 lessons (4 teaching + 1 review).
 - Duplicate-form handling retained from earlier A1-V2: `o porco` (pig, rank 16) vs. `o porco` (pork, rank 425) and `a galinha` (hen, rank 23) vs. `a galinha` (chicken meat, rank 433) are separate sense cards.
+
+### A2 full-level verification (2026-12-30)
+
+- `npm run validate` passes: 151 lessons, 2,230 steps, 2,246 spoken phrases (manifest 2,246); deck coverage mapped 1000/5000 (A1 500/500, A2 500/500). Eight duplicate-vocabulary warnings are intentional spiral recycling in the conversation track (A1/A2 chunks that return in B1 grammar).
+- `npm run coverage`: A2 band 500/500 and cumulative 1000/1000, marked complete via `data/vocabulary/status.json` (`"completedLevels": ["A1", "A2"]`).
+- `npm run typecheck`, `npm run lint`, and `npm run build` pass.
+- Audio: 558 new clips generated; 2,246 total MP3s, 27.28 MB (+6.29 MB).
+- Page QA: `/a2`, A2 vocabulary unit pages, `a2-conversa-natural`, and sample A2 vocabulary/conversation lessons return 200; the A2 level page shows the grammar track, `Vocabulário em uso` A2-V1–V4, and `Conversa natural A2`.
+- A2-V1 “Trabalho, estudo e profissões”: 6 vocabulary lessons + checkpoint (124 rows).
+- A2-V2 “Casa, cidade e serviços”: 7 vocabulary lessons + checkpoint (145 rows; includes “Cultura, mídia e lazer”).
+- A2-V3 “Compras, comida e quantidades”: 4 vocabulary lessons + checkpoint (84 rows).
+- A2-V4 “Saúde, viagem e relações”: 7 vocabulary lessons + checkpoint (143 rows).
+- Cleanup applied in `scripts/build-deck.mjs`: A2 typo, gender, article, meaning, and POS fixes recorded in `data/vocabulary/cleanup-log.json` (e.g. `a resposta`, `o princípio`, `o espírito`, `a televisão`, `as calças`, `no entanto`, `cerca de`, `em torno de`, `vento` = wind, `filho` = son).
+- Existing A2 grammar cards tagged: `menor` (564) in `na-rua-compras-3-2`; `ninguém` (648), `algo` (661), and `alguém` (675) in `necessidades-opinioes-4-2`.
 
 ---
 

@@ -21,6 +21,11 @@ import { unit as a1VocabBichosComidaCasa } from "@/lib/lessons/a1-v2-bichos-comi
 import { unit as a1VocabRotinaCidadeLugares } from "@/lib/lessons/a1-v3-rotina-cidade-lugares/unit";
 import { unit as a1VocabPalavrasQueLigam } from "@/lib/lessons/a1-v4-palavras-que-ligam/unit";
 import { unit as a1ConversaNatural } from "@/lib/lessons/a1-conversa-natural/unit";
+import { unit as a2VocabTrabalhoEstudo } from "@/lib/lessons/a2-v1-trabalho-estudo-profissoes/unit";
+import { unit as a2VocabCasaCidadeServicos } from "@/lib/lessons/a2-v2-casa-cidade-servicos/unit";
+import { unit as a2VocabComprasComidaQuantidades } from "@/lib/lessons/a2-v3-compras-comida-quantidades/unit";
+import { unit as a2VocabSaudeViagemRelacoes } from "@/lib/lessons/a2-v4-saude-viagem-relacoes/unit";
+import { unit as a2ConversaNatural } from "@/lib/lessons/a2-conversa-natural/unit";
 
 export const a1Units: Unit[] = [
   primeiroContato,
@@ -34,7 +39,17 @@ export const a1Units: Unit[] = [
   a1ConversaNatural,
 ];
 
-export const a2Units: Unit[] = [diaADiaPlanos, historiasPlanos, naRuaCompras, necessidadesOpinioes];
+export const a2Units: Unit[] = [
+  diaADiaPlanos,
+  historiasPlanos,
+  naRuaCompras,
+  necessidadesOpinioes,
+  a2VocabTrabalhoEstudo,
+  a2VocabCasaCidadeServicos,
+  a2VocabComprasComidaQuantidades,
+  a2VocabSaudeViagemRelacoes,
+  a2ConversaNatural,
+];
 
 export const b1Units: Unit[] = [
   planosDesejosConselhos,
