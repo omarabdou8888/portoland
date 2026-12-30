@@ -13747,19 +13747,24 @@
   },
   {
    "rank": 1015,
-   "portuguese": "mamãe",
-   "english": "Mum (BP)",
+   "portuguese": "a mamãe",
+   "english": "mom, mum (BR)",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "mamâe (f)",
-     "after": "mamãe"
+     "after": "a mamãe"
+    },
+    {
+     "field": "english",
+     "before": "Mum (BP)",
+     "after": "mom, mum (BR)"
     }
    ]
   },
@@ -13783,12 +13788,26 @@
   },
   {
    "rank": 1017,
-   "portuguese": "corrente",
-   "english": "current, chain",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "a corrente",
+   "english": "chain; electric current",
+   "partOfSpeech": [
+    "noun"
+   ],
+   "article": "a",
+   "gender": "f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "corrente",
+     "after": "a corrente"
+    },
+    {
+     "field": "english",
+     "before": "current, chain",
+     "after": "chain; electric current"
+    }
+   ]
   },
   {
    "rank": 1018,
@@ -13957,7 +13976,7 @@
    "portuguese": "longe",
    "english": "far",
    "partOfSpeech": [
-    "adjective"
+    "adverb"
    ],
    "article": null,
    "gender": null,
@@ -14152,12 +14171,27 @@
   },
   {
    "rank": 1038,
-   "portuguese": "técnico",
-   "english": "technical, coach, technician",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o técnico",
+   "english": "coach, technician; technical",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "técnico",
+     "after": "o técnico"
+    },
+    {
+     "field": "english",
+     "before": "technical, coach, technician",
+     "after": "coach, technician; technical"
+    }
+   ]
   },
   {
    "rank": 1039,
@@ -14593,12 +14627,27 @@
   },
   {
    "rank": 1063,
-   "portuguese": "responsável",
-   "english": "responsible, person in charge",
-   "partOfSpeech": [],
+   "portuguese": "o/a responsável",
+   "english": "person in charge; responsible",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m/f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "responsável",
+     "after": "o/a responsável"
+    },
+    {
+     "field": "english",
+     "before": "responsible, person in charge",
+     "after": "person in charge; responsible"
+    }
+   ]
   },
   {
    "rank": 1064,
@@ -14620,12 +14669,27 @@
   },
   {
    "rank": 1065,
-   "portuguese": "físico",
-   "english": "physical, physicist",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o físico",
+   "english": "physicist; physical",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "físico",
+     "after": "o físico"
+    },
+    {
+     "field": "english",
+     "before": "physical, physicist",
+     "after": "physicist; physical"
+    }
+   ]
   },
   {
    "rank": 1066,
@@ -14955,7 +15019,9 @@
    "rank": 1084,
    "portuguese": "religioso",
    "english": "religious",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -14964,7 +15030,9 @@
    "rank": 1085,
    "portuguese": "nove",
    "english": "nine",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -15081,7 +15149,9 @@
    "rank": 1092,
    "portuguese": "ideal",
    "english": "ideal",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -15288,7 +15358,9 @@
    "rank": 1104,
    "portuguese": "cobrir",
    "english": "to cover",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -15385,12 +15457,27 @@
   },
   {
    "rank": 1110,
-   "portuguese": "seguro",
-   "english": "safe, secure, insurance",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o seguro",
+   "english": "insurance; safe, secure",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "seguro",
+     "after": "o seguro"
+    },
+    {
+     "field": "english",
+     "before": "safe, secure, insurance",
+     "after": "insurance; safe, secure"
+    }
+   ]
   },
   {
    "rank": 1111,
@@ -15615,19 +15702,24 @@
   },
   {
    "rank": 1123,
-   "portuguese": "sítio",
-   "english": "site, place, small farm (BR)",
+   "portuguese": "o sítio",
+   "english": "small farm; place; website",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "o",
    "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "sítio (m)",
-     "after": "sítio"
+     "after": "o sítio"
+    },
+    {
+     "field": "english",
+     "before": "site, place, small farm (BR)",
+     "after": "small farm; place; website"
     }
    ]
   },
@@ -15892,19 +15984,30 @@
    "rank": 1138,
    "portuguese": "média",
    "english": "average",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
    "rank": 1139,
    "portuguese": "exterior",
-   "english": "outside, exterior",
-   "partOfSpeech": [],
+   "english": "exterior, outside",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "outside, exterior",
+     "after": "exterior, outside"
+    }
+   ]
   },
   {
    "rank": 1140,
@@ -16160,12 +16263,27 @@
   },
   {
    "rank": 1154,
-   "portuguese": "moral",
-   "english": "moral, ethics, morale",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "a moral",
+   "english": "morale, ethics; moral",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "a",
+   "gender": "f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "moral",
+     "after": "a moral"
+    },
+    {
+     "field": "english",
+     "before": "moral, ethics, morale",
+     "after": "morale, ethics; moral"
+    }
+   ]
   },
   {
    "rank": 1155,
@@ -17224,11 +17342,21 @@
   {
    "rank": 1213,
    "portuguese": "espanhol",
-   "english": "Spanish",
-   "partOfSpeech": [],
+   "english": "Spanish; Spaniard",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "Spanish",
+     "after": "Spanish; Spaniard"
+    }
+   ]
   },
   {
    "rank": 1214,
@@ -17324,9 +17452,12 @@
    "rank": 1219,
    "portuguese": "intelectual",
    "english": "intellectual",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "B1"
   },
   {
@@ -17531,7 +17662,9 @@
    "rank": 1231,
    "portuguese": "original",
    "english": "original",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -17611,11 +17744,21 @@
   {
    "rank": 1236,
    "portuguese": "alemão",
-   "english": "German",
-   "partOfSpeech": [],
+   "english": "German (adjective); German (language)",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "German",
+     "after": "German (adjective); German (language)"
+    }
+   ]
   },
   {
    "rank": 1237,
@@ -17745,19 +17888,25 @@
   },
   {
    "rank": 1244,
-   "portuguese": "diário",
-   "english": "diary, journal, daily",
+   "portuguese": "o diário",
+   "english": "diary, journal; daily",
    "partOfSpeech": [
-    "noun"
+    "noun",
+    "adjective"
    ],
-   "article": null,
-   "gender": "f",
+   "article": "o",
+   "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "diário (f)",
-     "after": "diário"
+     "after": "o diário"
+    },
+    {
+     "field": "english",
+     "before": "diary, journal, daily",
+     "after": "diary, journal; daily"
     }
    ]
   },
@@ -18125,7 +18274,9 @@
    "rank": 1265,
    "portuguese": "totalmente",
    "english": "totally",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -18312,19 +18463,24 @@
   },
   {
    "rank": 1276,
-   "portuguese": "fazenda",
-   "english": "farm, fabric",
+   "portuguese": "a fazenda",
+   "english": "farm, estate",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "fazenda (f)",
-     "after": "fazenda"
+     "after": "a fazenda"
+    },
+    {
+     "field": "english",
+     "before": "farm, fabric",
+     "after": "farm, estate"
     }
    ]
   },
@@ -18530,9 +18686,12 @@
    "rank": 1288,
    "portuguese": "católico",
    "english": "Catholic",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -18592,11 +18751,20 @@
   {
    "rank": 1292,
    "portuguese": "privado",
-   "english": "private, deprived",
-   "partOfSpeech": [],
+   "english": "private",
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "B1"
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "private, deprived",
+     "after": "private"
+    }
+   ]
   },
   {
    "rank": 1293,
@@ -18710,7 +18878,9 @@
    "rank": 1299,
    "portuguese": "positivo",
    "english": "positive",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -18740,19 +18910,24 @@
   },
   {
    "rank": 1301,
-   "portuguese": "ocasião",
-   "english": "occasion, chance, opportunity",
+   "portuguese": "a ocasião",
+   "english": "occasion, opportunity",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "ocasião (f)",
-     "after": "ocasião"
+     "after": "a ocasião"
+    },
+    {
+     "field": "english",
+     "before": "occasion, chance, opportunity",
+     "after": "occasion, opportunity"
     }
    ]
   },
@@ -18796,19 +18971,31 @@
    "rank": 1304,
    "portuguese": "general",
    "english": "general",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
    "rank": 1305,
    "portuguese": "montar",
-   "english": "to assemble, ride (horse)",
-   "partOfSpeech": [],
+   "english": "to assemble, put together; ride (a horse)",
+   "partOfSpeech": [
+    "verb"
+   ],
    "article": null,
    "gender": null,
-   "owningLevel": "B1"
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "to assemble, ride (horse)",
+     "after": "to assemble, put together; ride (a horse)"
+    }
+   ]
   },
   {
    "rank": 1306,
@@ -18830,7 +19017,7 @@
   },
   {
    "rank": 1307,
-   "portuguese": "cientifico",
+   "portuguese": "científico",
    "english": "scientific",
    "partOfSpeech": [
     "adjective"
@@ -18842,7 +19029,7 @@
     {
      "field": "portuguese",
      "before": "cientifico (adj)",
-     "after": "cientifico"
+     "after": "científico"
     }
    ]
   },
@@ -19064,12 +19251,21 @@
   },
   {
    "rank": 1320,
-   "portuguese": "jornalista",
+   "portuguese": "o/a jornalista",
    "english": "journalist",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m/f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "jornalista",
+     "after": "o/a jornalista"
+    }
+   ]
   },
   {
    "rank": 1321,
@@ -19438,19 +19634,19 @@
   },
   {
    "rank": 1341,
-   "portuguese": "compra",
+   "portuguese": "a compra",
    "english": "purchase",
    "partOfSpeech": [
-    "verb"
+    "noun"
    ],
-   "article": null,
-   "gender": null,
+   "article": "a",
+   "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "compra (v)",
-     "after": "compra"
+     "after": "a compra"
     }
    ]
   },
@@ -19528,19 +19724,24 @@
   },
   {
    "rank": 1346,
-   "portuguese": "ocasião",
-   "english": "occasion",
+   "portuguese": "a ocasião",
+   "english": "occasion, opportunity",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "ocaisão (f)",
-     "after": "ocasião"
+     "after": "a ocasião"
+    },
+    {
+     "field": "english",
+     "before": "occasion",
+     "after": "occasion, opportunity"
     }
    ]
   },
@@ -19618,8 +19819,8 @@
   },
   {
    "rank": 1351,
-   "portuguese": "quotidiano",
-   "english": "day-to-day",
+   "portuguese": "cotidiano",
+   "english": "daily, day-to-day",
    "partOfSpeech": [
     "adjective"
    ],
@@ -19630,7 +19831,12 @@
     {
      "field": "portuguese",
      "before": "quotidiano (adj)",
-     "after": "quotidiano"
+     "after": "cotidiano"
+    },
+    {
+     "field": "english",
+     "before": "day-to-day",
+     "after": "daily, day-to-day"
     }
    ]
   },
@@ -19697,7 +19903,9 @@
    "rank": 1355,
    "portuguese": "iminente",
    "english": "imminent",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -19939,54 +20147,66 @@
    "rank": 1368,
    "portuguese": "domingo",
    "english": "Sunday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
    "rank": 1369,
    "portuguese": "segunda-feira",
    "english": "Monday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
    "rank": 1370,
    "portuguese": "terça-feira",
    "english": "Tuesday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
    "rank": 1371,
    "portuguese": "quarta-feira",
    "english": "Wednesday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
    "rank": 1372,
    "portuguese": "quinta-feira",
    "english": "Thursday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
    "rank": 1373,
    "portuguese": "sexta-feira",
    "english": "Friday",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
@@ -20009,111 +20229,219 @@
   },
   {
    "rank": 1375,
-   "portuguese": "Janeiro",
+   "portuguese": "janeiro",
    "english": "January",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Janeiro",
+     "after": "janeiro"
+    }
+   ]
   },
   {
    "rank": 1376,
-   "portuguese": "Fevereiro",
+   "portuguese": "fevereiro",
    "english": "February",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Fevereiro",
+     "after": "fevereiro"
+    }
+   ]
   },
   {
    "rank": 1377,
-   "portuguese": "Março",
+   "portuguese": "março",
    "english": "March",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Março",
+     "after": "março"
+    }
+   ]
   },
   {
    "rank": 1378,
-   "portuguese": "Abril",
+   "portuguese": "abril",
    "english": "April",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Abril",
+     "after": "abril"
+    }
+   ]
   },
   {
    "rank": 1379,
-   "portuguese": "Maio",
+   "portuguese": "maio",
    "english": "May",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Maio",
+     "after": "maio"
+    }
+   ]
   },
   {
    "rank": 1380,
-   "portuguese": "Junho",
+   "portuguese": "junho",
    "english": "June",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Junho",
+     "after": "junho"
+    }
+   ]
   },
   {
    "rank": 1381,
-   "portuguese": "Julho",
+   "portuguese": "julho",
    "english": "July",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Julho",
+     "after": "julho"
+    }
+   ]
   },
   {
    "rank": 1382,
-   "portuguese": "Agosto",
+   "portuguese": "agosto",
    "english": "August",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Agosto",
+     "after": "agosto"
+    }
+   ]
   },
   {
    "rank": 1383,
-   "portuguese": "Setembro",
+   "portuguese": "setembro",
    "english": "September",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Setembro",
+     "after": "setembro"
+    }
+   ]
   },
   {
    "rank": 1384,
-   "portuguese": "Outubro",
+   "portuguese": "outubro",
    "english": "October",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Outubro",
+     "after": "outubro"
+    }
+   ]
   },
   {
    "rank": 1385,
-   "portuguese": "Novembro",
+   "portuguese": "novembro",
    "english": "November",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Novembro",
+     "after": "novembro"
+    }
+   ]
   },
   {
    "rank": 1386,
-   "portuguese": "Dezembro",
+   "portuguese": "dezembro",
    "english": "December",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "Dezembro",
+     "after": "dezembro"
+    }
+   ]
   },
   {
    "rank": 1387,
@@ -20136,11 +20464,20 @@
   {
    "rank": 1388,
    "portuguese": "outono",
-   "english": "Autumn",
-   "partOfSpeech": [],
+   "english": "autumn",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "Autumn",
+     "after": "autumn"
+    }
+   ]
   },
   {
    "rank": 1389,
@@ -20162,19 +20499,25 @@
   },
   {
    "rank": 1390,
-   "portuguese": "policial",
-   "english": "Police",
+   "portuguese": "o/a policial",
+   "english": "police officer; police",
    "partOfSpeech": [
-    "noun"
+    "noun",
+    "adjective"
    ],
    "article": null,
-   "gender": "m",
+   "gender": "m/f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "policial (m)",
-     "after": "policial"
+     "after": "o/a policial"
+    },
+    {
+     "field": "english",
+     "before": "Police",
+     "after": "police officer; police"
     }
    ]
   },
@@ -21195,9 +21538,12 @@
    "rank": 1447,
    "portuguese": "italiano",
    "english": "Italian",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -21258,7 +21604,9 @@
    "rank": 1451,
    "portuguese": "musical",
    "english": "musical",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -21363,7 +21711,7 @@
    "portuguese": "quinze",
    "english": "fifteen",
    "partOfSpeech": [
-    "noun"
+    "numeral"
    ],
    "article": null,
    "gender": "f",
@@ -21883,11 +22231,20 @@
   {
    "rank": 1486,
    "portuguese": "sexo",
-   "english": "gender, sex",
-   "partOfSpeech": [],
+   "english": "sex, gender",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "gender, sex",
+     "after": "sex, gender"
+    }
+   ]
   },
   {
    "rank": 1487,
@@ -22109,9 +22466,12 @@
    "rank": 1499,
    "portuguese": "africano",
    "english": "African",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -22136,9 +22496,12 @@
    "rank": 1501,
    "portuguese": "complexo",
    "english": "complex",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -22181,7 +22544,9 @@
    "rank": 1504,
    "portuguese": "especialmente",
    "english": "especially",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adverb"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -22393,9 +22758,11 @@
    "rank": 1516,
    "portuguese": "milhar",
    "english": "thousand",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -22564,9 +22931,12 @@
    "rank": 1526,
    "portuguese": "extremo",
    "english": "extreme",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -22787,19 +23157,19 @@
   },
   {
    "rank": 1539,
-   "portuguese": "equipa",
+   "portuguese": "a equipe",
    "english": "team",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "equipa (f)",
-     "after": "equipa"
+     "after": "a equipe"
     }
    ]
   },
@@ -22877,19 +23247,19 @@
   },
   {
    "rank": 1544,
-   "portuguese": "desporto",
+   "portuguese": "o esporte",
    "english": "sport",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "o",
    "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "desporto (m)",
-     "after": "desporto"
+     "after": "o esporte"
     }
    ]
   },
@@ -22949,19 +23319,19 @@
   },
   {
    "rank": 1548,
-   "portuguese": "golo",
+   "portuguese": "o gol",
    "english": "goal",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "o",
    "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "golo (m)",
-     "after": "golo"
+     "after": "o gol"
     }
    ]
   },
@@ -23131,9 +23501,11 @@
    "rank": 1558,
    "portuguese": "defensor",
    "english": "defender",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -23158,46 +23530,63 @@
    "rank": 1560,
    "portuguese": "lutador",
    "english": "fighter, boxer",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
    "rank": 1561,
    "portuguese": "tenista",
    "english": "tennis player",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "B1"
   },
   {
    "rank": 1562,
    "portuguese": "goleiro",
    "english": "goalkeeper",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
    "rank": 1563,
    "portuguese": "ciclista",
    "english": "cyclist",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "B1"
   },
   {
    "rank": 1564,
    "portuguese": "futebolista",
-   "english": "football player",
-   "partOfSpeech": [],
+   "english": "footballer, soccer player",
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m/f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "football player",
+     "after": "footballer, soccer player"
+    }
+   ]
   },
   {
    "rank": 1565,
@@ -23954,19 +24343,24 @@
   },
   {
    "rank": 1606,
-   "portuguese": "príncipe",
-   "english": "Prince",
+   "portuguese": "o príncipe",
+   "english": "prince",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "o",
    "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "príncipe (m)",
-     "after": "príncipe"
+     "after": "o príncipe"
+    },
+    {
+     "field": "english",
+     "before": "Prince",
+     "after": "prince"
     }
    ]
   },
@@ -24478,7 +24872,9 @@
    "rank": 1635,
    "portuguese": "constante",
    "english": "constant",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -24647,19 +25043,19 @@
   },
   {
    "rank": 1645,
-   "portuguese": "excepção",
+   "portuguese": "a exceção",
    "english": "exception",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "a",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "excepção (f)",
-     "after": "excepção"
+     "after": "a exceção"
     }
    ]
   },
@@ -24737,12 +25133,27 @@
   },
   {
    "rank": 1650,
-   "portuguese": "crítico",
-   "english": "critic, critical",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o crítico",
+   "english": "critic; critical",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "crítico",
+     "after": "o crítico"
+    },
+    {
+     "field": "english",
+     "before": "critic, critical",
+     "after": "critic; critical"
+    }
+   ]
   },
   {
    "rank": 1651,
@@ -25023,9 +25434,12 @@
    "rank": 1666,
    "portuguese": "comunista",
    "english": "communist",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "B1"
   },
   {
@@ -25048,12 +25462,21 @@
   },
   {
    "rank": 1668,
-   "portuguese": "representante",
+   "portuguese": "o/a representante",
    "english": "representative",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m/f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "representante",
+     "after": "o/a representante"
+    }
+   ]
   },
   {
    "rank": 1669,
@@ -25147,17 +25570,25 @@
   },
   {
    "rank": 1674,
-   "portuguese": "coletivo",
-   "english": "collective, public transport",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
+   "portuguese": "o coletivo",
+   "english": "collective; public transport",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "colectivo",
-     "after": "coletivo"
+     "after": "o coletivo"
+    },
+    {
+     "field": "english",
+     "before": "collective, public transport",
+     "after": "collective; public transport"
     }
    ]
   },
@@ -25325,12 +25756,27 @@
   },
   {
    "rank": 1684,
-   "portuguese": "executivo",
-   "english": "executive (branch)",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o executivo",
+   "english": "executive",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "executivo",
+     "after": "o executivo"
+    },
+    {
+     "field": "english",
+     "before": "executive (branch)",
+     "after": "executive"
+    }
+   ]
   },
   {
    "rank": 1685,
@@ -25424,12 +25870,27 @@
   },
   {
    "rank": 1690,
-   "portuguese": "empregado",
-   "english": "employee, employed",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o empregado",
+   "english": "employee; employed",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "empregado",
+     "after": "o empregado"
+    },
+    {
+     "field": "english",
+     "before": "employee, employed",
+     "after": "employee; employed"
+    }
+   ]
   },
   {
    "rank": 1691,
@@ -25615,7 +26076,9 @@
    "rank": 1701,
    "portuguese": "plástico",
    "english": "plastic",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -25660,9 +26123,11 @@
    "rank": 1704,
    "portuguese": "juventude",
    "english": "youth",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "f",
    "owningLevel": "B1"
   },
   {
@@ -25939,9 +26404,12 @@
    "rank": 1720,
    "portuguese": "russo",
    "english": "Russian",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -26126,12 +26594,27 @@
   },
   {
    "rank": 1731,
-   "portuguese": "vazio",
-   "english": "empty, emptiness",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o vazio",
+   "english": "emptiness; empty",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "vazio",
+     "after": "o vazio"
+    },
+    {
+     "field": "english",
+     "before": "empty, emptiness",
+     "after": "emptiness; empty"
+    }
+   ]
   },
   {
    "rank": 1732,
@@ -26353,7 +26836,9 @@
    "rank": 1744,
    "portuguese": "doze",
    "english": "twelve",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -26416,19 +26901,36 @@
    "rank": 1748,
    "portuguese": "quarenta",
    "english": "forty",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "numeral"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
   },
   {
    "rank": 1749,
-   "portuguese": "fiscal",
-   "english": "fiscal, customs inspector",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o fiscal",
+   "english": "tax inspector; tax, fiscal",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "fiscal",
+     "after": "o fiscal"
+    },
+    {
+     "field": "english",
+     "before": "fiscal, customs inspector",
+     "after": "tax inspector; tax, fiscal"
+    }
+   ]
   },
   {
    "rank": 1750,
@@ -26471,10 +26973,10 @@
    "portuguese": "cinquenta",
    "english": "fifty",
    "partOfSpeech": [
-    "noun"
+    "numeral"
    ],
    "article": null,
-   "gender": "f",
+   "gender": null,
    "owningLevel": "B1",
    "cleanup": [
     {
@@ -27211,12 +27713,27 @@
   },
   {
    "rank": 1793,
-   "portuguese": "imóvel",
-   "english": "real estate, immobile",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o imóvel",
+   "english": "property, real estate; immobile",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "imóvel",
+     "after": "o imóvel"
+    },
+    {
+     "field": "english",
+     "before": "real estate, immobile",
+     "after": "property, real estate; immobile"
+    }
+   ]
   },
   {
    "rank": 1794,
@@ -27238,12 +27755,21 @@
   },
   {
    "rank": 1795,
-   "portuguese": "habitante",
+   "portuguese": "o/a habitante",
    "english": "inhabitant",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m/f",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "habitante",
+     "after": "o/a habitante"
+    }
+   ]
   },
   {
    "rank": 1796,
@@ -27321,9 +27847,12 @@
    "rank": 1800,
    "portuguese": "japonês",
    "english": "Japanese",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -27400,12 +27929,27 @@
   },
   {
    "rank": 1805,
-   "portuguese": "móvel",
-   "english": "piece of furniture",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o móvel",
+   "english": "piece of furniture; mobile",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "móvel",
+     "after": "o móvel"
+    },
+    {
+     "field": "english",
+     "before": "piece of furniture",
+     "after": "piece of furniture; mobile"
+    }
+   ]
   },
   {
    "rank": 1806,
@@ -27644,11 +28188,21 @@
   {
    "rank": 1819,
    "portuguese": "estreito",
-   "english": "straight, narrow, strait",
-   "partOfSpeech": [],
+   "english": "narrow; strait",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "straight, narrow, strait",
+     "after": "narrow; strait"
+    }
+   ]
   },
   {
    "rank": 1820,
@@ -27785,7 +28339,9 @@
    "rank": 1827,
    "portuguese": "doméstico",
    "english": "domestic",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -27794,9 +28350,12 @@
    "rank": 1828,
    "portuguese": "socialista",
    "english": "socialist",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m/f",
    "owningLevel": "B1"
   },
   {
@@ -28387,7 +28946,7 @@
   },
   {
    "rank": 1861,
-   "portuguese": "especifico",
+   "portuguese": "específico",
    "english": "specific",
    "partOfSpeech": [
     "adjective"
@@ -28399,7 +28958,7 @@
     {
      "field": "portuguese",
      "before": "especifico (adj)",
-     "after": "especifico"
+     "after": "específico"
     }
    ]
   },
@@ -28623,7 +29182,9 @@
    "rank": 1874,
    "portuguese": "ai",
    "english": "oh, ouch, ow",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "interjection"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1"
@@ -28871,7 +29432,9 @@
    "rank": 1888,
    "portuguese": "úmido",
    "english": "humid",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective"
+   ],
    "article": null,
    "gender": null,
    "owningLevel": "B1",
@@ -29012,11 +29575,21 @@
   {
    "rank": 1896,
    "portuguese": "mulato",
-   "english": "mulatto",
-   "partOfSpeech": [],
+   "english": "brown-skinned; mulatto",
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "english",
+     "before": "mulatto",
+     "after": "brown-skinned; mulatto"
+    }
+   ]
   },
   {
    "rank": 1897,
@@ -29040,9 +29613,12 @@
    "rank": 1898,
    "portuguese": "adulto",
    "english": "adult",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -29371,12 +29947,22 @@
   },
   {
    "rank": 1917,
-   "portuguese": "líquido",
+   "portuguese": "o líquido",
    "english": "liquid",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "líquido",
+     "after": "o líquido"
+    }
+   ]
   },
   {
    "rank": 1918,
@@ -29917,19 +30503,19 @@
   },
   {
    "rank": 1947,
-   "portuguese": "féria",
+   "portuguese": "as férias",
    "english": "vacation, holidays",
    "partOfSpeech": [
     "noun"
    ],
-   "article": null,
+   "article": "as",
    "gender": "f",
    "owningLevel": "B1",
    "cleanup": [
     {
      "field": "portuguese",
      "before": "féria (f)",
-     "after": "féria"
+     "after": "as férias"
     }
    ]
   },
@@ -30369,9 +30955,12 @@
    "rank": 1972,
    "portuguese": "quadrado",
    "english": "square, squared",
-   "partOfSpeech": [],
+   "partOfSpeech": [
+    "adjective",
+    "noun"
+   ],
    "article": null,
-   "gender": null,
+   "gender": "m",
    "owningLevel": "B1"
   },
   {
@@ -30845,12 +31434,27 @@
   },
   {
    "rank": 1999,
-   "portuguese": "músico",
-   "english": "musician, musical",
-   "partOfSpeech": [],
-   "article": null,
-   "gender": null,
-   "owningLevel": "B1"
+   "portuguese": "o músico",
+   "english": "musician; musical",
+   "partOfSpeech": [
+    "noun",
+    "adjective"
+   ],
+   "article": "o",
+   "gender": "m",
+   "owningLevel": "B1",
+   "cleanup": [
+    {
+     "field": "portuguese",
+     "before": "músico",
+     "after": "o músico"
+    },
+    {
+     "field": "english",
+     "before": "musician, musical",
+     "after": "musician; musical"
+    }
+   ]
   },
   {
    "rank": 2000,

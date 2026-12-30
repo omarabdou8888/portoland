@@ -26,6 +26,15 @@ import { unit as a2VocabCasaCidadeServicos } from "@/lib/lessons/a2-v2-casa-cida
 import { unit as a2VocabComprasComidaQuantidades } from "@/lib/lessons/a2-v3-compras-comida-quantidades/unit";
 import { unit as a2VocabSaudeViagemRelacoes } from "@/lib/lessons/a2-v4-saude-viagem-relacoes/unit";
 import { unit as a2ConversaNatural } from "@/lib/lessons/a2-conversa-natural/unit";
+import { unit as b1VocabTrabalhoDinheiroSociedade } from "@/lib/lessons/b1-v1-trabalho-dinheiro-sociedade/unit";
+import { unit as b1VocabEducacaoCulturaMidiaEsporte } from "@/lib/lessons/b1-v2-educacao-cultura-midia-esporte/unit";
+import { unit as b1VocabSaudeCienciaTecnologiaMateriais } from "@/lib/lessons/b1-v3-saude-ciencia-tecnologia-materiais/unit";
+import { unit as b1VocabCidadeViagemMeioAmbiente } from "@/lib/lessons/b1-v4-cidade-viagem-meio-ambiente/unit";
+import { unit as b1VocabRelacoesEmocoesCarater } from "@/lib/lessons/b1-v5-relacoes-emocoes-carater/unit";
+import { unit as b1VocabVerbosAcaoMudancaAvaliacao } from "@/lib/lessons/b1-v6-verbos-acao-mudanca-avaliacao/unit";
+import { unit as b1VocabAdjetivosAdverbiosNuance } from "@/lib/lessons/b1-v7-adjetivos-adverbios-nuance/unit";
+import { unit as b1VocabConectoresOpiniaoDiscurso } from "@/lib/lessons/b1-v8-conectores-opiniao-discurso/unit";
+import { unit as b1ConversaNatural } from "@/lib/lessons/b1-conversa-natural/unit";
 
 export const a1Units: Unit[] = [
   primeiroContato,
@@ -57,6 +66,15 @@ export const b1Units: Unit[] = [
   falandoComoBrasileiro,
   pessoasCoisasHistorias,
   opiniaoRelatoConexao,
+  b1VocabTrabalhoDinheiroSociedade,
+  b1VocabEducacaoCulturaMidiaEsporte,
+  b1VocabSaudeCienciaTecnologiaMateriais,
+  b1VocabCidadeViagemMeioAmbiente,
+  b1VocabRelacoesEmocoesCarater,
+  b1VocabVerbosAcaoMudancaAvaliacao,
+  b1VocabAdjetivosAdverbiosNuance,
+  b1VocabConectoresOpiniaoDiscurso,
+  b1ConversaNatural,
 ];
 
 export const b2Units: Unit[] = [nuancesSubjuntivo, hipotesesArgumentos, narrarRelatarRetomar, soarNatural];

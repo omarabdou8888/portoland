@@ -2,7 +2,7 @@
 
 Source of truth for the vocabulary expansion and conversation-language revamp.
 
-**Status:** A1 and A2 complete — 1,000/1,000 cumulative rows mapped (A1 50 lessons; A2 55 lessons). B1 is next.  
+**Status:** A1, A2 and B1 complete — 2,000/2,000 cumulative rows mapped (A1 50 lessons; A2 55 lessons; B1 78 lessons). B2 is next.  
 **Last updated:** 2026-12-30
 
 ---
@@ -322,6 +322,8 @@ Lesson load: 20 entries per lesson.
 
 ### B1 — cover 2,000 cumulative entries
 
+> **Implemented 2026-12-30:** see `B1-plan.md` and `data/vocabulary/b1-plan.json`. Final shape: 40 teaching lessons across 8 units (5/5/5/6/5/5/5/4 split; 130/125/134/135/125/125/112/114 rows), 8 checkpoints, 0 existing grammar cards matched, all 1,000 rows new, plus `Conversa natural B1` (4 teaching + 1 review). Unit adjustments: V2 adds esporte, V3 adds materiais, V4 gains two time lessons, V8 has four teaching lessons.
+
 **Gap:** about 982 new deck entries.
 
 **Grammar path:** unchanged — 5 units, 20 topics, 20 core lessons + 5 reviews (25 lessons).
@@ -465,7 +467,8 @@ For each level (A1 → A2 → B1 → B2):
 | 2026-12-30 | A1 revamp | Complete | 50 lessons across 9 units: 19 grammar (15 core + 4 reviews), 26 vocabulary (22 lessons + 4 checkpoints), 5 Conversa natural (4 teaching + 1 review). A1 band 500/500 mapped: A1-V1 120, A1-V2 120, A1-V3 120, A1-V4 86 (including the six absorbed connector ranks), plus 54 existing A1 grammar vocab cards. Audio, validation, typecheck, lint, build, and browser QA pass. |
 | 2026-12-30 | A2 planning | Draft ready | `A2-plan.md` + `data/vocabulary/a2-plan.json`: 500 A2 rows assigned (496 new vocabulary rows across 24 teaching lessons + 4 checkpoints, plus 4 existing grammar cards); 6/7/4/7 lesson split; cleanup list, conversation unit, audio estimate, and open decisions documented. Awaiting approval. |
 | 2026-12-30 | A2 revamp | Complete | 55 lessons across 9 units: 22 grammar (18 core + 4 reviews), 28 vocabulary (24 lessons + 4 checkpoints), 5 Conversa natural (4 teaching + 1 review). A2 band 500/500 mapped: A2-V1 124, A2-V2 145, A2-V3 84, A2-V4 143 (496 new vocabulary rows), plus 4 existing A2 grammar vocab cards. Audio (558 new clips), validation, typecheck, lint, build, and page QA pass. |
-| | B1 revamp | Not started | |
+| 2026-12-30 | B1 planning | Draft ready | `B1-plan.md` + `data/vocabulary/b1-plan.json`: 1,000 B1 rows assigned exactly once across 8 units, 40 teaching lessons, 8 checkpoints (no existing grammar cards; all rows new); 5/5/5/6/5/5/5/4 lesson split; cleanup table, conversation unit, audio estimate, and open decisions documented. Awaiting approval. |
+| 2026-12-30 | B1 revamp | Complete | 78 lessons across 14 units: 25 grammar (20 core + 5 reviews), 48 vocabulary (40 lessons + 8 checkpoints), 5 Conversa natural (4 teaching + 1 review). B1 band 1000/1000 mapped: B1-V1 130, B1-V2 125, B1-V3 134, B1-V4 135, B1-V5 125, B1-V6 125, B1-V7 112, B1-V8 114 (1,000 new vocabulary rows; `a ocasião` 1301+1346 shared card). Audio (1,059 new clips), validation, typecheck, lint, build, and page QA pass; 105 B1 cleanup overrides applied. |
 | | B2 revamp | Not started | |
 
 ### A1 full-level verification (2026-12-30)
@@ -491,6 +494,19 @@ For each level (A1 → A2 → B1 → B2):
 - A2-V4 “Saúde, viagem e relações”: 7 vocabulary lessons + checkpoint (143 rows).
 - Cleanup applied in `scripts/build-deck.mjs`: A2 typo, gender, article, meaning, and POS fixes recorded in `data/vocabulary/cleanup-log.json` (e.g. `a resposta`, `o princípio`, `o espírito`, `a televisão`, `as calças`, `no entanto`, `cerca de`, `em torno de`, `vento` = wind, `filho` = son).
 - Existing A2 grammar cards tagged: `menor` (564) in `na-rua-compras-3-2`; `ninguém` (648), `algo` (661), and `alguém` (675) in `necessidades-opinioes-4-2`.
+
+---
+
+### B1 full-level verification (2026-12-30)
+
+- `npm run validate` passes: 204 lessons, 2,819 steps, 3,305 spoken phrases (manifest 3,305); deck coverage mapped 2000/5000 (A1 500/500, A2 500/500, B1 1000/1000). Ten duplicate-vocabulary warnings are intentional spiral recycling in the conversation/grammar tracks (the eight previous A1/A2→B1 grammar warnings plus `mesmo assim` and `deixa pra lá` returning in B2 grammar/conversation).
+- `npm run coverage`: B1 band 1000/1000 cumulative 2000/2000, marked complete via `data/vocabulary/status.json` (`"currentLevel": "B1"`, `"completedLevels": ["A1", "A2", "B1"]`).
+- `npm run typecheck`, `npm run lint`, and `npm run build` pass.
+- Audio: 1,059 new clips generated (2,246 → 3,305 MP3s); 39.08 MB total (+11.80 MB).
+- Page QA: `/b1`, B1 vocabulary unit pages, `b1-conversa-natural`, and sample B1 vocabulary/checkpoint/conversation lesson routes return 200; `/b1` shows the grammar track, `Vocabulário em uso` B1-V1–V8, and `Conversa natural B1`.
+- B1 vocabulary track: V1 130 rows (5 lessons), V2 125 (5), V3 134 (5), V4 135 (6), V5 125 (5), V6 125 (5), V7 112 (5), V8 114 (4), plus 8 checkpoints. `b1-v3-5-materiais-medidas-e-objetos` includes `plástico` (1701, adjective) as a separate POS card from 1169 (noun); `a ocasião` (1301 + 1346) is one shared card in `b1-v5-4-convivencia-e-relacoes-sociais`. Conversa natural B1: 5 lessons (4 teaching + review).
+- Cleanup applied in `scripts/build-deck.mjs`: 105 B1-band `RANK_OVERRIDES` covering typos, Brazilian forms, gender/gloss fixes, and POS completion for all 85 previously empty B1 rows (e.g. `científico`, `específico`, `a exceção`, `a equipe`, `o esporte`, `o gol`, `cotidiano`, `as férias`, `o diário`, `o/a policial`, `janeiro`–`dezembro` lowercase). The optional bulk article normalization for all B1 nouns was not applied; cleaned card forms follow the plan table and deck.
+- Existing B1 grammar cards tagged: none (0 B1-band rows matched); the five B1 grammar units remain untouched.
 
 ---
 

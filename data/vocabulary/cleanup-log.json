@@ -1,7 +1,7 @@
 {
  "totalRows": 5000,
- "changedRows": 4247,
- "changes": 4435,
+ "changedRows": 4287,
+ "changes": 4499,
  "entries": [
   {
    "rank": 1,
@@ -5362,13 +5362,18 @@
   },
   {
    "rank": 1015,
-   "portuguese": "mamãe",
-   "english": "Mum (BP)",
+   "portuguese": "a mamãe",
+   "english": "mom, mum (BR)",
    "changes": [
     {
      "field": "portuguese",
      "before": "mamâe (f)",
-     "after": "mamãe"
+     "after": "a mamãe"
+    },
+    {
+     "field": "english",
+     "before": "Mum (BP)",
+     "after": "mom, mum (BR)"
     }
    ],
    "notes": []
@@ -5382,6 +5387,24 @@
      "field": "portuguese",
      "before": "exército (m)",
      "after": "exército"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1017,
+   "portuguese": "a corrente",
+   "english": "chain; electric current",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "corrente",
+     "after": "a corrente"
+    },
+    {
+     "field": "english",
+     "before": "current, chain",
+     "after": "chain; electric current"
     }
    ],
    "notes": []
@@ -5642,6 +5665,24 @@
      "field": "portuguese",
      "before": "comercial (adj)",
      "after": "comercial"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1038,
+   "portuguese": "o técnico",
+   "english": "coach, technician; technical",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "técnico",
+     "after": "o técnico"
+    },
+    {
+     "field": "english",
+     "before": "technical, coach, technician",
+     "after": "coach, technician; technical"
     }
    ],
    "notes": []
@@ -5959,6 +6000,24 @@
    "notes": []
   },
   {
+   "rank": 1063,
+   "portuguese": "o/a responsável",
+   "english": "person in charge; responsible",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "responsável",
+     "after": "o/a responsável"
+    },
+    {
+     "field": "english",
+     "before": "responsible, person in charge",
+     "after": "person in charge; responsible"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1064,
    "portuguese": "mesa",
    "english": "table",
@@ -5967,6 +6026,24 @@
      "field": "portuguese",
      "before": "mesa (f)",
      "after": "mesa"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1065,
+   "portuguese": "o físico",
+   "english": "physicist; physical",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "físico",
+     "after": "o físico"
+    },
+    {
+     "field": "english",
+     "before": "physical, physicist",
+     "after": "physicist; physical"
     }
    ],
    "notes": []
@@ -6492,6 +6569,24 @@
    "notes": []
   },
   {
+   "rank": 1110,
+   "portuguese": "o seguro",
+   "english": "insurance; safe, secure",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "seguro",
+     "after": "o seguro"
+    },
+    {
+     "field": "english",
+     "before": "safe, secure, insurance",
+     "after": "insurance; safe, secure"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1111,
    "portuguese": "instituição",
    "english": "institution",
@@ -6654,13 +6749,18 @@
   },
   {
    "rank": 1123,
-   "portuguese": "sítio",
-   "english": "site, place, small farm (BR)",
+   "portuguese": "o sítio",
+   "english": "small farm; place; website",
    "changes": [
     {
      "field": "portuguese",
      "before": "sítio (m)",
-     "after": "sítio"
+     "after": "o sítio"
+    },
+    {
+     "field": "english",
+     "before": "site, place, small farm (BR)",
+     "after": "small farm; place; website"
     }
    ],
    "notes": []
@@ -6853,6 +6953,19 @@
    "notes": []
   },
   {
+   "rank": 1139,
+   "portuguese": "exterior",
+   "english": "exterior, outside",
+   "changes": [
+    {
+     "field": "english",
+     "before": "outside, exterior",
+     "after": "exterior, outside"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1140,
    "portuguese": "associação",
    "english": "association",
@@ -7030,6 +7143,24 @@
      "field": "portuguese",
      "before": "enfrentar (v)",
      "after": "enfrentar"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1154,
+   "portuguese": "a moral",
+   "english": "morale, ethics; moral",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "moral",
+     "after": "a moral"
+    },
+    {
+     "field": "english",
+     "before": "moral, ethics, morale",
+     "after": "morale, ethics; moral"
     }
    ],
    "notes": []
@@ -7799,6 +7930,19 @@
    "notes": []
   },
   {
+   "rank": 1213,
+   "portuguese": "espanhol",
+   "english": "Spanish; Spaniard",
+   "changes": [
+    {
+     "field": "english",
+     "before": "Spanish",
+     "after": "Spanish; Spaniard"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1214,
    "portuguese": "marca",
    "english": "brand name, mark",
@@ -8059,6 +8203,19 @@
    "notes": []
   },
   {
+   "rank": 1236,
+   "portuguese": "alemão",
+   "english": "German (adjective); German (language)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "German",
+     "after": "German (adjective); German (language)"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1237,
    "portuguese": "baixar",
    "english": "to lower, go down",
@@ -8151,13 +8308,18 @@
   },
   {
    "rank": 1244,
-   "portuguese": "diário",
-   "english": "diary, journal, daily",
+   "portuguese": "o diário",
+   "english": "diary, journal; daily",
    "changes": [
     {
      "field": "portuguese",
      "before": "diário (f)",
-     "after": "diário"
+     "after": "o diário"
+    },
+    {
+     "field": "english",
+     "before": "diary, journal, daily",
+     "after": "diary, journal; daily"
     }
    ],
    "notes": []
@@ -8554,13 +8716,18 @@
   },
   {
    "rank": 1276,
-   "portuguese": "fazenda",
-   "english": "farm, fabric",
+   "portuguese": "a fazenda",
+   "english": "farm, estate",
    "changes": [
     {
      "field": "portuguese",
      "before": "fazenda (f)",
-     "after": "fazenda"
+     "after": "a fazenda"
+    },
+    {
+     "field": "english",
+     "before": "farm, fabric",
+     "after": "farm, estate"
     }
    ],
    "notes": []
@@ -8748,6 +8915,19 @@
    "notes": []
   },
   {
+   "rank": 1292,
+   "portuguese": "privado",
+   "english": "private",
+   "changes": [
+    {
+     "field": "english",
+     "before": "private, deprived",
+     "after": "private"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1293,
    "portuguese": "ataque",
    "english": "attack",
@@ -8845,13 +9025,18 @@
   },
   {
    "rank": 1301,
-   "portuguese": "ocasião",
-   "english": "occasion, chance, opportunity",
+   "portuguese": "a ocasião",
+   "english": "occasion, opportunity",
    "changes": [
     {
      "field": "portuguese",
      "before": "ocasião (f)",
-     "after": "ocasião"
+     "after": "a ocasião"
+    },
+    {
+     "field": "english",
+     "before": "occasion, chance, opportunity",
+     "after": "occasion, opportunity"
     }
    ],
    "notes": []
@@ -8883,6 +9068,19 @@
    "notes": []
   },
   {
+   "rank": 1305,
+   "portuguese": "montar",
+   "english": "to assemble, put together; ride (a horse)",
+   "changes": [
+    {
+     "field": "english",
+     "before": "to assemble, ride (horse)",
+     "after": "to assemble, put together; ride (a horse)"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1306,
    "portuguese": "alterar",
    "english": "to alter",
@@ -8897,13 +9095,13 @@
   },
   {
    "rank": 1307,
-   "portuguese": "cientifico",
+   "portuguese": "científico",
    "english": "scientific",
    "changes": [
     {
      "field": "portuguese",
      "before": "cientifico (adj)",
-     "after": "cientifico"
+     "after": "científico"
     }
    ],
    "notes": []
@@ -9060,6 +9258,19 @@
      "field": "portuguese",
      "before": "descer (v)",
      "after": "descer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1320,
+   "portuguese": "o/a jornalista",
+   "english": "journalist",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "jornalista",
+     "after": "o/a jornalista"
     }
    ],
    "notes": []
@@ -9331,13 +9542,13 @@
   },
   {
    "rank": 1341,
-   "portuguese": "compra",
+   "portuguese": "a compra",
    "english": "purchase",
    "changes": [
     {
      "field": "portuguese",
      "before": "compra (v)",
-     "after": "compra"
+     "after": "a compra"
     }
    ],
    "notes": []
@@ -9396,13 +9607,18 @@
   },
   {
    "rank": 1346,
-   "portuguese": "ocasião",
-   "english": "occasion",
+   "portuguese": "a ocasião",
+   "english": "occasion, opportunity",
    "changes": [
     {
      "field": "portuguese",
      "before": "ocaisão (f)",
-     "after": "ocasião"
+     "after": "a ocasião"
+    },
+    {
+     "field": "english",
+     "before": "occasion",
+     "after": "occasion, opportunity"
     }
    ],
    "notes": []
@@ -9461,13 +9677,18 @@
   },
   {
    "rank": 1351,
-   "portuguese": "quotidiano",
-   "english": "day-to-day",
+   "portuguese": "cotidiano",
+   "english": "daily, day-to-day",
    "changes": [
     {
      "field": "portuguese",
      "before": "quotidiano (adj)",
-     "after": "quotidiano"
+     "after": "cotidiano"
+    },
+    {
+     "field": "english",
+     "before": "day-to-day",
+     "after": "daily, day-to-day"
     }
    ],
    "notes": []
@@ -9701,6 +9922,162 @@
    "notes": []
   },
   {
+   "rank": 1375,
+   "portuguese": "janeiro",
+   "english": "January",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Janeiro",
+     "after": "janeiro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1376,
+   "portuguese": "fevereiro",
+   "english": "February",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Fevereiro",
+     "after": "fevereiro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1377,
+   "portuguese": "março",
+   "english": "March",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Março",
+     "after": "março"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1378,
+   "portuguese": "abril",
+   "english": "April",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Abril",
+     "after": "abril"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1379,
+   "portuguese": "maio",
+   "english": "May",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Maio",
+     "after": "maio"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1380,
+   "portuguese": "junho",
+   "english": "June",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Junho",
+     "after": "junho"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1381,
+   "portuguese": "julho",
+   "english": "July",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Julho",
+     "after": "julho"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1382,
+   "portuguese": "agosto",
+   "english": "August",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Agosto",
+     "after": "agosto"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1383,
+   "portuguese": "setembro",
+   "english": "September",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Setembro",
+     "after": "setembro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1384,
+   "portuguese": "outubro",
+   "english": "October",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Outubro",
+     "after": "outubro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1385,
+   "portuguese": "novembro",
+   "english": "November",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Novembro",
+     "after": "novembro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1386,
+   "portuguese": "dezembro",
+   "english": "December",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "Dezembro",
+     "after": "dezembro"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1387,
    "portuguese": "primavera",
    "english": "Spring",
@@ -9709,6 +10086,19 @@
      "field": "portuguese",
      "before": "primavera (f)",
      "after": "primavera"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1388,
+   "portuguese": "outono",
+   "english": "autumn",
+   "changes": [
+    {
+     "field": "english",
+     "before": "Autumn",
+     "after": "autumn"
     }
    ],
    "notes": []
@@ -9728,13 +10118,18 @@
   },
   {
    "rank": 1390,
-   "portuguese": "policial",
-   "english": "Police",
+   "portuguese": "o/a policial",
+   "english": "police officer; police",
    "changes": [
     {
      "field": "portuguese",
      "before": "policial (m)",
-     "after": "policial"
+     "after": "o/a policial"
+    },
+    {
+     "field": "english",
+     "before": "Police",
+     "after": "police officer; police"
     }
    ],
    "notes": []
@@ -10959,6 +11354,19 @@
    "notes": []
   },
   {
+   "rank": 1486,
+   "portuguese": "sexo",
+   "english": "sex, gender",
+   "changes": [
+    {
+     "field": "english",
+     "before": "gender, sex",
+     "after": "sex, gender"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1487,
    "portuguese": "culpa",
    "english": "guilt, fault",
@@ -11576,13 +11984,13 @@
   },
   {
    "rank": 1539,
-   "portuguese": "equipa",
+   "portuguese": "a equipe",
    "english": "team",
    "changes": [
     {
      "field": "portuguese",
      "before": "equipa (f)",
-     "after": "equipa"
+     "after": "a equipe"
     }
    ],
    "notes": []
@@ -11641,13 +12049,13 @@
   },
   {
    "rank": 1544,
-   "portuguese": "desporto",
+   "portuguese": "o esporte",
    "english": "sport",
    "changes": [
     {
      "field": "portuguese",
      "before": "desporto (m)",
-     "after": "desporto"
+     "after": "o esporte"
     }
    ],
    "notes": []
@@ -11693,13 +12101,13 @@
   },
   {
    "rank": 1548,
-   "portuguese": "golo",
+   "portuguese": "o gol",
    "english": "goal",
    "changes": [
     {
      "field": "portuguese",
      "before": "golo (m)",
-     "after": "golo"
+     "after": "o gol"
     }
    ],
    "notes": []
@@ -11830,6 +12238,19 @@
      "field": "portuguese",
      "before": "árbitro (m)",
      "after": "árbitro"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1564,
+   "portuguese": "futebolista",
+   "english": "footballer, soccer player",
+   "changes": [
+    {
+     "field": "english",
+     "before": "football player",
+     "after": "footballer, soccer player"
     }
    ],
    "notes": []
@@ -12384,13 +12805,18 @@
   },
   {
    "rank": 1606,
-   "portuguese": "príncipe",
-   "english": "Prince",
+   "portuguese": "o príncipe",
+   "english": "prince",
    "changes": [
     {
      "field": "portuguese",
      "before": "príncipe (m)",
-     "after": "príncipe"
+     "after": "o príncipe"
+    },
+    {
+     "field": "english",
+     "before": "Prince",
+     "after": "prince"
     }
    ],
    "notes": []
@@ -12878,13 +13304,13 @@
   },
   {
    "rank": 1645,
-   "portuguese": "excepção",
+   "portuguese": "a exceção",
    "english": "exception",
    "changes": [
     {
      "field": "portuguese",
      "before": "excepção (f)",
-     "after": "excepção"
+     "after": "a exceção"
     }
    ],
    "notes": []
@@ -12937,6 +13363,24 @@
      "field": "portuguese",
      "before": "método (m)",
      "after": "método"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1650,
+   "portuguese": "o crítico",
+   "english": "critic; critical",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "crítico",
+     "after": "o crítico"
+    },
+    {
+     "field": "english",
+     "before": "critic, critical",
+     "after": "critic; critical"
     }
    ],
    "notes": []
@@ -13155,6 +13599,19 @@
    "notes": []
   },
   {
+   "rank": 1668,
+   "portuguese": "o/a representante",
+   "english": "representative",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "representante",
+     "after": "o/a representante"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1669,
    "portuguese": "ultrapassar",
    "english": "to overcome, surpass, pass (car)",
@@ -13221,13 +13678,18 @@
   },
   {
    "rank": 1674,
-   "portuguese": "coletivo",
-   "english": "collective, public transport",
+   "portuguese": "o coletivo",
+   "english": "collective; public transport",
    "changes": [
     {
      "field": "portuguese",
      "before": "colectivo",
-     "after": "coletivo"
+     "after": "o coletivo"
+    },
+    {
+     "field": "english",
+     "before": "collective, public transport",
+     "after": "collective; public transport"
     }
    ],
    "notes": []
@@ -13350,6 +13812,24 @@
    "notes": []
   },
   {
+   "rank": 1684,
+   "portuguese": "o executivo",
+   "english": "executive",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "executivo",
+     "after": "o executivo"
+    },
+    {
+     "field": "english",
+     "before": "executive (branch)",
+     "after": "executive"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1685,
    "portuguese": "gás",
    "english": "gas",
@@ -13410,6 +13890,24 @@
      "field": "portuguese",
      "before": "independência (f)",
      "after": "independência"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1690,
+   "portuguese": "o empregado",
+   "english": "employee; employed",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "empregado",
+     "after": "o empregado"
+    },
+    {
+     "field": "english",
+     "before": "employee, employed",
+     "after": "employee; employed"
     }
    ],
    "notes": []
@@ -13896,6 +14394,24 @@
    "notes": []
   },
   {
+   "rank": 1731,
+   "portuguese": "o vazio",
+   "english": "emptiness; empty",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "vazio",
+     "after": "o vazio"
+    },
+    {
+     "field": "english",
+     "before": "empty, emptiness",
+     "after": "emptiness; empty"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1732,
    "portuguese": "tradicional",
    "english": "traditional",
@@ -14086,6 +14602,24 @@
      "field": "portuguese",
      "before": "relativamente (adv)",
      "after": "relativamente"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1749,
+   "portuguese": "o fiscal",
+   "english": "tax inspector; tax, fiscal",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "fiscal",
+     "after": "o fiscal"
+    },
+    {
+     "field": "english",
+     "before": "fiscal, customs inspector",
+     "after": "tax inspector; tax, fiscal"
     }
    ],
    "notes": []
@@ -14655,6 +15189,24 @@
    "notes": []
   },
   {
+   "rank": 1793,
+   "portuguese": "o imóvel",
+   "english": "property, real estate; immobile",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "imóvel",
+     "after": "o imóvel"
+    },
+    {
+     "field": "english",
+     "before": "real estate, immobile",
+     "after": "property, real estate; immobile"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1794,
    "portuguese": "província",
    "english": "province",
@@ -14663,6 +15215,19 @@
      "field": "portuguese",
      "before": "província (f)",
      "after": "província"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1795,
+   "portuguese": "o/a habitante",
+   "english": "inhabitant",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "habitante",
+     "after": "o/a habitante"
     }
    ],
    "notes": []
@@ -14767,6 +15332,24 @@
      "field": "portuguese",
      "before": "convencer(v)",
      "after": "convencer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1805,
+   "portuguese": "o móvel",
+   "english": "piece of furniture; mobile",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "móvel",
+     "after": "o móvel"
+    },
+    {
+     "field": "english",
+     "before": "piece of furniture",
+     "after": "piece of furniture; mobile"
     }
    ],
    "notes": []
@@ -14936,6 +15519,19 @@
      "field": "portuguese",
      "before": "exacto (adj)",
      "after": "exato"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1819,
+   "portuguese": "estreito",
+   "english": "narrow; strait",
+   "changes": [
+    {
+     "field": "english",
+     "before": "straight, narrow, strait",
+     "after": "narrow; strait"
     }
    ],
    "notes": []
@@ -15464,13 +16060,13 @@
   },
   {
    "rank": 1861,
-   "portuguese": "especifico",
+   "portuguese": "específico",
    "english": "specific",
    "changes": [
     {
      "field": "portuguese",
      "before": "especifico (adj)",
-     "after": "especifico"
+     "after": "específico"
     }
    ],
    "notes": []
@@ -15910,6 +16506,19 @@
    "notes": []
   },
   {
+   "rank": 1896,
+   "portuguese": "mulato",
+   "english": "brown-skinned; mulatto",
+   "changes": [
+    {
+     "field": "english",
+     "before": "mulatto",
+     "after": "brown-skinned; mulatto"
+    }
+   ],
+   "notes": []
+  },
+  {
    "rank": 1897,
    "portuguese": "escrita",
    "english": "writing",
@@ -16152,6 +16761,19 @@
      "field": "portuguese",
      "before": "continente (m)",
      "after": "continente"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1917,
+   "portuguese": "o líquido",
+   "english": "liquid",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "líquido",
+     "after": "o líquido"
     }
    ],
    "notes": []
@@ -16550,13 +17172,13 @@
   },
   {
    "rank": 1947,
-   "portuguese": "féria",
+   "portuguese": "as férias",
    "english": "vacation, holidays",
    "changes": [
     {
      "field": "portuguese",
      "before": "féria (f)",
-     "after": "féria"
+     "after": "as férias"
     }
    ],
    "notes": []
@@ -17207,6 +17829,24 @@
      "field": "portuguese",
      "before": "interromper (v)",
      "after": "interromper"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "rank": 1999,
+   "portuguese": "o músico",
+   "english": "musician; musical",
+   "changes": [
+    {
+     "field": "portuguese",
+     "before": "músico",
+     "after": "o músico"
+    },
+    {
+     "field": "english",
+     "before": "musician, musical",
+     "after": "musician; musical"
     }
    ],
    "notes": []
