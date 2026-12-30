@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type { ChoiceStep } from "@/lib/types";
+import { seededShuffle } from "@/lib/shuffle";
 import { Chip } from "@/components/ui/Chip";
 import { OptionButton, type OptionState } from "@/components/ui/OptionButton";
 import type { StepViewProps } from "./types";
@@ -9,6 +10,10 @@ import styles from "./Steps.module.css";
 
 export function ChoiceStepView({ step, checked, onDraft }: StepViewProps<ChoiceStep>) {
   const [selected, setSelected] = useState<string | null>(null);
+  const options = useMemo(
+    () => seededShuffle(step.options, `${step.type}:${step.title}:${step.options.join("|")}`),
+    [step.type, step.title, step.options],
+  );
 
   function choose(option: string) {
     if (checked) return;
@@ -30,7 +35,7 @@ export function ChoiceStepView({ step, checked, onDraft }: StepViewProps<ChoiceS
       {step.hint ? <p className={styles.stepHint}>{step.hint}</p> : null}
 
       <div className={styles.options} role="group" aria-label="Answer options">
-        {step.options.map((option, index) => (
+        {options.map((option, index) => (
           <OptionButton
             key={option}
             index={index}

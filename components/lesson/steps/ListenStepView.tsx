@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type { ListenStep } from "@/lib/types";
+import { seededShuffle } from "@/lib/shuffle";
 import { Chip } from "@/components/ui/Chip";
 import { OptionButton, type OptionState } from "@/components/ui/OptionButton";
 import { SpeakerButton } from "@/components/ui/SpeakerButton";
@@ -10,6 +11,10 @@ import styles from "./Steps.module.css";
 
 export function ListenStepView({ step, checked, onDraft }: StepViewProps<ListenStep>) {
   const [selected, setSelected] = useState<string | null>(null);
+  const options = useMemo(
+    () => seededShuffle(step.options, `${step.type}:${step.title}:${step.options.join("|")}`),
+    [step.type, step.title, step.options],
+  );
 
   function choose(option: string) {
     if (checked) return;
@@ -39,7 +44,7 @@ export function ListenStepView({ step, checked, onDraft }: StepViewProps<ListenS
       </div>
 
       <div className={styles.options} role="group" aria-label="Listening options">
-        {step.options.map((option, index) => (
+        {options.map((option, index) => (
           <OptionButton
             key={option}
             index={index}
