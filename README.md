@@ -45,6 +45,7 @@ npm run audio:force # regenerate every MP3
 - **Level pages** — units, outcomes, and progress for A1, A2, B1, B2
 - **Unit pages** — lesson list with live/completed/coming-soon states
 - **Lesson player** — progress bar, back/forward step navigation with answers preserved, Enter-key check/continue shortcuts, 10 data-driven step types (including silent context dialogues and compact vocabulary batches), audio playback, answer feedback, and an end screen with confetti and stats
+- **Certificates** — finishing every lesson in A1, A2, B1, or B2 unlocks a personalized certificate of completion at `/certificate/<level>`, downloadable as an A4 landscape PDF
 - **Smart review** — account-gated spaced-repetition dashboard, flashcards, grading, and session summary
 - **Accounts** — sign in, sign up, forgot/reset password, account status
 - **Welcome / first-visit gate** — guest or account choice on first visit
@@ -138,9 +139,11 @@ Without those values, auth/review screens show a clearly labelled preview state 
 ## Project map
 
 ```text
-app/                     routes: home, levels, units, lesson, review, auth, welcome
+app/                     routes: home, levels, units, lesson, certificate, review, auth, welcome
+  api/certificates/      POST endpoint that renders the certificate PDF with pdf-lib
 components/
   home/                  Home, ContinueHero, LevelCard, LevelPage, UnitCard, UnitPage, LessonCard, ReviewCard
+  certificate/           CertificatePage builder + CertificateArt preview
   lesson/                LessonPlayer, LessonTopBar, LessonFooter, ProgressBar, EndScreen
     steps/               StepRenderer + one view per step type
   review/                ReviewDashboard, ReviewScreen, FlashCard, GradeBar, SessionSummary
@@ -155,6 +158,8 @@ lib/
   unitTheme.ts           per-unit stamps and palettes
   vocab.ts               vocabulary catalog (vocab + vocabBatch cards)
   progress.ts            localStorage progress + optional Supabase sync
+  certificates.ts        certificate themes, name/date helpers, completion rules
+  certificate-pdf.ts     vector PDF layout for A4 landscape certificates
   srs.ts                 spaced-repetition scheduler
   reviews.ts             review store + Supabase queue/sync
   useProgress.ts / useReviews.ts / auth.tsx / speech.ts / onboarding.ts
@@ -169,6 +174,7 @@ scripts/
   audio-voices.json / audio-phrases.json / audio-voice-state.json
 public/
   audio/                 generated Edge-neural MP3 files
+  fonts/                 Fraunces + Nunito TTFs (OFL) embedded in certificate PDFs
   logo.png, logo-large.png, mascot/guide.png
 assets/                  original supplied logo art
 supabase/schema.sql      optional account/progress/review schema

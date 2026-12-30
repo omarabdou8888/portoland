@@ -13,6 +13,7 @@ export function AppHeader() {
   const learningActive =
     pathname === "/" ||
     /^\/(a1|a2|b1|b2)(\/|$)/.test(pathname) ||
+    pathname.startsWith("/certificate/") ||
     pathname.startsWith("/lesson/");
   const reviewActive = pathname.startsWith("/review");
 

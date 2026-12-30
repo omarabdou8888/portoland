@@ -222,6 +222,112 @@
   backdrop-filter: blur(6px);
 }
 
+/* Certificate */
+.certificateCard {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1rem;
+  margin-top: 1.1rem;
+  padding: 0.95rem 1.1rem;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 22px;
+  background: rgba(255, 253, 248, 0.72);
+}
+
+.certificateCardReady {
+  border-style: solid;
+  border-color: var(--green-line);
+  background:
+    radial-gradient(circle at 94% 0%, rgba(255, 223, 0, 0.3), transparent 13rem),
+    var(--green-soft);
+  box-shadow: 0 4px 0 rgba(10, 59, 37, 0.06);
+}
+
+.certificateIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--surface);
+  color: var(--green-deep);
+}
+
+.certificateCardReady .certificateIcon {
+  border-color: var(--green-deep);
+  background: var(--green-deep);
+  color: var(--yellow);
+}
+
+.certificateCopy {
+  flex: 1;
+  min-width: 220px;
+}
+
+.certificateKicker {
+  color: var(--green-strong);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.certificateTitle {
+  margin-top: 0.1rem;
+  color: var(--green-deep);
+  font-size: 0.97rem;
+  font-weight: 900;
+  line-height: 1.3;
+}
+
+.certificateText {
+  margin-top: 0.12rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.48;
+}
+
+.certificateCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: none;
+  padding: 0.6rem 0.95rem;
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--green-deep);
+  font-size: 0.8rem;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    transform 140ms ease,
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.certificateCta:hover {
+  border-color: var(--green-strong);
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.certificateCardReady .certificateCta {
+  border-color: var(--green-deep);
+  background: var(--green-deep);
+  color: #fff;
+}
+
+.certificateCardReady .certificateCta:hover {
+  border-color: var(--green-strong);
+  background: var(--green-strong);
+}
+
 /* Notice */
 .roadmapNotice {
   display: flex;

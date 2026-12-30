@@ -5,7 +5,7 @@ import { useProgress } from "@/lib/useProgress";
 import { getLevel, levelLessonCount, playableLessons, unitsByTrack } from "@/lib/levels";
 import { cx } from "@/lib/cx";
 import { Chip } from "@/components/ui/Chip";
-import { ArrowLeftIcon, BookIcon, CompassIcon, MapIcon } from "@/components/ui/icons";
+import { ArrowLeftIcon, ArrowRightIcon, AwardIcon, BookIcon, CompassIcon, MapIcon } from "@/components/ui/icons";
 import { UnitCard } from "./UnitCard";
 import styles from "./Roadmap.module.css";
 
@@ -49,6 +49,8 @@ export function LevelPage({ levelId }: LevelPageProps) {
 
   const live = playableLessons().filter((lesson) => level.units.some((unit) => unit.id === lesson.unitId));
   const done = hydrated ? live.filter((lesson) => completed.has(lesson.id)).length : 0;
+  const remaining = Math.max(0, live.length - done);
+  const levelComplete = hydrated && live.length > 0 && done === live.length;
   const plannedTotal = levelLessonCount(level);
   const active = level.status === "available";
 
@@ -99,6 +101,33 @@ export function LevelPage({ levelId }: LevelPageProps) {
             <span className={styles.heroSeal}>{active ? `${done}/${live.length} complete` : "Em breve"}</span>
           </div>
         </header>
+
+        <section
+          className={cx(styles.certificateCard, levelComplete && styles.certificateCardReady)}
+          aria-label={`${level.code} certificate of completion`}
+        >
+          <span className={styles.certificateIcon} aria-hidden="true">
+            <AwardIcon size={24} />
+          </span>
+          <div className={styles.certificateCopy}>
+            <p className={styles.certificateKicker}>
+              {levelComplete ? "Certificado pronto" : "Certificado de conclusão"}
+            </p>
+            <p className={styles.certificateTitle}>
+              {levelComplete
+                ? `Your ${level.code} certificate is ready`
+                : `Finish ${level.code} to earn your certificate`}
+            </p>
+            <p className={styles.certificateText}>
+              {levelComplete
+                ? "Add your name and download it as a print-ready PDF."
+                : `${done} of ${live.length} lessons complete — ${remaining} to go. Complete the level to unlock your downloadable PDF.`}
+            </p>
+          </div>
+          <Link href={`/certificate/${level.id}`} className={styles.certificateCta}>
+            {levelComplete ? "View certificate" : "Preview certificate"} <ArrowRightIcon size={15} />
+          </Link>
+        </section>
 
         {!active && (
           <div className={styles.roadmapNotice}>

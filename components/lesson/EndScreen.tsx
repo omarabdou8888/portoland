@@ -1,11 +1,23 @@
+"use client";
+
 import Link from "next/link";
 import type { LessonMeta, Level, Unit } from "@/lib/types";
+import { certificateLessons } from "@/lib/certificates";
+import { useProgress } from "@/lib/useProgress";
 import { Button } from "@/components/ui/Button";
 import { Chip } from "@/components/ui/Chip";
 import { Confetti } from "@/components/ui/Confetti";
 import { CountUp } from "@/components/ui/CountUp";
 import { MascotBubble } from "@/components/ui/MascotBubble";
-import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, LockIcon, RepeatIcon, SparklesIcon } from "@/components/ui/icons";
+import {
+  ArrowLeftIcon,
+  ArrowRightIcon,
+  AwardIcon,
+  CheckIcon,
+  LockIcon,
+  RepeatIcon,
+  SparklesIcon,
+} from "@/components/ui/icons";
 import styles from "./EndScreen.module.css";
 
 interface EndScreenProps {
@@ -34,7 +46,11 @@ export function EndScreen({
   totalSteps,
   onRestart,
 }: EndScreenProps) {
+  const { completed, hydrated } = useProgress();
   const accuracy = exerciseCount > 0 ? Math.round((correctCount / exerciseCount) * 100) : 100;
+  const levelLessons = certificateLessons(level);
+  const levelComplete =
+    hydrated && levelLessons.length > 0 && levelLessons.every((item) => completed.has(item.id));
   const nextLesson = unit.lessons.find((item) => item.number > lesson.number);
   const nextAvailable = nextLesson?.status === "available";
   const nextLabel = nextLesson ? labelForLesson(nextLesson) : null;
@@ -88,6 +104,22 @@ export function EndScreen({
             <span className={styles.statLabel}>Steps completed</span>
           </div>
         </div>
+
+        {levelComplete ? (
+          <div className={styles.certificateReady}>
+            <span className={styles.certificateReadyIcon} aria-hidden="true">
+              <AwardIcon size={22} />
+            </span>
+            <div className={styles.certificateReadyCopy}>
+              <p className={styles.certificateReadyKicker}>Nível concluído</p>
+              <p className={styles.certificateReadyTitle}>Your {level.code} certificate is ready</p>
+              <p className={styles.certificateReadySub}>Add your name and download it as a print-ready PDF.</p>
+            </div>
+            <Link href={`/certificate/${level.id}`} className={styles.certificateReadyLink}>
+              Get certificate <ArrowRightIcon size={14} />
+            </Link>
+          </div>
+        ) : null}
 
         <MascotBubble tone="green" compact className={styles.bubble}>
           <strong>Quer praticar de novo?</strong> Replay the lesson any time. Your progress stays saved on this
