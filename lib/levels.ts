@@ -7,99 +7,29 @@ import { unit as diaADiaPlanos } from "@/lib/lessons/dia-a-dia-planos/unit";
 import { unit as historiasPlanos } from "@/lib/lessons/historias-planos/unit";
 import { unit as naRuaCompras } from "@/lib/lessons/na-rua-compras/unit";
 import { unit as necessidadesOpinioes } from "@/lib/lessons/necessidades-opinioes/unit";
-
-function plannedUnit(
-  id: string,
-  number: number,
-  title: string,
-  description: string,
-  plannedCoreLessons: number,
-  plannedReview = true,
-): Unit {
-  return {
-    id,
-    number,
-    title,
-    description,
-    status: "planned",
-    lessons: [],
-    plannedCoreLessons,
-    plannedReview,
-  };
-}
+import { unit as planosDesejosConselhos } from "@/lib/lessons/planos-desejos-conselhos/unit";
+import { unit as hipotesesCondicoes } from "@/lib/lessons/hipoteses-condicoes/unit";
+import { unit as falandoComoBrasileiro } from "@/lib/lessons/falando-como-brasileiro/unit";
+import { unit as pessoasCoisasHistorias } from "@/lib/lessons/pessoas-coisas-historias/unit";
+import { unit as opiniaoRelatoConexao } from "@/lib/lessons/opiniao-relato-conexao/unit";
+import { unit as nuancesSubjuntivo } from "@/lib/lessons/nuances-subjuntivo/unit";
+import { unit as hipotesesArgumentos } from "@/lib/lessons/hipoteses-argumentos/unit";
+import { unit as narrarRelatarRetomar } from "@/lib/lessons/narrar-relatar-retomar/unit";
+import { unit as soarNatural } from "@/lib/lessons/soar-natural/unit";
 
 export const a1Units: Unit[] = [primeiroContato, pessoasRotina, necessidadesPerguntas, ondeQuando];
 
 export const a2Units: Unit[] = [diaADiaPlanos, historiasPlanos, naRuaCompras, necessidadesOpinioes];
 
 export const b1Units: Unit[] = [
-  plannedUnit(
-    "unit-09-planos-desejos-conselhos",
-    1,
-    "Planos, desejos e conselhos",
-    "Talk about plans, wishes, and advice with more nuance.",
-    4,
-  ),
-  plannedUnit(
-    "unit-10-hipoteses-condicoes",
-    2,
-    "Hipóteses e condições",
-    "Explore possibilities and build real and hypothetical conditions.",
-    4,
-  ),
-  plannedUnit(
-    "unit-11-falando-como-brasileiro",
-    3,
-    "Falando como brasileiro",
-    "Use high-frequency constructions with ficar, dar, ter, and estar com.",
-    4,
-  ),
-  plannedUnit(
-    "unit-12-pessoas-coisas-historias",
-    4,
-    "Pessoas, coisas e histórias",
-    "Connect ideas and people with object pronouns and relative clauses.",
-    4,
-  ),
-  plannedUnit(
-    "unit-13-opiniao-relato-conexao",
-    5,
-    "Opinião, relato e conexão",
-    "Report what people said, connect ideas, and show your stance.",
-    4,
-  ),
+  planosDesejosConselhos,
+  hipotesesCondicoes,
+  falandoComoBrasileiro,
+  pessoasCoisasHistorias,
+  opiniaoRelatoConexao,
 ];
 
-export const b2Units: Unit[] = [
-  plannedUnit(
-    "unit-14-nuances-subjuntivo",
-    1,
-    "Nuances do subjuntivo",
-    "Use advanced subjunctive forms to express attitude, doubt, and emotion.",
-    5,
-  ),
-  plannedUnit(
-    "unit-15-hipoteses-argumentos",
-    2,
-    "Hipóteses e argumentos",
-    "Build counterfactuals and organize a clear argument.",
-    4,
-  ),
-  plannedUnit(
-    "unit-16-narrar-relatar-retomar",
-    3,
-    "Narrar, relatar e retomar",
-    "Report speech, use impersonal constructions, and keep references clear.",
-    4,
-  ),
-  plannedUnit(
-    "unit-17-soar-natural",
-    4,
-    "Soar natural",
-    "Shift register, add emphasis, and use idiomatic conversational grammar.",
-    4,
-  ),
-];
+export const b2Units: Unit[] = [nuancesSubjuntivo, hipotesesArgumentos, narrarRelatarRetomar, soarNatural];
 
 export const levels: Level[] = [
   {
@@ -135,7 +65,7 @@ export const levels: Level[] = [
       "Tell detailed stories, give advice, explore hypotheses, and express opinions with natural Brazilian constructions.",
     outcome:
       "Narrate with detail, discuss possibilities, give advice, and follow most everyday conversations.",
-    status: "planned",
+    status: "available",
     units: b1Units,
   },
   {
@@ -147,7 +77,7 @@ export const levels: Level[] = [
       "Refine nuance, argument, reported speech, register, and idiomatic grammar so you can say what you really mean.",
     outcome:
       "Discuss abstract topics, qualify opinions, negotiate meaning, and adapt your Portuguese to the situation.",
-    status: "planned",
+    status: "available",
     units: b2Units,
   },
 ];

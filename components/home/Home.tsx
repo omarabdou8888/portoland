@@ -95,7 +95,7 @@ export function Home() {
             </h2>
           </div>
           <p className={styles.sectionNote}>
-            A1 and A2 are complete: 8 units and 41 lessons are live. B1–B2 are mapped out and arriving next.
+            The full A1–B2 route is complete: 17 units and 87 lessons are live.
           </p>
         </div>
 

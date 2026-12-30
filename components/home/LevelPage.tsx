@@ -90,8 +90,7 @@ export function LevelPage({ levelId }: LevelPageProps) {
             <div>
               <strong>This level is mapped out — lessons are on the way.</strong>
               <p>
-                You can already see every stop below. A1 and A2 are complete and ready to play while the rest
-                of the route is being built.
+                You can already see every stop below. The full A1–B2 route is complete and ready to play.
               </p>
             </div>
             <Link href="/a1" className={styles.noticeLink}>

@@ -2,20 +2,14 @@
 
 Brazilian Portuguese for real conversations — an A1–B2 course built around high-frequency vocabulary, one clear grammar idea at a time, and constant recycling.
 
-This build contains the full app shell and roadmap, plus the **entire A1 and A2 levels** ready to play:
+This build contains the complete **A1–B2 course** ready to play:
 
-- **A1 · Unit 1 · Primeiro contato** — greetings, ser/estar, gender and number, articles, review
-- **A1 · Unit 2 · Pessoas e rotina** — adjective agreement, regular -ar verbs, possessives, demonstratives, review
-- **A1 · Unit 3 · Necessidades e perguntas** — regular -er/-ir verbs, essential irregular verbs, negation and yes/no questions, question words, review
-- **A1 · Unit 4 · Onde e quando** — core prepositions, contractions with articles, time and frequency words, review
-- **A2 · Unit 5 · Dia a dia e planos** — estar + gerund, ir + infinitive, reflexive verbs, pronoun placement, imperative, review
-- **A2 · Unit 6 · Histórias e planos** — pretérito perfeito, pretérito imperfeito, choosing between past tenses, future forms, time and duration expressions, review
-- **A2 · Unit 7 · Na rua e nas compras** — object pronouns, comparatives, superlatives and intensifiers, por vs para, review
-- **A2 · Unit 8 · Necessidades e opiniões** — modal verbs, indefinite pronouns, quantifiers, verb + preposition patterns, review
-- 41 lessons (33 core + 8 conversation reviews), 751 steps, 615 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
+- **A1 · Units 1–4** — primeiro contato, pessoas e rotina, necessidades e perguntas, onde e quando
+- **A2 · Units 5–8** — dia a dia e planos, histórias e planos, na rua e nas compras, necessidades e opiniões
+- **B1 · Units 9–13** — planos, desejos e conselhos; hipóteses e condições; falando como brasileiro; pessoas, coisas e histórias; opinião, relato e conexão
+- **B2 · Units 14–17** — nuances do subjuntivo, hipóteses e argumentos, narrar/relatar/retomar, soar natural
+- 87 lessons (70 core + 17 conversation reviews), 1,588 steps, 1,206 pre-generated Brazilian Portuguese clips voiced with Microsoft Edge neural TTS (Francisca and Antônio)
 - Guest progress saved locally, with account sync and spaced review ready to connect through Supabase
-
-The rest of the A1–B2 route (9 units, 37 core lessons + 9 review lessons) is mapped in the app and clearly marked as coming soon.
 
 ## Run locally
 
@@ -82,7 +76,7 @@ export const lesson: Lesson = {
 | B2 | 4 | 17 | 4 | 21 |
 | **Total** | **17** | **70** | **17** | **87** |
 
-The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`. All A1 and A2 lessons (units 1–8) have content in this build; B1–B2 unit and lesson cards show what is planned next.
+The 70 core lessons map one-to-one to the 70 grammar topics in `grammartopics.md`. All 87 lessons across A1–B2 are playable in this build.
 
 ## Audio pipeline
 
@@ -148,7 +142,7 @@ components/
 lib/
   types.ts               course/lesson/step types + helpers
   levels.ts              full A1–B2 roadmap and lookups
-  lessons/               lesson content registry (full A1 + A2: 8 units, 41 lessons)
+  lessons/               lesson content registry (full A1–B2: 17 units, 87 lessons)
   unitTheme.ts           per-unit stamps and palettes
   vocab.ts               deduped vocabulary catalog
   progress.ts            localStorage progress + optional Supabase sync
